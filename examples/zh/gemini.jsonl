@@ -43350,3 +43350,997 @@
 {"word": "责成", "reading": "ze2 cheng2", "sentence": "老板责成他完成这个项目。", "translation": "The boss charged him with completing this project.", "model": "gemini-3.1-flash-lite", "added": "2026-11-29"}
 {"word": "责编", "reading": "ze2 bian1", "sentence": "这本书的责编非常认真。", "translation": "The editor in charge of this book is very professional.", "model": "gemini-3.1-flash-lite", "added": "2026-11-29"}
 {"word": "责罚", "reading": "ze2 fa2", "sentence": "他因犯错受到了责罚。", "translation": "He was punished because he made a mistake.", "model": "gemini-3.1-flash-lite", "added": "2026-11-29"}
+{"word": "干股", "reading": "gan1 gu3", "sentence": "公司决定给他百分之五的干股。", "translation": "The company decided to give him five percent of non-capital shares.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "停伙", "reading": "ting2 huo3", "sentence": "食堂因线路检修临时停伙一天。", "translation": "The cafeteria temporarily suspended meal service for one day due to wiring maintenance.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "凝华", "reading": "ning2 hua2", "sentence": "水蒸气在寒风中凝华成了冰晶。", "translation": "Water vapor deposited into ice crystals in the cold wind.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "刺挠", "reading": "ci4 nao5", "sentence": "我被蚊子咬完觉得身上特别刺挠。", "translation": "My body feels really prickly and itchy after being bitten by mosquitoes.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "问斩", "reading": "wen4 zhan3", "sentence": "犯人被推到刑场押后问斩。", "translation": "The convict was taken to the execution ground to be beheaded.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "单休", "reading": "dan1 xiu1", "sentence": "这家公司实行每周单休制度。", "translation": "This company implements a system of a one-day weekend per week.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "报修", "reading": "bao4 xiu1", "sentence": "水管漏水后我立刻上网报修了。", "translation": "After the water pipe leaked, I immediately reported it online for repair.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "小生", "reading": "xiao3 sheng1", "sentence": "他在京剧中饰演一位潇洒的小生。", "translation": "He plays a dashing young male role in Peking Opera.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "扎手", "reading": "zha1 shou3", "sentence": "仙人掌上面长满了扎手的硬刺。", "translation": "The cactus is covered with prickly hard spines.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "会餐", "reading": "hui4 can1", "sentence": "节日期间全村人聚在礼堂会餐。", "translation": "During the festival, the whole village gathered in the auditorium to dine together.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "乐呵", "reading": "le4 he1", "sentence": "爷爷听完这个好消息乐呵个不停。", "translation": "Grandpa couldn't stop chuckling happily after hearing the good news.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "止渴", "reading": "zhi3 ke3", "sentence": "冰镇西瓜是夏天止渴的好选择。", "translation": "Chilled watermelon is a great choice for quenching thirst in summer.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "流心", "reading": "liu2 xin1", "sentence": "这款月饼切开后有浓郁的流心。", "translation": "This mooncake has a rich runny center when cut open.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "滚木", "reading": "gun3 mu4", "sentence": "守军从城墙上投掷滚木击退了敌人。", "translation": "The defending troops rolled logs down from the city wall to repel the enemy.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "潺菜", "reading": "chan2 cai4", "sentence": "妈妈在集市上买了一把新鲜的潺菜。", "translation": "Mom bought a bunch of fresh Malabar spinach at the market.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "湾区", "reading": "wan1 qu1", "sentence": "许多科技公司将总部设在这个湾区。", "translation": "Many tech companies set up their headquarters in this bay area.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "煲剧", "reading": "bao1 ju4", "sentence": "她周末喜欢窝在沙发里煲剧。", "translation": "She likes curling up on the sofa to binge-watch TV shows on weekends.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "相变", "reading": "xiang4 bian4", "sentence": "水变成冰的过程属于一种相变。", "translation": "The process of water turning into ice belongs to a type of phase transition.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "蚊蚋", "reading": "wen2 rui4", "sentence": "夏天的草丛里到处都是飞舞的蚊蚋。", "translation": "In summer, mosquitoes and gnats fly everywhere in the grass.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "虾片", "reading": "xia1 pian4", "sentence": "妹妹最喜欢吃酥脆的虾片。", "translation": "My younger sister likes eating crispy shrimp chips the most.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "评测", "reading": "ping2 ce4", "sentence": "专家对这款新手机进行了详细评测。", "translation": "Experts conducted a detailed review and test of this new smartphone.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "谴诃", "reading": "qian3 he1", "sentence": "下属因为犯错受到了上司的谴诃。", "translation": "The subordinate was reprimanded by his superior for making a mistake.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "豁口", "reading": "huo1 kou3", "sentence": "这个瓷碗的碗边破了一个小豁口。", "translation": "The rim of this porcelain bowl has a small chip on it.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "责难", "reading": "ze2 nan4", "sentence": "面对公众的责难他选择了公开道歉。", "translation": "Facing public censure, he chose to make a public apology.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "贮备", "reading": "zhu4 bei4", "sentence": "松鼠在秋天积极贮备冬天的食物。", "translation": "Squirrels actively store food for winter in autumn.", "model": "gemini-3.6-flash", "added": "2026-11-30"}
+{"word": "贮存", "reading": "zhu4 cun2", "sentence": "这些食物需要低温贮存。", "translation": "These foods need to be stored at low temperatures.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贮热", "reading": "zhu4 re4", "sentence": "这种材料具有良好的贮热性能。", "translation": "This material has good heat storage properties.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贮藏", "reading": "zhu4 cang2", "sentence": "农民把粮食贮藏在仓库里。", "translation": "Farmers store grain in the warehouse.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赀郎", "reading": "zi1 lang2", "sentence": "古代有些赀郎依靠金钱买官。", "translation": "In ancient times, some people bought official posts with money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贰臣", "reading": "er4 chen2", "sentence": "历史书上称他为贰臣。", "translation": "History books call him a turncoat official.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵人", "reading": "gui4 ren2", "sentence": "他是朝廷里的一位贵人。", "translation": "He is a person of nobility in the imperial court.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵司", "reading": "gui4 si1", "sentence": "请问贵司下周有空吗。", "translation": "Is your company free next week?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵国", "reading": "gui4 guo2", "sentence": "欢迎来到贵国访问。", "translation": "Welcome to visit your distinguished country.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵妃", "reading": "gui4 fei1", "sentence": "杨贵妃是中国古代美人。", "translation": "Consort Yang was a beauty in ancient China.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵妇", "reading": "gui4 fu4", "sentence": "那位贵妇穿着非常华丽。", "translation": "That upper-class woman is dressed very gorgeously.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵干", "reading": "gui4 gan4", "sentence": "请问您找我有何贵干。", "translation": "May I ask what your business is with me?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵府", "reading": "gui4 fu3", "sentence": "我明天去贵府拜访您。", "translation": "I will visit your home tomorrow.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵恙", "reading": "gui4 yang4", "sentence": "不知道您的贵恙好些了吗。", "translation": "I wonder if your illness has improved.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵方", "reading": "gui4 fang1", "sentence": "贵方提出的条件我们接受。", "translation": "We accept the conditions proposed by your side.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵校", "reading": "gui4 xiao4", "sentence": "贵校的教学质量很高。", "translation": "Your school has high teaching quality.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵胄", "reading": "gui4 zhou4", "sentence": "他出身于名门贵胄之家。", "translation": "He comes from a family of noble descendants.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵宾", "reading": "gui4 bin1", "sentence": "大家热烈欢迎各位贵宾。", "translation": "Everyone warmly welcomes the honored guests.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贵贱", "reading": "gui4 jian4", "sentence": "法律面前不分贵贱。", "translation": "Before the law, there is no distinction between noble and lowly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬低", "reading": "bian3 di1", "sentence": "不要随意贬低别人的工作。", "translation": "Do not belittle other people's work casually.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬官", "reading": "bian3 guan1", "sentence": "他因犯错被贬官到外地。", "translation": "He was demoted to a post in a remote area for making a mistake.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬居", "reading": "bian3 ju1", "sentence": "他在此地过着贬居生活。", "translation": "He lived a life of exile here.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬抑", "reading": "bian3 yi4", "sentence": "我们不应贬抑任何文化。", "translation": "We should not belittle any culture.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬损", "reading": "bian3 sun3", "sentence": "他总是在背后贬损朋友。", "translation": "He is always disparaging his friends behind their backs.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬斥", "reading": "bian3 chi4", "sentence": "皇帝将那名官员贬斥了。", "translation": "The emperor demoted that official.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬称", "reading": "bian3 cheng1", "sentence": "这是一个带有歧视的贬称。", "translation": "This is a derogatory term with discrimination.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬义", "reading": "bian3 yi4", "sentence": "这个词带有明显的贬义色彩。", "translation": "This word has a clear derogatory connotation.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬职", "reading": "bian3 zhi2", "sentence": "他因为工作失误被贬职了。", "translation": "He was demoted due to a work error.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬词", "reading": "bian3 ci2", "sentence": "请不要使用这些伤人的贬词。", "translation": "Please do not use these hurtful derogatory terms.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬谪", "reading": "bian3 zhe2", "sentence": "他被贬谪到了偏远的地方。", "translation": "He was banished to a remote place.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贬降", "reading": "bian3 jiang4", "sentence": "经理决定对他进行贬降处理。", "translation": "The manager decided to demote him.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买主", "reading": "mai3 zhu3", "sentence": "这辆车终于找到了买主。", "translation": "This car finally found a customer.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买价", "reading": "mai3 jia4", "sentence": "这房子的买价非常高。", "translation": "The buying price of this house is very high.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买凶", "reading": "mai3 xiong1", "sentence": "他竟然想花钱买凶杀人。", "translation": "He actually wanted to spend money to hire a hitman.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买入", "reading": "mai3 ru4", "sentence": "我建议现在买入这些股票。", "translation": "I suggest buying these stocks now.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买回", "reading": "mai3 hui2", "sentence": "他想把卖掉的画买回来。", "translation": "He wants to buy back the painting he sold.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买官", "reading": "mai3 guan1", "sentence": "在古代有人花钱买官。", "translation": "In ancient times, some people bought official titles.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买家", "reading": "mai3 jia1", "sentence": "买家对这个价格很满意。", "translation": "The buyer is very satisfied with this price.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买手", "reading": "mai3 shou3", "sentence": "她是这家店的资深买手。", "translation": "She is a senior buyer for this store.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买断", "reading": "mai3 duan4", "sentence": "公司决定买断员工的工龄。", "translation": "The company decided to buy out the employees' years of service.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买方", "reading": "mai3 fang1", "sentence": "买方已经签了这份合同。", "translation": "The buyer has already signed this contract.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买春", "reading": "mai3 chun1", "sentence": "这种买春行为是违法的。", "translation": "This kind of prostitution solicitation is illegal.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买空", "reading": "mai3 kong1", "sentence": "他因为买空卖空亏了很多钱。", "translation": "He lost a lot of money because of margin trading.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买菜", "reading": "mai3 cai4", "sentence": "我每天早上都要去买菜。", "translation": "I go to buy groceries every morning.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买卖", "reading": "mai3 mai4", "sentence": "这笔买卖做得非常成功。", "translation": "This business deal was very successful.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买办", "reading": "mai3 ban4", "sentence": "历史书里提到了那个买办。", "translation": "History books mention that comprador.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买通", "reading": "mai3 tong1", "sentence": "他试图用钱买通那个保安。", "translation": "He tried to bribe the security guard.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买进", "reading": "mai3 jin4", "sentence": "现在是买进黄金的好时机。", "translation": "Now is a good time to purchase gold.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "买醉", "reading": "mai3 zui4", "sentence": "他常常一个人去酒吧买醉。", "translation": "He often goes to the bar alone to get drunk.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贷方", "reading": "dai4 fang1", "sentence": "这笔钱应该记在贷方。", "translation": "This money should be recorded on the credit side.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贷记", "reading": "dai4 ji4", "sentence": "请把这笔钱贷记到我的账户里", "translation": "Please credit this money to my account.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费事", "reading": "fei4 shi4", "sentence": "这件事情处理起来真费事", "translation": "This matter is really troublesome to deal with.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费城", "reading": "Fei4 cheng2", "sentence": "我下个月要去费城旅游", "translation": "I am going to travel to Philadelphia next month.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费拉", "reading": "fei4 la1", "sentence": "历史课上老师讲到了费拉", "translation": "The teacher talked about fellahs in history class.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费曼", "reading": "Fei4 man4", "sentence": "费曼是一位伟大的物理学家", "translation": "Feynman was a great physicist.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费率", "reading": "fei4 lu:4", "sentence": "这家银行的贷款费率很低", "translation": "The loan rate of this bank is very low.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费神", "reading": "fei4 shen2", "sentence": "这点小事不用太费神", "translation": "You do not need to spend much effort on this small matter.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费米", "reading": "Fei4 mi3", "sentence": "费米是著名的量子物理学家", "translation": "Fermi is a famous quantum physicist.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费县", "reading": "Fei4 Xian4", "sentence": "我外婆住在山东省费县", "translation": "My grandmother lives in Feixian, Shandong province.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费话", "reading": "fei4 hua4", "sentence": "他喝醉后总是喜欢费话", "translation": "He always likes to talk at length after getting drunk.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "费马", "reading": "Fei4 ma3", "sentence": "费马是十七世纪的数学家", "translation": "Fermat was a seventeenth-century mathematician.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴合", "reading": "tie1 he2", "sentence": "这件衣服穿起来很贴合", "translation": "This piece of clothing fits very closely.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴吧", "reading": "Tie1 ba1", "sentence": "我经常在贴吧里交流经验", "translation": "I often exchange experiences on the forum.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴图", "reading": "tie1 tu2", "sentence": "我发了一个可爱的贴图", "translation": "I sent a cute sticker.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴士", "reading": "tie1 shi4", "sentence": "这份学习贴士很有用", "translation": "This study tip is very useful.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴心", "reading": "tie1 xin1", "sentence": "她是一个非常贴心的女孩", "translation": "She is a very intimate girl.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴息", "reading": "tie1 xi1", "sentence": "银行同意为我们公司贴息", "translation": "The bank agreed to discount the interest for our company.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴文", "reading": "tie1 wen2", "sentence": "他在社交媒体上发了贴文", "translation": "He posted a message on social media.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴旦", "reading": "tie1 dan4", "sentence": "她在戏里扮演贴旦的角色", "translation": "She plays the role of the supporting actress in the opera.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴水", "reading": "tie1 shui3", "sentence": "外汇市场上出现了贴水", "translation": "There is an agio in the foreign exchange market.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴牌", "reading": "tie1 pai2", "sentence": "这家工厂主要从事贴牌生产", "translation": "This factory is mainly engaged in original equipment manufacturing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴现", "reading": "tie1 xian4", "sentence": "银行对这张票据进行了贴现", "translation": "The bank discounted this bill.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴生", "reading": "tie1 sheng1", "sentence": "他在这出戏里扮演贴生", "translation": "He plays the supporting male actor in this play.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴画", "reading": "tie1 hua4", "sentence": "墙上挂着一张精美的贴画", "translation": "There is a beautiful pinup picture hanging on the wall.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴纸", "reading": "tie1 zhi3", "sentence": "孩子喜欢把贴纸贴在书上", "translation": "The child likes to stick stickers on the book.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴膜", "reading": "tie1 mo2", "sentence": "我的手机屏幕需要贴膜保护", "translation": "My phone screen needs a protective film.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴身", "reading": "tie1 shen1", "sentence": "这件内衣穿起来很贴身", "translation": "This underwear fits very close to the skin.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴近", "reading": "tie1 jin4", "sentence": "他把耳朵贴近墙壁听声音", "translation": "He pressed his ear close to the wall to listen.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴边", "reading": "tie1 bian1", "sentence": "这双鞋子的贴边做工很好", "translation": "The welt of these shoes is well-made.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴金", "reading": "tie1 jin1", "sentence": "工匠正在给佛像贴金", "translation": "The craftsman is gilding the Buddha statue.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贴题", "reading": "tie1 ti2", "sentence": "你的回答非常贴题", "translation": "Your answer is very relevant.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贻害", "reading": "yi2 hai4", "sentence": "这种做法只会贻害无穷", "translation": "This approach will only cause endless harm.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贻燕", "reading": "yi2 yan4", "sentence": "先辈积德旨在贻燕", "translation": "The ancestors accumulated virtue to leave peace for future generations.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贻笑", "reading": "yi2 xiao4", "sentence": "这种行为只会贻笑大方", "translation": "Such behavior will only make one a laughingstock.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贻误", "reading": "yi2 wu4", "sentence": "绝对不能贻误战机", "translation": "We must not miss the chance to strike.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贻贝", "reading": "yi2 bei4", "sentence": "市场里有新鲜的贻贝卖", "translation": "There are fresh mussels for sale in the market.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贸然", "reading": "mao4 ran2", "sentence": "你不要贸然做出决定", "translation": "Do not make a decision rashly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺信", "reading": "he4 xin4", "sentence": "校长收到了很多贺信", "translation": "The principal received many congratulatory letters.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺函", "reading": "he4 han2", "sentence": "他发出了正式的贺函", "translation": "He sent out a formal letter of congratulations.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺喜", "reading": "he4 xi3", "sentence": "大家纷纷向他贺喜", "translation": "Everyone came to congratulate him.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺客", "reading": "he4 ke4", "sentence": "婚礼上来了很多贺客", "translation": "Many guests attended the wedding.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺朝", "reading": "He4 Chao2", "sentence": "贺朝是唐代著名的诗人", "translation": "He Chao is a famous Tang dynasty poet.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺正", "reading": "he4 zheng1", "sentence": "人们在春节互相贺正", "translation": "People exchange New Year greetings on the first day of the year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺岁", "reading": "he4 sui4", "sentence": "商店正在进行贺岁促销", "translation": "The store is having a New Year's promotion.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺礼", "reading": "he4 li3", "sentence": "我准备了一份厚重的贺礼", "translation": "I have prepared a generous congratulatory gift.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺县", "reading": "He4 xian4", "sentence": "贺县位于广西的东部", "translation": "He county is located in the east of Guangxi.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺电", "reading": "he4 dian4", "sentence": "总统发来了贺电", "translation": "The president sent a congratulatory telegram.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贺龙", "reading": "He4 Long2", "sentence": "贺龙是开国元勋之一", "translation": "He Long was one of the founding fathers of the nation.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贲临", "reading": "bi4 lin2", "sentence": "欢迎各位嘉宾贲临指导", "translation": "We welcome all distinguished guests to honor us with their presence.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贲门", "reading": "ben1 men2", "sentence": "医生检查了他的贲门", "translation": "The doctor examined his cardia.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贿买", "reading": "hui4 mai3", "sentence": "他试图贿买官员来获得批文", "translation": "He tried to bribe officials to get the permit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贿选", "reading": "hui4 xuan3", "sentence": "候选人因为贿选被取消资格", "translation": "The candidate was disqualified for buying votes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资俸", "reading": "zi1 feng4", "sentence": "官员的资俸由国库统一发放", "translation": "The salaries of officials are paid by the national treasury.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资优", "reading": "zi1 you1", "sentence": "他是学校里公认的资优学生", "translation": "He is a recognized gifted student in the school.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资安", "reading": "zi1 an1", "sentence": "公司非常重视网络资安问题", "translation": "The company attaches great importance to information security issues.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资工", "reading": "zi1 gong1", "sentence": "他在大学选择了资工专业", "translation": "He chose to major in computer engineering in college.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资政", "reading": "zi1 zheng4", "sentence": "老臣受命资政以辅佐君王", "translation": "The old official was ordered to assist in governing to support the monarch.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资敌", "reading": "zi1 di2", "sentence": "这种行为简直是在资敌", "translation": "This kind of behavior is simply aiding the enemy.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资斧", "reading": "zi1 fu3", "sentence": "他带足了资斧准备远行", "translation": "He brought enough money for his journey.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资方", "reading": "zi1 fang1", "sentence": "资方拒绝了员工的加薪要求", "translation": "The employers rejected the employees' request for a raise.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资望", "reading": "zi1 wang4", "sentence": "他在行业内很有资望", "translation": "He has a lot of seniority and prestige in the industry.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资深", "reading": "zi1 shen1", "sentence": "他是公司资深的工程师", "translation": "He is a senior engineer at the company.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资浅", "reading": "zi1 qian3", "sentence": "因为资浅他常犯小错误", "translation": "Because he is inexperienced, he often makes small mistakes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资用", "reading": "zi1 yong4", "sentence": "目前资用能量非常有限", "translation": "The available energy is currently very limited.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资禀", "reading": "zi1 bing3", "sentence": "他天生资禀聪慧过人", "translation": "He is naturally gifted and exceptionally intelligent.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资讯", "reading": "zi1 xun4", "sentence": "网络上有各种各样的资讯", "translation": "There is all kinds of information on the internet.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资费", "reading": "zi1 fei4", "sentence": "这个套餐的每月资费很便宜", "translation": "The monthly service charge for this plan is very cheap.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "资遣", "reading": "zi1 qian3", "sentence": "公司决定将部分员工资遣", "translation": "The company decided to dismiss some employees with severance pay.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贾客", "reading": "gu3 ke4", "sentence": "那位贾客从远方运来丝绸", "translation": "That merchant brought silk from afar.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贾祸", "reading": "gu3 huo4", "sentence": "他这样做简直是自贾祸", "translation": "He is simply courting disaster by doing this.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贾谊", "reading": "Jia3 Yi4", "sentence": "贾谊是汉代著名的文学家", "translation": "Jia Yi was a famous writer in the Han Dynasty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼亮", "reading": "zei2 liang4", "sentence": "这盏灯照得屋里贼亮", "translation": "This lamp makes the room extremely bright.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼心", "reading": "zei2 xin1", "sentence": "他看样子是不死贼心", "translation": "He doesn't seem to have given up his evil intentions.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼死", "reading": "zei2 si3", "sentence": "那只小猫被冻得贼死", "translation": "That kitten was completely frozen.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼眼", "reading": "zei2 yan3", "sentence": "他用贼眼盯着别人的钱包", "translation": "He stared at other people's wallets with a shifty gaze.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼秃", "reading": "zei2 tu1", "sentence": "那个贼秃在庙里大声念经", "translation": "That monk is chanting loudly in the temple.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼窝", "reading": "zei2 wo1", "sentence": "警察终于找到了那个贼窝", "translation": "The police finally found the thieves' lair.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼船", "reading": "zei2 chuan2", "sentence": "既然上了贼船就很难下去了", "translation": "Once you are on a pirate ship, it is hard to get off.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贼赃", "reading": "zei2 zang1", "sentence": "他在家里藏了很多贼赃", "translation": "He hid a lot of stolen property at home.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赈恤", "reading": "zhen4 xu4", "sentence": "政府拨出大笔款项进行赈恤", "translation": "The government allocated a large sum for relief aid.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赈捐", "reading": "zhen4 juan1", "sentence": "大家纷纷为灾区进行赈捐", "translation": "Everyone donated money for the disaster area.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赈济", "reading": "zhen4 ji4", "sentence": "政府派人去灾区赈济百姓", "translation": "The government sent people to the disaster area to provide relief.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赈灾", "reading": "zhen4 zai1", "sentence": "我们需要尽快开展赈灾工作", "translation": "We need to carry out disaster relief work as soon as possible.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赊欠", "reading": "she1 qian4", "sentence": "这家超市从不接受赊欠", "translation": "This supermarket never offers credit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赊购", "reading": "she1 gou4", "sentence": "由于手头紧他只能赊购", "translation": "Because he is short on cash, he has to buy on credit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赊销", "reading": "she1 xiao1", "sentence": "公司决定停止对外的赊销", "translation": "The company decided to stop credit transactions.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾主", "reading": "bin1 zhu3", "sentence": "今天的晚宴宾主尽欢", "translation": "The guest and host both enjoyed tonight's dinner.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾利", "reading": "Bin1 li4", "sentence": "他开着一辆黑色的宾利", "translation": "He is driving a black Bentley.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾士", "reading": "Bin1 shi4", "sentence": "他买了一辆新的宾士车", "translation": "He bought a new Mercedes-Benz.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾天", "reading": "bin1 tian1", "sentence": "老国王昨夜不幸宾天了", "translation": "The old king unfortunately passed away last night.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾客", "reading": "bin1 ke4", "sentence": "主人正在门口迎接宾客", "translation": "The host is welcoming guests at the door.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾州", "reading": "Bin1 zhou1", "sentence": "他目前在宾州留学深造", "translation": "He is currently studying in Pennsylvania.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾得", "reading": "Bin1 de2", "sentence": "我刚买了一台宾得相机", "translation": "I just bought a Pentax camera.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾朋", "reading": "bin1 peng2", "sentence": "家里来了很多宾朋好友", "translation": "Many guests and friends have come to the house.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾果", "reading": "bin1 guo3", "sentence": "我们一起去玩宾果游戏吧", "translation": "Let's go play bingo together.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾格", "reading": "bin1 ge2", "sentence": "这个单词在句中是宾格", "translation": "This word is in the accusative case in the sentence.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾治", "reading": "bin1 zhi4", "sentence": "派对上大家都在喝宾治", "translation": "Everyone at the party is drinking punch.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾县", "reading": "Bin1 Xian4", "sentence": "他出生在黑龙江的宾县", "translation": "He was born in Binxian, Heilongjiang.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "宾词", "reading": "bin1 ci2", "sentence": "这个短语在句中作宾词", "translation": "This phrase acts as the predicate in the sentence.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赒人", "reading": "zhou1 ren2", "sentence": "我们要学习如何去赒人", "translation": "We must learn how to help the needy.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赒恤", "reading": "zhou1 xu4", "sentence": "富人慷慨赒恤贫困的乡邻", "translation": "The rich generously gave to the needy neighbors.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赒急", "reading": "zhou1 ji2", "sentence": "政府拨出专款用于灾区赒急", "translation": "The government allocated special funds for disaster relief in the area.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐姓", "reading": "ci4 xing4", "sentence": "皇帝当年曾为他赐姓", "translation": "The emperor once bestowed a surname upon him back then.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐教", "reading": "ci4 jiao4", "sentence": "关于这件事还请您多加赐教", "translation": "Regarding this matter, please enlighten me further.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐死", "reading": "ci4 si3", "sentence": "皇帝下令赐死那位大臣", "translation": "The emperor ordered the minister to commit suicide.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐爵", "reading": "ci4 jue2", "sentence": "国王决定赐爵给功臣", "translation": "The king decided to bestow a noble title on the hero.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐鉴", "reading": "ci4 jian4", "sentence": "文稿已寄上请您赐鉴", "translation": "The manuscript has been sent, please review it.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赐顾", "reading": "ci4 gu4", "sentence": "欢迎广大顾客光临赐顾", "translation": "We welcome all customers to patronize our shop.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏光", "reading": "shang3 guang1", "sentence": "今晚酒会请您务必赏光", "translation": "Please do us the honor of attending the party tonight.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏析", "reading": "shang3 xi1", "sentence": "这首诗非常值得我们赏析", "translation": "This poem is very worthy of our appreciation.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏罚", "reading": "shang3 fa2", "sentence": "公司管理一定要做到赏罚分明", "translation": "Company management must ensure rewards and punishments are clear.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏脸", "reading": "shang3 lian3", "sentence": "请你赏脸喝杯咖啡吧", "translation": "Please do me the honor of having a coffee.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏赐", "reading": "shang3 ci4", "sentence": "皇帝决定赏赐有功的人", "translation": "The emperor decided to bestow a reward on those who performed meritorious service.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏金", "reading": "shang3 jin1", "sentence": "警方悬赏提供线索的人赏金", "translation": "The police are offering a monetary reward for clues.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏钱", "reading": "shang3 qian5", "sentence": "他给了服务员一些赏钱", "translation": "He gave the waiter a tip.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏鉴", "reading": "shang3 jian4", "sentence": "他很喜欢赏鉴古董书画", "translation": "He enjoys appreciating antique paintings and calligraphy.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赏鸟", "reading": "shang3 niao3", "sentence": "周末我们去公园赏鸟", "translation": "We went birdwatching in the park on the weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔上", "reading": "pei2 shang4", "sentence": "他不该为了赚钱赔上健康", "translation": "He should not have paid for money with his health.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔付", "reading": "pei2 fu4", "sentence": "保险公司必须及时赔付损失", "translation": "The insurance company must pay out the losses in time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔本", "reading": "pei2 ben3", "sentence": "这次生意我们彻底赔本了", "translation": "We lost money on this business deal.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔款", "reading": "pei2 kuan3", "sentence": "战败国必须支付巨额赔款", "translation": "The defeated country must pay huge reparations.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔率", "reading": "pei2 lu:4", "sentence": "这场比赛的赔率很高", "translation": "The betting odds for this match are high.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔礼", "reading": "pei2 li3", "sentence": "他主动上门向邻居赔礼", "translation": "He took the initiative to visit the neighbor and apologize.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔笑", "reading": "pei2 xiao4", "sentence": "他只好向老板赔笑", "translation": "He had no choice but to smile obsequiously to his boss.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔罪", "reading": "pei2 zui4", "sentence": "我特意来向你赔罪", "translation": "I came specifically to apologize to you.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赔钱", "reading": "pei2 qian2", "sentence": "这家店生意不好，一直在赔钱。", "translation": "This store has bad business and keeps losing money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赓即", "reading": "geng1 ji2", "sentence": "收到消息后，他赓即出发了。", "translation": "He left immediately after receiving the news.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赓续", "reading": "geng1 xu4", "sentence": "我们要努力赓续传统文化。", "translation": "We must work hard to continue our traditional culture.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤人", "reading": "xian2 ren2", "sentence": "古时的贤人有很多智慧。", "translation": "The sages of ancient times possessed much wisdom.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤劳", "reading": "xian2 lao2", "sentence": "感谢您的贤劳与付出。", "translation": "Thank you for your diligence and contribution.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤士", "reading": "xian2 shi4", "sentence": "古代有很多隐居的贤士。", "translation": "There were many virtuous recluses in ancient times.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤妻", "reading": "xian2 qi1", "sentence": "他有一位非常贤妻。", "translation": "He has a very virtuous and perfect wife.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤弟", "reading": "xian2 di4", "sentence": "贤弟，请喝杯茶吧。", "translation": "Worthy younger brother, please have a cup of tea.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤慧", "reading": "xian2 hui4", "sentence": "她是一位贤慧的妻子。", "translation": "She is a wise and kind wife.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤才", "reading": "xian2 cai2", "sentence": "国家需要更多贤才。", "translation": "The country needs more talented people.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤明", "reading": "xian2 ming2", "sentence": "这位君主十分贤明。", "translation": "This monarch is very wise and capable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤淑", "reading": "xian2 shu1", "sentence": "她长得贤淑又大方。", "translation": "She looks virtuous and graceful.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤王", "reading": "xian2 wang2", "sentence": "历史上有不少贤王。", "translation": "There were many sage kings in history.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤相", "reading": "xian2 xiang4", "sentence": "这位贤相深得民心。", "translation": "This sagacious prime minister is deeply popular with the people.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤能", "reading": "xian2 neng2", "sentence": "我们要选拔贤能之人。", "translation": "We must select virtuous and capable people.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤良", "reading": "xian2 liang2", "sentence": "他是公认的贤良之士。", "translation": "He is a recognized able and virtuous person.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贤达", "reading": "xian2 da2", "sentence": "他是当地有名的贤达。", "translation": "He is a prominent and worthy person in the local area.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖主", "reading": "mai4 zhu3", "sentence": "卖主同意降低价格。", "translation": "The seller agreed to lower the price.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖乖", "reading": "mai4 guai1", "sentence": "他总是在老板面前卖乖。", "translation": "He is always trying to show off his cleverness in front of the boss.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖傻", "reading": "mai4 sha3", "sentence": "别装了，别再卖傻了。", "translation": "Stop pretending, quit playing stupid.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖价", "reading": "mai4 jia4", "sentence": "这个卖价太高了。", "translation": "This selling price is too high.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖出", "reading": "mai4 chu1", "sentence": "他把旧车卖出了。", "translation": "He sold the old car.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖力", "reading": "mai4 li4", "sentence": "他工作一直很卖力。", "translation": "He always works very hard.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖卜", "reading": "mai4 bu3", "sentence": "街角有一位卖卜的老人。", "translation": "There is an old man at the street corner working as a fortune teller.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖命", "reading": "mai4 ming4", "sentence": "为了家庭他一直在卖命工作。", "translation": "He has been working tirelessly for his family.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖唱", "reading": "mai4 chang4", "sentence": "他在街头卖唱养活自己", "translation": "He sings on the street for a living.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖国", "reading": "mai4 guo2", "sentence": "卖国行为是不可原谅的", "translation": "Betraying one's country is unforgivable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖官", "reading": "mai4 guan1", "sentence": "那个朝代因为卖官导致腐败", "translation": "That dynasty led to corruption because of selling government positions.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖座", "reading": "mai4 zuo4", "sentence": "这部电影非常卖座", "translation": "This movie is very popular at the box office.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖惨", "reading": "mai4 can3", "sentence": "他总是喜欢在网上卖惨", "translation": "He always likes to fish for pity online.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖方", "reading": "mai4 fang1", "sentence": "卖方已经同意了合同条款", "translation": "The seller has agreed to the terms of the contract.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖春", "reading": "mai4 chun1", "sentence": "卖春在很多地方是违法的", "translation": "Prostitution is illegal in many places.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖淫", "reading": "mai4 yin2", "sentence": "警方严厉打击卖淫活动", "translation": "The police strictly crack down on prostitution activities.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖空", "reading": "mai4 kong1", "sentence": "他在股票市场进行卖空操作", "translation": "He is performing short selling in the stock market.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖笑", "reading": "mai4 xiao4", "sentence": "她为了生活被迫卖笑", "translation": "She was forced to work as a good-time girl to survive.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖肉", "reading": "mai4 rou4", "sentence": "这家超市正在卖肉", "translation": "This supermarket is selling meat.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖萌", "reading": "mai4 meng2", "sentence": "她很喜欢对着镜头卖萌", "translation": "She really likes to act cute in front of the camera.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖艺", "reading": "mai4 yi4", "sentence": "他在广场上靠卖艺为生", "translation": "He makes a living by performing on the square.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖身", "reading": "mai4 shen1", "sentence": "她绝不会为了金钱而卖身", "translation": "She would never prostitute herself for money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖钱", "reading": "mai4 qian2", "sentence": "这些旧书可以卖钱吗", "translation": "Can these old books be sold for money?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "卖点", "reading": "mai4 dian3", "sentence": "这款手机的主要卖点是相机", "translation": "The main selling point of this phone is the camera.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱人", "reading": "jian4 ren2", "sentence": "不要叫别人贱人", "translation": "Do not call others a slut.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱内", "reading": "jian4 nei4", "sentence": "这是我的贱内", "translation": "This is my wife.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱格", "reading": "jian4 ge2", "sentence": "他的做法真是太贱格了", "translation": "His behavior is truly despicable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱民", "reading": "jian4 min2", "sentence": "历史上曾存在过贱民阶层", "translation": "There was a social stratum of outcasts in history.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱称", "reading": "jian4 cheng1", "sentence": "这种称呼属于贱称", "translation": "This kind of address is a contemptuous term.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱货", "reading": "jian4 huo4", "sentence": "你这个贱货快滚开", "translation": "You bitch, get away from here.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "贱卖", "reading": "jian4 mai4", "sentence": "这些商品正在打折贱卖", "translation": "These goods are being sold cheaply at a discount.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赋值", "reading": "fu4 zhi2", "sentence": "我们需要给变量赋值", "translation": "We need to assign a value to the variable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赋能", "reading": "fu4 neng2", "sentence": "新技术可以为企业赋能", "translation": "New technology can empower enterprises.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赋诗", "reading": "fu4 shi1", "sentence": "他酒后兴起赋诗一首", "translation": "He felt inspired after drinking and composed a poem.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赋闲", "reading": "fu4 xian2", "sentence": "他赋闲在家已经半年了", "translation": "He has been idle at home for half a year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赕佛", "reading": "dan3 fo2", "sentence": "当地百姓去寺庙赕佛", "translation": "The local people go to the temple to make offerings to Buddha.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质子", "reading": "zhi4 zi3", "sentence": "原子核由中子和质子组成", "translation": "The atomic nucleus is composed of neutrons and protons.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质库", "reading": "zhi4 ku4", "sentence": "他将家传玉佩送去质库", "translation": "He took the family heirloom jade pendant to the pawnshop.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质心", "reading": "zhi4 xin1", "sentence": "我们需要找到物体的质心", "translation": "We need to find the center of mass of the object.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质感", "reading": "zhi4 gan3", "sentence": "这幅画的画面质感很好", "translation": "The texture of this painting is very good.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质押", "reading": "zhi4 ya1", "sentence": "他用房产作为贷款质押", "translation": "He used his property as a pledge for the loan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质料", "reading": "zhi4 liao4", "sentence": "这种质料摸起来很舒服", "translation": "This material feels very comfortable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质明", "reading": "zhi4 ming2", "sentence": "大家在质明时分出发了", "translation": "Everyone set off at dawn.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质检", "reading": "zhi4 jian3", "sentence": "商品出厂前要经过质检", "translation": "Products must pass quality inspection before leaving the factory.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质直", "reading": "zhi4 zhi2", "sentence": "他为人质直从不撒谎", "translation": "He is an upright person and never lies.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质粒", "reading": "zhi4 li4", "sentence": "科学家利用质粒进行研究", "translation": "Scientists use plasmids for research.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质素", "reading": "zhi4 su4", "sentence": "我们要提高国民的质素", "translation": "We need to improve the quality of the citizens.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质询", "reading": "zhi4 xun2", "sentence": "议员对部长进行质询", "translation": "The member of parliament questioned the minister.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质证", "reading": "zhi4 zheng4", "sentence": "律师在庭上进行质证", "translation": "The lawyer examined the evidence in court.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质谱", "reading": "zhi4 pu3", "sentence": "实验室正在进行质谱分析", "translation": "The laboratory is conducting mass spectrometry analysis.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质变", "reading": "zhi4 bian4", "sentence": "量变积累到一定程度会引起质变", "translation": "Quantitative change leads to qualitative change when it reaches a certain point.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质铺", "reading": "zhi4 pu4", "sentence": "他把旧表当在质铺里", "translation": "He pawned his old watch at the pawn shop.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质难", "reading": "zhi4 nan4", "sentence": "大家对他这种做法进行质难", "translation": "Everyone blamed him for this approach.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "质点", "reading": "zhi4 dian3", "sentence": "物理学中常把物体看作质点", "translation": "In physics, objects are often treated as point masses.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账册", "reading": "zhang4 ce4", "sentence": "会计正在仔细核对账册", "translation": "The accountant is carefully checking the account book.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账房", "reading": "zhang4 fang2", "sentence": "他每天都在账房里忙碌", "translation": "He is busy in the accounts office every day.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账期", "reading": "zhang4 qi1", "sentence": "公司给客户三个月账期", "translation": "The company gives customers a three-month credit period.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账本", "reading": "zhang4 ben3", "sentence": "这本账本记录了所有开支", "translation": "This account book records all expenses.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账款", "reading": "zhang4 kuan3", "sentence": "请尽快确认这笔账款。", "translation": "Please confirm this payment as soon as possible.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账目", "reading": "zhang4 mu4", "sentence": "会计正在核对公司账目。", "translation": "The accountant is checking the company's financial records.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账载", "reading": "zhang4 zai3", "sentence": "此金额与账载记录相符。", "translation": "This amount matches the records per book.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "账面", "reading": "zhang4 mian4", "sentence": "公司的账面利润很可观。", "translation": "The company's book profit is quite substantial.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌咒", "reading": "du3 zhou4", "sentence": "他当众赌咒绝不撒谎。", "translation": "He swore to God in public that he was not lying.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌坊", "reading": "du3 fang1", "sentence": "古装剧里常有赌坊的场景。", "translation": "Period dramas often feature scenes of gambling houses.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌城", "reading": "du3 cheng2", "sentence": "拉斯维加斯是著名的赌城。", "translation": "Las Vegas is a famous casino town.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌场", "reading": "du3 chang3", "sentence": "他经常去赌场碰运气。", "translation": "He often goes to the casino to try his luck.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌客", "reading": "du3 ke4", "sentence": "赌场里有很多疯狂的赌客。", "translation": "There are many crazy gamblers in the casino.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌局", "reading": "du3 ju2", "sentence": "这一场赌局让他输了很多钱。", "translation": "He lost a lot of money in this game of chance.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌徒", "reading": "du3 tu2", "sentence": "他是个沉迷游戏的赌徒。", "translation": "He is a gambler addicted to games.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌本", "reading": "du3 ben3", "sentence": "他把最后的赌本都输光了。", "translation": "He lost all his gambling money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌桌", "reading": "du3 zhuo1", "sentence": "人们围坐在赌桌旁下注。", "translation": "People sit around the gambling table to place bets.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌棍", "reading": "du3 gun4", "sentence": "那个赌棍骗走了大家不少钱。", "translation": "That professional gambler cheated everyone out of a lot of money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌气", "reading": "du3 qi4", "sentence": "别为了这点小事赌气。", "translation": "Don't act in a fit of pique over such a small matter.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌注", "reading": "du3 zhu4", "sentence": "他们把房子作为了赌注。", "translation": "They used the house as a stake.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌烂", "reading": "du3 lan4", "sentence": "他这副态度真让人赌烂。", "translation": "His attitude is really ticking me off.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌狗", "reading": "du3 gou3", "sentence": "别再借钱给那个赌狗了。", "translation": "Stop lending money to that degenerate gambler.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌球", "reading": "du3 qiu2", "sentence": "世界杯期间很多人参与赌球。", "translation": "Many people participate in sports betting during the World Cup.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌窝", "reading": "du3 wo1", "sentence": "警察端掉了一个隐蔽的赌窝。", "translation": "The police raided a hidden gamblers' den.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌约", "reading": "du3 yue1", "sentence": "我们立下赌约谁输谁请客。", "translation": "We made a bet that whoever loses will treat the other.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌资", "reading": "du3 zi1", "sentence": "他筹集了大量的赌资。", "translation": "He raised a large amount of gambling money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌钱", "reading": "du3 qian2", "sentence": "你应该劝他不要赌钱。", "translation": "You should advise him not to gamble.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌斗", "reading": "du3 dou4", "sentence": "两人在街头为了利益赌斗。", "translation": "The two fought in the street for profit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赌鬼", "reading": "du3 gui3", "sentence": "他是个无可救药的赌鬼。", "translation": "He is a hopeless gambling addict.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖以", "reading": "lai4 yi3", "sentence": "空气是我们赖以生存的重要资源", "translation": "Air is an important resource we rely on to survive.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖婚", "reading": "lai4 hun1", "sentence": "他因为赖婚被大家看不起", "translation": "He is looked down upon by everyone because he went back on his marriage contract.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖安", "reading": "Lai4 an1", "sentence": "我的美国朋友名字叫赖安", "translation": "My American friend's name is Ryan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖斯", "reading": "Lai4 si1", "sentence": "赖斯是前任美国国务卿", "translation": "Rice is a former US Secretary of State.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖特", "reading": "Lai4 te4", "sentence": "赖特正在书房里写作业", "translation": "Wright is doing his homework in the study.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖皮", "reading": "lai4 pi2", "sentence": "输了游戏就赖皮是不对的", "translation": "It is wrong to be shameless when you lose a game.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖脸", "reading": "lai4 lian3", "sentence": "他总是赖脸不肯离开这里", "translation": "He is always shameless and refuses to leave here.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赖账", "reading": "lai4 zhang4", "sentence": "借钱之后不准赖账", "translation": "You are not allowed to renege on a debt after borrowing money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赚取", "reading": "zhuan4 qu3", "sentence": "这家公司通过出口赚取外汇", "translation": "This company makes a profit by exporting goods.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赚哄", "reading": "zhuan4 hong3", "sentence": "他专门用假货来赚哄顾客", "translation": "He specializes in using fake goods to cheat customers.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赚得", "reading": "zhuan4 de2", "sentence": "他辛苦工作赚得不少钱", "translation": "He earned a lot of money through hard work.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赚头", "reading": "zhuan4 tou5", "sentence": "做这个小生意没多少赚头", "translation": "There isn't much profit in doing this small business.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赙仪", "reading": "fu4 yi2", "sentence": "我们去参加葬礼并送了赙仪", "translation": "We attended the funeral and gave a monetary gift.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "购汇", "reading": "gou4 hui4", "sentence": "他去银行办理了购汇业务", "translation": "He went to the bank to handle the foreign exchange purchase.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "购得", "reading": "gou4 de2", "sentence": "他终于购得心仪的房子", "translation": "He finally purchased the house he liked.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "购货", "reading": "gou4 huo4", "sentence": "经理正在安排下周的购货", "translation": "The manager is arranging the purchase of goods for next week.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛事", "reading": "sai4 shi4", "sentence": "这场赛事吸引了很多人观看", "translation": "This competition attracted many people to watch.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛制", "reading": "sai4 zhi4", "sentence": "这次比赛的赛制非常公平", "translation": "The tournament system of this competition is very fair.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛博", "reading": "sai4 bo2", "sentence": "赛博朋克风格非常受欢迎", "translation": "Cyberpunk style is very popular.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛场", "reading": "sai4 chang3", "sentence": "运动员们正在赛场上奔跑", "translation": "The athletes are running on the racetrack.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛季", "reading": "sai4 ji4", "sentence": "新赛季马上就要开始了", "translation": "The new season is about to start.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛扬", "reading": "Sai4 yang2", "sentence": "我的电脑使用的是赛扬处理器", "translation": "My computer uses a Celeron processor.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛会", "reading": "sai4 hui4", "sentence": "村里每年都会举行盛大的赛会", "translation": "The village holds a grand religious procession every year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛段", "reading": "sai4 duan4", "sentence": "这是自行车比赛的最后一个赛段", "translation": "This is the final stage of the cycling race.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛特", "reading": "Sai4 te4", "sentence": "赛特是一个非常聪明的男孩", "translation": "Seth is a very smart boy.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛程", "reading": "sai4 cheng2", "sentence": "这份赛程安排得很紧凑", "translation": "This competition schedule is very tight.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛船", "reading": "sai4 chuan2", "sentence": "河面上正在举行一场赛船", "translation": "A boat race is taking place on the river.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛艇", "reading": "sai4 ting3", "sentence": "他非常喜欢看奥林匹克赛艇", "translation": "He really likes watching Olympic rowing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛车", "reading": "sai4 che1", "sentence": "我哥哥特别喜欢看赛车", "translation": "My older brother really likes watching auto races.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛道", "reading": "sai4 dao4", "sentence": "这条赛道非常考验技术", "translation": "This race course really tests one's skills.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛马", "reading": "sai4 ma3", "sentence": "周末我们去公园看赛马", "translation": "We are going to the park to watch horse racing this weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赛点", "reading": "sai4 dian3", "sentence": "他此时此刻拿到了赛点", "translation": "He has reached match point at this very moment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘婿", "reading": "zhui4 xu4", "sentence": "他作为赘婿在岳父家生活", "translation": "He lives at his father-in-law's house as a son-in-law.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘物", "reading": "zhui4 wu4", "sentence": "这些东西简直是赘物", "translation": "These things are simply superfluous.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘生", "reading": "zhui4 sheng1", "sentence": "皮肤上长了一个赘生", "translation": "An excrescence has grown on the skin.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘疣", "reading": "zhui4 you2", "sentence": "他手指上长了一个赘疣", "translation": "He has a wart on his finger.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘瘤", "reading": "zhui4 liu2", "sentence": "医生帮他切除了赘瘤", "translation": "The doctor removed the wart for him.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘言", "reading": "zhui4 yan2", "sentence": "以上都是我的赘言", "translation": "The above are all my superfluous words.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘词", "reading": "zhui4 ci2", "sentence": "文章里有很多赘词", "translation": "There are many superfluous words in the article.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘语", "reading": "zhui4 yu3", "sentence": "请不要说这些赘语", "translation": "Please do not say these superfluous words.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘述", "reading": "zhui4 shu4", "sentence": "不必对此再作赘述", "translation": "There is no need to say more about this.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赘余", "reading": "zhui4 yu2", "sentence": "这段文字显得有些赘余", "translation": "This passage seems somewhat superfluous.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赠予", "reading": "zeng4 yu3", "sentence": "他决定将名画赠予博物馆", "translation": "He decided to give the famous painting to the museum.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赠品", "reading": "zeng4 pin3", "sentence": "超市购物满额有赠品", "translation": "There is a gift if you spend enough at the supermarket.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赠款", "reading": "zeng4 kuan3", "sentence": "学校收到了政府的赠款", "translation": "The school received a grant from the government.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赠礼", "reading": "zeng4 li3", "sentence": "这是我为你准备的赠礼", "translation": "This is a gift I prepared for you.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赠芍", "reading": "zeng4 shao2", "sentence": "他送她花是想赠芍", "translation": "He gave her flowers because he wanted to give peonies.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赞丹", "reading": "Zan4 dan1", "sentence": "赞丹是一座美丽的城市", "translation": "Zaandam is a beautiful city.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赞助", "reading": "zan4 zhu4", "sentence": "公司愿意赞助这次活动", "translation": "The company is willing to sponsor this event.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赞普", "reading": "zan4 pu3", "sentence": "赞普是古代吐蕃的国王", "translation": "Tsenpo was the king of ancient Tibet.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赞飨", "reading": "zan4 xiang3", "sentence": "古人举行祭祀时常会诵读赞飨。", "translation": "Ancient people often recited sacrificial prayers during ceremonies.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赢利", "reading": "ying2 li4", "sentence": "这家小店去年的赢利非常可观。", "translation": "The profit of this small shop last year was quite substantial.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赢球", "reading": "ying2 qiu2", "sentence": "我们球队今天终于赢球了。", "translation": "Our team finally won the match today.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赢面", "reading": "ying2 mian4", "sentence": "这场比赛我们队的赢面很大。", "translation": "Our team has a high chance of winning this game.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赃物", "reading": "zang1 wu4", "sentence": "警察在仓库里发现了赃物。", "translation": "The police found the stolen goods in the warehouse.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赑屃", "reading": "bi4 xi4", "sentence": "公园门口有一座巨大的赑屃石雕。", "translation": "There is a huge stone statue of a Bixi at the park entrance.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赎价", "reading": "shu2 jia4", "sentence": "他支付了高昂的赎价取回了古董。", "translation": "He paid a high price to redeem the antique.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赎回", "reading": "shu2 hui2", "sentence": "他想把抵押的房子赎回。", "translation": "He wants to redeem the mortgaged house.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赎款", "reading": "shu2 kuan3", "sentence": "绑匪打电话来索要赎款。", "translation": "The kidnapper called to demand the ransom.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赎罪", "reading": "shu2 zui4", "sentence": "他做慈善是为了赎罪。", "translation": "He does charity work to atone for his sins.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赎金", "reading": "shu2 jin1", "sentence": "家人凑齐了赎金救出了他。", "translation": "The family gathered the ransom money and rescued him.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赣江", "reading": "Gan4 Jiang1", "sentence": "赣江是江西省最主要的河流。", "translation": "The Gan River is the most important river in Jiangxi Province.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤佬", "reading": "chi4 lao3", "sentence": "别听那个赤佬胡说八道。", "translation": "Don't listen to that scoundrel's nonsense.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤兔", "reading": "Chi4 tu4", "sentence": "传说中吕布骑的是一匹赤兔马。", "translation": "Legend has it that Lu Bu rode a Red Hare horse.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤匪", "reading": "chi4 fei3", "sentence": "这是关于赤匪的历史记录。", "translation": "This is a historical record about red bandits.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤壁", "reading": "Chi4 bi4", "sentence": "三国时期的赤壁之战非常有名。", "translation": "The Battle of Red Cliffs in the Three Kingdoms period is very famous.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤子", "reading": "chi4 zi3", "sentence": "每个婴儿都是纯洁的赤子。", "translation": "Every baby is a pure innocent child.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤手", "reading": "chi4 shou3", "sentence": "他竟然敢赤手对抗歹徒。", "translation": "He actually dared to fight the thug with his bare hands.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤杨", "reading": "chi4 yang2", "sentence": "这种赤杨喜欢生长在湿润的地方。", "translation": "This kind of alder tree likes to grow in damp places.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤潮", "reading": "chi4 chao2", "sentence": "海水发生了严重的赤潮。", "translation": "There was a severe algal bloom in the seawater.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤狐", "reading": "chi4 hu2", "sentence": "森林里有一只漂亮的赤狐。", "translation": "There is a beautiful red fox in the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤眉", "reading": "Chi4 mei2", "sentence": "赤眉军是古代著名的起义军。", "translation": "The Red Eyebrows were a famous rebel army in ancient times.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤诚", "reading": "chi4 cheng2", "sentence": "他向朋友表达了赤诚之心。", "translation": "He expressed his utter sincerity to his friend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤贫", "reading": "chi4 pin2", "sentence": "那些家庭生活在赤贫之中。", "translation": "Those families are living in deep poverty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤足", "reading": "chi4 zu2", "sentence": "他在沙滩上赤足奔跑。", "translation": "He is running barefoot on the beach.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤身", "reading": "chi4 shen1", "sentence": "他赤身跳进水里游泳", "translation": "He jumped into the water naked to swim.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤金", "reading": "chi4 jin1", "sentence": "这枚戒指是赤金做的", "translation": "This ring is made of pure gold.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赤陶", "reading": "chi4 tao2", "sentence": "博物馆里有精美的赤陶", "translation": "There is exquisite terracotta in the museum.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赦令", "reading": "she4 ling4", "sentence": "国王颁布了全国赦令", "translation": "The king issued a national amnesty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赦免", "reading": "she4 mian3", "sentence": "法官决定赦免这个囚犯", "translation": "The judge decided to pardon the prisoner.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赧然", "reading": "nan3 ran2", "sentence": "听到夸奖他赧然一笑", "translation": "He blushed when he heard the compliment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫哲", "reading": "He4 zhe2", "sentence": "赫哲族主要居住在黑龙江", "translation": "The Hezhen people mainly live in Heilongjiang.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫德", "reading": "He4 de2", "sentence": "赫德是清朝海关负责人", "translation": "Hart was the head of the Qing Dynasty customs.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫拉", "reading": "He4 la1", "sentence": "赫拉是希腊神话的天后", "translation": "Hera is the queen in Greek mythology.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫本", "reading": "He4 ben3", "sentence": "赫本是著名的电影明星", "translation": "Hepburn is a famous movie star.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫然", "reading": "he4 ran2", "sentence": "真相赫然出现在眼前", "translation": "The truth appeared before our eyes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫尔", "reading": "He4 er3", "sentence": "赫尔是一位著名的医生", "translation": "Hull is a famous doctor.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫兹", "reading": "He4 zi1", "sentence": "赫兹是频率的计量单位", "translation": "Hertz is the unit of frequency.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赫赫", "reading": "he4 he4", "sentence": "他拥有赫赫的战功", "translation": "He has brilliant military achievements.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赭石", "reading": "zhe3 shi2", "sentence": "画家使用了赭石颜料", "translation": "The painter used ocher pigment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赭衣", "reading": "zhe3 yi1", "sentence": "古代罪犯穿着赭衣", "translation": "In ancient times, criminals wore convict's garb.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走丢", "reading": "zou3 diu1", "sentence": "小狗在公园里走丢了", "translation": "The puppy got lost in the park.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走人", "reading": "zou3 ren2", "sentence": "会议结束大家就走人了", "translation": "Everyone left after the meeting ended.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走低", "reading": "zou3 di1", "sentence": "最近股市持续走低", "translation": "The stock market has been going down lately.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走你", "reading": "zou3 ni3", "sentence": "任务开始了我们走你", "translation": "The mission has started, let's do this!", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走俏", "reading": "zou3 qiao4", "sentence": "这款手机在市场上很走俏", "translation": "This mobile phone sells well in the market.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走偏", "reading": "zou3 pian1", "sentence": "这个计划的方向走偏了", "translation": "The direction of this plan has deviated.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走光", "reading": "zou3 guang1", "sentence": "穿短裙要小心以免走光", "translation": "Be careful when wearing short skirts to avoid exposure.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走入", "reading": "zou3 ru4", "sentence": "他缓缓走入那间屋子", "translation": "He walked slowly into that room.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走势", "reading": "zou3 shi4", "sentence": "股市的走势很不稳定", "translation": "The stock market trend is very unstable.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走卒", "reading": "zou3 zu2", "sentence": "他只是个小小的走卒", "translation": "He is just a small pawn.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走去", "reading": "zou3 qu4", "sentence": "请你向那边走去", "translation": "Please walk over there.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走味", "reading": "zou3 wei4", "sentence": "这瓶汽水已经走味了", "translation": "This bottle of soda has lost its flavor.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走嘴", "reading": "zou3 zui3", "sentence": "我刚才不小心走嘴了", "translation": "I had a slip of the tongue just now.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走子", "reading": "zou3 zi3", "sentence": "下棋时一定要看准走子", "translation": "You must look carefully when making a move in chess.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走字", "reading": "zou3 zi4", "sentence": "这块表走字很快", "translation": "This watch runs fast.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走宝", "reading": "zou3 bao3", "sentence": "这次我真的走宝了", "translation": "I really missed out on something valuable this time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走山", "reading": "zou3 shan1", "sentence": "大雨导致了严重的走山", "translation": "The heavy rain caused a serious landslide.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走强", "reading": "zou3 qiang2", "sentence": "美元汇率正在走强", "translation": "The US dollar exchange rate is strengthening.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走形", "reading": "zou3 xing2", "sentence": "这双鞋子已经走形了", "translation": "These shoes have gone out of shape.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走心", "reading": "zou3 xin1", "sentence": "做事情一定要走心", "translation": "You must take care when doing things.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走扇", "reading": "zou3 shan4", "sentence": "这扇窗户好像走扇了", "translation": "This window seems not to be closing properly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走掉", "reading": "zou3 diao4", "sentence": "他刚才已经走掉了", "translation": "He has already left.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走时", "reading": "zou3 shi2", "sentence": "这块表走时很准", "translation": "This watch keeps time accurately.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走板", "reading": "zou3 ban3", "sentence": "他唱歌总是容易走板", "translation": "He always tends to be off the beat when singing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走查", "reading": "zou3 cha2", "sentence": "经理正在进行系统走查", "translation": "The manager is conducting a system walkthrough.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走样", "reading": "zou3 yang4", "sentence": "这个方案已经走样了", "translation": "This plan has lost its original shape.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走步", "reading": "zou3 bu4", "sentence": "饭后去公园走步吧", "translation": "Let's go for a walk in the park after dinner.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走水", "reading": "zou3 shui3", "sentence": "那个水管又走水了", "translation": "That water pipe is leaking again.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走漏", "reading": "zou3 lou4", "sentence": "千万不能走漏消息", "translation": "You must not let the news leak out.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走狗", "reading": "zou3 gou3", "sentence": "猎人带着他的走狗", "translation": "The hunter brought his hunting dog.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走兽", "reading": "zou3 shou4", "sentence": "森林里有很多走兽", "translation": "There are many animals in the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走相", "reading": "zou3 xiang4", "sentence": "最近太累导致走相了", "translation": "I have been too tired lately and lost my good looks.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走眼", "reading": "zou3 yan3", "sentence": "这次投资是我走眼了", "translation": "I made a mistake with this investment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走票", "reading": "zou3 piao4", "sentence": "他业余时间喜欢去戏院走票。", "translation": "He likes to perform as an amateur at the theater in his spare time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走禽", "reading": "zou3 qin2", "sentence": "鸵鸟是世界上著名的走禽。", "translation": "Ostriches are the world's most famous flightless birds.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走秀", "reading": "zou3 xiu4", "sentence": "那个模特正在台上参加走秀。", "translation": "That model is participating in a fashion show on stage.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走穴", "reading": "zou3 xue2", "sentence": "这位歌手经常去全国各地走穴。", "translation": "This singer often tours the country performing at various venues.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走红", "reading": "zou3 hong2", "sentence": "这部电影最近在网上走红了。", "translation": "This movie has become popular online recently.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走索", "reading": "zou3 suo3", "sentence": "马戏团的演员正在表演走索。", "translation": "The circus performer is doing a tightrope walking act.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走线", "reading": "zou3 xian4", "sentence": "他打算通过走线的方式去美国。", "translation": "He intends to migrate to the US illegally through dangerous routes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走绳", "reading": "zou3 sheng2", "sentence": "她在公园练习走绳保持平衡。", "translation": "She is practicing tightrope walking in the park to keep her balance.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走肾", "reading": "zou3 shen4", "sentence": "医生诊断这名男孩患有走肾。", "translation": "The doctor diagnosed the boy with retractile testicle.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走色", "reading": "zou3 se4", "sentence": "这件衣服洗过后有点走色。", "translation": "This piece of clothing lost some color after washing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走访", "reading": "zou3 fang3", "sentence": "领导下乡去走访贫困家庭。", "translation": "The leader went to the countryside to visit poor families.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走调", "reading": "zou3 diao4", "sentence": "他唱歌的时候总是容易走调。", "translation": "He always tends to go out of tune when singing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走读", "reading": "zou3 du2", "sentence": "我的弟弟在附近学校走读。", "translation": "My younger brother attends a nearby school as a day student.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走跌", "reading": "zou3 die1", "sentence": "最近市场的猪肉价格一直在走跌。", "translation": "Pork prices in the market have been trending downward recently.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走道", "reading": "zou3 dao4", "sentence": "请不要在车辆走道上玩耍。", "translation": "Please do not play on the pavement.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走避", "reading": "zou3 bi4", "sentence": "看到坏人大家都纷纷走避。", "translation": "When seeing the bad guys, everyone ran away.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走量", "reading": "zou3 liang4", "sentence": "这家超市靠走量来赚取利润。", "translation": "This supermarket relies on high-volume sales to make a profit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走错", "reading": "zou3 cuo4", "sentence": "我因为看错地图走错了方向。", "translation": "I went the wrong way because I misread the map.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走险", "reading": "zou3 xian3", "sentence": "做生意不能为了钱盲目走险。", "translation": "In business, one should not take risks blindly just for money.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走音", "reading": "zou3 yin1", "sentence": "你的吉他音准不对，走音了。", "translation": "Your guitar is not tuned correctly; it is off-key.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走题", "reading": "zou3 ti2", "sentence": "他在演讲时有点走题了。", "translation": "He got a bit off-topic during his speech.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走风", "reading": "zou3 feng1", "sentence": "这件事千万不能走风。", "translation": "This matter must absolutely not be leaked.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走马", "reading": "zou3 ma3", "sentence": "古代的将军喜欢骑着战马走马。", "translation": "Ancient generals liked to ride their war horses.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走高", "reading": "zou3 gao1", "sentence": "近期股票市场的价格持续走高。", "translation": "Stock market prices have been rising continuously recently.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "走鬼", "reading": "zou3 gui3", "sentence": "城管来了，小贩们都成了走鬼。", "translation": "When the city inspectors arrived, the vendors all became unlicensed street runners.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赳赳", "reading": "jiu1 jiu1", "sentence": "战士们赳赳向前走去", "translation": "The soldiers marched forward valiantly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴任", "reading": "fu4 ren4", "sentence": "他明天就要赴任了", "translation": "He is going to take up his new post tomorrow.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴宴", "reading": "fu4 yan4", "sentence": "她今晚要赴宴", "translation": "She is going to attend a banquet tonight.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴会", "reading": "fu4 hui4", "sentence": "经理去外地赴会", "translation": "The manager went to another city to attend a meeting.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴死", "reading": "fu4 si3", "sentence": "英雄无畏地赴死", "translation": "The hero met death fearlessly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴约", "reading": "fu4 yue1", "sentence": "我正准备去赴约", "translation": "I am getting ready to keep an appointment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴美", "reading": "fu4 Mei3", "sentence": "他明年打算赴美留学", "translation": "He plans to go to the United States for study next year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴考", "reading": "fu4 kao3", "sentence": "考生们陆续赴考", "translation": "The examinees are going to the exam one after another.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴台", "reading": "fu4 Tai2", "sentence": "这是他第一次赴台", "translation": "This is his first time visiting Taiwan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赴华", "reading": "fu4 Hua2", "sentence": "许多商人选择赴华投资", "translation": "Many businessmen choose to visit China to invest.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起亚", "reading": "Qi3 ya4", "sentence": "他刚买了一辆起亚汽车", "translation": "He just bought a Kia car.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起价", "reading": "qi3 jia4", "sentence": "这辆出租车起价十元", "translation": "This taxi has an initial price of ten yuan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起先", "reading": "qi3 xian1", "sentence": "起先我不同意这个计划", "translation": "At first I did not agree with this plan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起兵", "reading": "qi3 bing1", "sentence": "将军下令起兵攻打敌方", "translation": "The general ordered the troops to deploy for battle.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起名", "reading": "qi3 ming2", "sentence": "爷爷给小孙子起名", "translation": "Grandfather is naming his little grandson.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起圈", "reading": "qi3 juan4", "sentence": "农夫正在地里起圈", "translation": "The farmer is removing manure from the pen.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起夜", "reading": "qi3 ye4", "sentence": "老人晚上经常起夜", "translation": "The old man often gets up at night to urinate.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起始", "reading": "qi3 shi3", "sentence": "这是工程的起始阶段", "translation": "This is the starting stage of the project.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起家", "reading": "qi3 jia1", "sentence": "他靠做生意起家", "translation": "He started his business by doing trade.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起小", "reading": "qi3 xiao3", "sentence": "他起小就喜欢画画", "translation": "He has liked painting since childhood.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起居", "reading": "qi3 ju1", "sentence": "注意保持良好的起居习惯", "translation": "Pay attention to maintaining good everyday habits.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起底", "reading": "qi3 di3", "sentence": "警察正在对嫌疑人起底", "translation": "The police are uncovering the hidden facts about the suspect.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起意", "reading": "qi3 yi4", "sentence": "他见财起意抢了钱", "translation": "He conceived a scheme to steal money when he saw the wealth.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起手", "reading": "qi3 shou3", "sentence": "这件工作应该如何起手", "translation": "How should one set about this work?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起扑", "reading": "qi3 pu1", "sentence": "这一杆起扑打得很好", "translation": "This chip shot was played very well.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起效", "reading": "qi3 xiao4", "sentence": "这种药吃了很快就能起效", "translation": "This medicine will start working quickly after you take it.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起敬", "reading": "qi3 jing4", "sentence": "我对他的勇气肃然起敬", "translation": "I feel a sense of respect for his courage.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起毛", "reading": "qi3 mao2", "sentence": "这件旧毛衣表面有些起毛", "translation": "The surface of this old sweater has some fluff.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起爆", "reading": "qi3 bao4", "sentence": "工人们准备引爆装置起爆", "translation": "The workers are preparing the device for detonation.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起获", "reading": "qi3 huo4", "sentence": "警方在仓库里起获了赃物", "translation": "The police seized the stolen goods in the warehouse.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起球", "reading": "qi3 qiu2", "sentence": "这件衣服穿久了容易起球", "translation": "This piece of clothing pills easily after being worn for a long time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起用", "reading": "qi3 yong4", "sentence": "公司决定起用年轻的经理", "translation": "The company decided to promote a young manager.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起疑", "reading": "qi3 yi2", "sentence": "他的奇怪行为让我开始起疑", "translation": "His strange behavior made me start to feel suspicious.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起皮", "reading": "qi3 pi2", "sentence": "冬天天气干燥皮肤容易起皮", "translation": "In winter the weather is dry and skin tends to peel.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起磁", "reading": "qi3 ci2", "sentence": "这种金属在电流下会起磁", "translation": "This kind of metal will become magnetized under an electric current.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起种", "reading": "qi3 zhong3", "sentence": "做面包前需要先培养起种", "translation": "You need to cultivate a starter before making bread.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起稿", "reading": "qi3 gao3", "sentence": "我先帮他起稿一份计划书", "translation": "I will help him draft a proposal first.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起粟", "reading": "qi3 su4", "sentence": "听到恐怖故事我全身起粟", "translation": "I got goose bumps all over when I heard the horror story.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起航", "reading": "qi3 hang2", "sentence": "轮船已经准备好准备起航", "translation": "The ship is ready to set sail.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起色", "reading": "qi3 se4", "sentence": "他的病情最近终于有了起色", "translation": "His condition has finally taken a turn for the better recently.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起草", "reading": "qi3 cao3", "sentence": "律师正在帮我们起草合同", "translation": "The lawyer is helping us draft the contract.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起落", "reading": "qi3 luo4", "sentence": "人生总是会有各种起落", "translation": "Life is always full of ups and downs.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起号", "reading": "qi3 hao4", "sentence": "他每天都在努力经营起号", "translation": "He is working hard to build up his account every day.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起见", "reading": "qi3 jian4", "sentence": "出于安全起见请锁好门", "translation": "For the sake of safety please lock the door.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起讫", "reading": "qi3 qi4", "sentence": "请写下这个项目的起讫时间", "translation": "Please write down the start and end dates of this project.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起誓", "reading": "qi3 shi4", "sentence": "他向大家起誓会改过自新", "translation": "He vowed to everyone that he would turn over a new leaf.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起课", "reading": "qi3 ke4", "sentence": "古人遇到难题喜欢起课算卦", "translation": "Ancient people liked to practice divination when they encountered problems.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起讲", "reading": "qi3 jiang3", "sentence": "爷爷坐在椅子上开始起讲", "translation": "Grandpa sat on the chair and began to tell the story.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起跑", "reading": "qi3 pao3", "sentence": "裁判哨声一响大家立刻起跑", "translation": "The runners started running as soon as the referee whistled.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起跳", "reading": "qi3 tiao4", "sentence": "他在起跳时动作非常标准", "translation": "His form was perfect when he took off for the jump.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起迄", "reading": "qi3 qi4", "sentence": "合同的起迄日期确定了吗", "translation": "Have the start and end dates of the contract been confirmed?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起重", "reading": "qi3 zhong4", "sentence": "这台机器可以起重重物", "translation": "This machine can lift heavy objects.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起锚", "reading": "qi3 mao2", "sentence": "船长下令立刻起锚出发", "translation": "The captain ordered to weigh anchor and set sail immediately.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起开", "reading": "qi3 kai5", "sentence": "你挡着路了快点起开", "translation": "You are blocking the way, get out of the way quickly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起降", "reading": "qi3 jiang4", "sentence": "机场跑道允许飞机起降", "translation": "The airport runway allows aircraft to take off and land.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起头", "reading": "qi3 tou2", "sentence": "这件事由谁来起头呢", "translation": "Who is going to start this matter?", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "起哄", "reading": "qi3 hong4", "sentence": "大家不要在台下起哄", "translation": "Everyone, please do not heckle off the stage.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趁便", "reading": "chen4 bian4", "sentence": "我正好趁便去书店看看", "translation": "I will take the opportunity to visit the bookstore.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趁势", "reading": "chen4 shi4", "sentence": "我们要趁势扩大业务", "translation": "We must take advantage of the favorable situation to expand our business.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趁手", "reading": "chen4 shou3", "sentence": "这把剪刀用着很趁手", "translation": "These scissors are very convenient to use.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超凡", "reading": "chao1 fan2", "sentence": "他的绘画技术非常超凡", "translation": "His painting technique is out of the ordinary.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超前", "reading": "chao1 qian2", "sentence": "这个设计理念过于超前", "translation": "This design concept is too far ahead of its time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超升", "reading": "chao1 sheng1", "sentence": "他渴望心灵得到超升", "translation": "He longs for spiritual exaltation.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超员", "reading": "chao1 yuan2", "sentence": "这辆公交车已经超员了", "translation": "This bus is already overcrowded.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超售", "reading": "chao1 shou4", "sentence": "航空公司经常因为超售被投诉", "translation": "Airlines are often complained about due to overbooking.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超商", "reading": "chao1 shang1", "sentence": "我去楼下的超商买水", "translation": "I am going to the convenience store downstairs to buy water.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超导", "reading": "chao1 dao3", "sentence": "科学家正在研究超导材料", "translation": "Scientists are researching superconducting materials.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超常", "reading": "chao1 chang2", "sentence": "他展现了超常的记忆力", "translation": "He showed exceptional memory.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超度", "reading": "chao1 du4", "sentence": "他认为艺术可以超度苦难", "translation": "He believes that art can transcend suffering.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超弦", "reading": "chao1 xian2", "sentence": "物理学中存在超弦理论", "translation": "Superstring theory exists in physics.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超我", "reading": "chao1 wo3", "sentence": "超我是人格的一部分", "translation": "The superego is a part of personality.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超拔", "reading": "chao1 ba2", "sentence": "他的才华在同龄人中超拔", "translation": "His talent is outstanding among his peers.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超期", "reading": "chao1 qi1", "sentence": "图书馆的书不能超期归还", "translation": "Library books cannot be returned past the due date.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超标", "reading": "chao1 biao1", "sentence": "工厂排放标准绝对不能超标", "translation": "Factory emission standards must absolutely not exceed the limit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超模", "reading": "chao1 mo2", "sentence": "她是一位很有名的超模", "translation": "She is a very famous supermodel.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超然", "reading": "chao1 ran2", "sentence": "他对名利表现得十分超然", "translation": "He is very detached from fame and wealth.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超生", "reading": "chao1 sheng1", "sentence": "请你高抬贵手让他超生", "translation": "Please show mercy and let him go.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超产", "reading": "chao1 chan3", "sentence": "工厂本月成功完成了超产", "translation": "The factory successfully exceeded its production goal this month.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超界", "reading": "chao1 jie4", "sentence": "生物学将真核生物列为超界", "translation": "Biology classifies eukaryotes as a superkingdom.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超等", "reading": "chao1 deng3", "sentence": "这件商品属于超等品质", "translation": "This product is of superior quality.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超算", "reading": "chao1 suan4", "sentence": "科学家正在使用超算进行模拟", "translation": "Scientists are using supercomputing to run simulations.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超绝", "reading": "chao1 jue2", "sentence": "他的绘画技巧简直超绝", "translation": "His painting technique is truly surpassing.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超纲", "reading": "chao1 gang1", "sentence": "考试题目不应该涉及超纲内容", "translation": "Exam questions should not include content beyond the syllabus.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超联", "reading": "chao1 lian2", "sentence": "他加入了当地的职业超联", "translation": "He joined the local professional superleague.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超声", "reading": "chao1 sheng1", "sentence": "医生建议我去做个超声检查", "translation": "The doctor suggested I get an ultrasound exam.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超脱", "reading": "chao1 tuo1", "sentence": "他看淡人生显得非常超脱", "translation": "He looks at life with great detachment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超英", "reading": "chao1 ying1", "sentence": "孩子们都非常崇拜电影里的超英", "translation": "Children all admire the superheroes in the movies.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超译", "reading": "chao1 yi4", "sentence": "这本书的翻译属于超译风格", "translation": "The translation of this book takes many liberties with the original.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超卖", "reading": "chao1 mai4", "sentence": "航空公司因为超卖导致乘客滞留", "translation": "The airline stranded passengers due to overbooking.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超跑", "reading": "chao1 pao3", "sentence": "他开着一辆红色的超跑", "translation": "He is driving a red supercar.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超车", "reading": "chao1 che1", "sentence": "他在高速公路上违规超车", "translation": "He overtook another car illegally on the highway.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超载", "reading": "chao1 zai4", "sentence": "货车严重超载是不安全的", "translation": "It is unsafe for a truck to be seriously overloaded.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超迁", "reading": "chao1 qian1", "sentence": "他因为表现出色获得超迁", "translation": "He was promoted multiple ranks at once due to his excellent performance.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超雄", "reading": "chao1 xiong2", "sentence": "那个人的性格表现得非常超雄", "translation": "That person's personality is explosively aggressive.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超频", "reading": "chao1 pin2", "sentence": "游戏玩家经常会给电脑超频", "translation": "Gamers often overclock their computers.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超马", "reading": "chao1 ma3", "sentence": "他报名参加了下周的超马比赛", "translation": "He signed up for next week's ultramarathon.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "超龄", "reading": "chao1 ling2", "sentence": "他因为超龄不能参加比赛", "translation": "He cannot participate in the competition because he is overage.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越侨", "reading": "Yue4 qiao2", "sentence": "这里生活着许多越南越侨", "translation": "Many Vietnamese expats live here.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越共", "reading": "Yue4 gong4", "sentence": "他正在研究越共的历史", "translation": "He is studying the history of the Communist Party of Vietnam.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越冬", "reading": "yue4 dong1", "sentence": "候鸟飞往南方越冬", "translation": "Migratory birds fly south to pass the winter.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越国", "reading": "Yue4 guo2", "sentence": "春秋时期有个强大的越国", "translation": "There was a powerful Yue state during the Spring and Autumn period.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越境", "reading": "yue4 jing4", "sentence": "他因为越境被警察抓住了", "translation": "He was caught by the police for crossing the border illegally.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越席", "reading": "yue4 xi2", "sentence": "他没有越席就离开了房间", "translation": "He left the room without leaving his seat.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越式", "reading": "Yue4 shi4", "sentence": "这家餐厅提供正宗越式咖啡", "translation": "This restaurant serves authentic Vietnamese-style coffee.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越战", "reading": "Yue4 zhan4", "sentence": "他写了一本书记录越战历史", "translation": "He wrote a book recording the history of the Vietnam War.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越文", "reading": "Yue4 wen2", "sentence": "我正在努力学习基础越文", "translation": "I am working hard to learn basic Vietnamese.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越橘", "reading": "yue4 ju2", "sentence": "森林里长着很多红色的越橘", "translation": "There are many red cowberries growing in the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越权", "reading": "yue4 quan2", "sentence": "员工不能越权处理这个项目", "translation": "Employees cannot go beyond their authority to handle this project.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越瓜", "reading": "yue4 gua1", "sentence": "这种长条形的瓜叫做越瓜", "translation": "This long-shaped melon is called snake melon.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越界", "reading": "yue4 jie4", "sentence": "那条狗不小心越界跑出去了", "translation": "That dog accidentally crossed the border and ran out.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越发", "reading": "yue4 fa1", "sentence": "天色越发暗了下来", "translation": "The sky was getting increasingly dark.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越礼", "reading": "yue4 li3", "sentence": "这种行为在宴会上显得越礼", "translation": "This kind of behavior seems to overstep etiquette at a banquet.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越级", "reading": "yue4 ji2", "sentence": "他成绩很好所以申请越级", "translation": "His grades are very good so he applied to skip a grade.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越职", "reading": "yue4 zhi2", "sentence": "他不应该越职干涉其他部门", "translation": "He should not exceed his authority to interfere with other departments.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越轨", "reading": "yue4 gui3", "sentence": "他的言行已经严重越轨", "translation": "His words and actions have seriously gone off the track.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越过", "reading": "yue4 guo4", "sentence": "我们必须越过那座高山", "translation": "We must cross over that high mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越障", "reading": "yue4 zhang4", "sentence": "运动员在比赛中努力越障", "translation": "The athletes are working hard to surmount obstacles in the competition.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "越飞", "reading": "Yue4 fei1", "sentence": "越飞是当年苏联的重要外交官", "translation": "Joffe was an important Soviet diplomat at that time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趑趄", "reading": "zi1 ju1", "sentence": "他受伤了只能趑趄前行", "translation": "He was injured and could only advance with difficulty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趔趄", "reading": "lie4 qie5", "sentence": "醉汉喝多了走路有点趔趄", "translation": "The drunk man was staggering a bit as he walked.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶工", "reading": "gan3 gong1", "sentence": "为了完成订单大家都在赶工", "translation": "Everyone is working against the clock to finish the order.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶巧", "reading": "gan3 qiao3", "sentence": "我们正好赶巧在车站见面", "translation": "We just happened to meet at the station by chance.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶忙", "reading": "gan3 mang2", "sentence": "看到下雨他赶忙收起衣服", "translation": "Seeing it was raining, he hurried to collect the clothes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶早", "reading": "gan3 zao3", "sentence": "天要黑了我们得赶早出发", "translation": "It is getting dark, we need to set off as soon as possible.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶海", "reading": "gan3 hai3", "sentence": "周末大家都去海边赶海", "translation": "Everyone goes to the beach to gather seafood on the weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶羊", "reading": "gan3 yang2", "sentence": "牧民正在草原上赶羊回家。", "translation": "The herdsman is driving the sheep home on the grassland.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶考", "reading": "gan3 kao3", "sentence": "古代书生常为了赶考长途跋涉。", "translation": "In ancient times, scholars often traveled long distances to take the imperial examination.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶脚", "reading": "gan3 jiao3", "sentence": "他年轻时曾以赶脚为生。", "translation": "He made a living by working as a porter when he was young.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶赴", "reading": "gan3 fu4", "sentence": "救援队正迅速赶赴灾区。", "translation": "The rescue team is quickly hurrying to the disaster area.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶超", "reading": "gan3 chao1", "sentence": "我们要努力赶超先进水平。", "translation": "We must strive to overtake the advanced levels.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶跑", "reading": "gan3 pao3", "sentence": "小狗把院子里的猫赶跑了。", "translation": "The puppy drove the cat out of the yard.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赶车", "reading": "gan3 che1", "sentence": "爷爷年轻时很会赶车。", "translation": "Grandpa was very good at driving a horse-drawn cart when he was young.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵国", "reading": "Zhao4 Guo2", "sentence": "赵国在战国时期势力很强。", "translation": "The State of Zhao was very powerful during the Warring States Period.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵宋", "reading": "Zhao4 Song4", "sentence": "许多名家都研究赵宋历史。", "translation": "Many scholars study the history of the Song Dynasty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵客", "reading": "Zhao4 ke4", "sentence": "他读过不少描写赵客的诗歌。", "translation": "He has read many poems describing the knights of Zhao.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵岐", "reading": "Zhao4 Qi2", "sentence": "赵岐是研究孟子的专家。", "translation": "Zhao Qi is an expert in the study of Mencius.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵括", "reading": "Zhao4 Kuo4", "sentence": "赵括因为纸上谈兵而战败。", "translation": "Zhao Kuo was defeated because he only knew how to talk about military strategy on paper.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵晔", "reading": "Zhao4 Ye4", "sentence": "赵晔撰写了吴越春秋。", "translation": "Zhao Ye wrote the History of the Southern States Wu and Yue.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵构", "reading": "Zhao4 Gou4", "sentence": "赵构是南宋的第一位皇帝。", "translation": "Zhao Gou was the first emperor of the Southern Song Dynasty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵县", "reading": "Zhao4 Xian4", "sentence": "赵县有一座非常有名的桥。", "translation": "There is a very famous bridge in Zhao County.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵翼", "reading": "Zhao4 Yi4", "sentence": "赵翼是清代著名的史学家。", "translation": "Zhao Yi was a famous historian in the Qing Dynasty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵薇", "reading": "Zhao4 Wei1", "sentence": "很多人都喜欢看赵薇演的戏。", "translation": "Many people like watching the dramas played by Zhao Wei.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵云", "reading": "Zhao4 Yun2", "sentence": "赵云在长坂坡表现很英勇。", "translation": "Zhao Yun performed heroically at Changban slope.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "赵高", "reading": "Zhao4 Gao1", "sentence": "赵高曾导致秦朝迅速灭亡。", "translation": "Zhao Gao once caused the rapid fall of the Qin Dynasty.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趣事", "reading": "qu4 shi4", "sentence": "他讲了一个工作中的趣事。", "translation": "He told an entertaining anecdote from his work.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趣剧", "reading": "qu4 ju4", "sentence": "周末我们去看了场趣剧。", "translation": "We went to see a farce over the weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趣闻", "reading": "qu4 wen2", "sentence": "报纸上刊登了一则生活趣闻。", "translation": "The newspaper published a funny life news item.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋光", "reading": "qu1 guang1", "sentence": "很多昆虫都有趋光性。", "translation": "Many insects have the characteristic of being attracted to light.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋冷", "reading": "qu1 leng3", "sentence": "两国关系近期开始趋冷。", "translation": "Relations between the two countries have recently begun to cool.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋力", "reading": "qu1 li4", "sentence": "创新是企业发展的趋力。", "translation": "Innovation is the driving force of corporate development.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋势", "reading": "qu1 shi4", "sentence": "这是一种非常明显的流行趋势", "translation": "This is a very obvious trend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋同", "reading": "qu1 tong2", "sentence": "两地文化正在不断趋同", "translation": "The cultures of the two places are converging.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋向", "reading": "qu1 xiang4", "sentence": "市场价格有上涨的趋向", "translation": "Market prices show a trend of rising.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋奉", "reading": "qu1 feng4", "sentence": "他不屑于向权贵趋奉", "translation": "He disdains fawning on the powerful.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋时", "reading": "qu1 shi2", "sentence": "年轻人总是喜欢趋时", "translation": "Young people always like to follow current trends.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋缓", "reading": "qu1 huan3", "sentence": "通货膨胀开始趋缓了", "translation": "Inflation has begun to slow down.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋近", "reading": "qu1 jin4", "sentence": "数值正在趋近于零", "translation": "The value is approaching zero.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趋附", "reading": "qu1 fu4", "sentence": "他为了利益而去趋附权贵", "translation": "He ingratiates himself with the powerful for profit.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足利", "reading": "Zu2 li4", "sentence": "足利家族在日本很有名", "translation": "The Ashikaga family is very famous in Japan.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足协", "reading": "zu2 xie2", "sentence": "他去足协参加了会议", "translation": "He went to the soccer association for a meeting.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足印", "reading": "zu2 yin4", "sentence": "雪地上留下了深浅不一的足印", "translation": "There are footprints of varying depths on the snow.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足坛", "reading": "zu2 tan2", "sentence": "他在国际足坛很有名气", "translation": "He is very famous in the world of soccer.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足尖", "reading": "zu2 jian1", "sentence": "芭蕾舞演员常用足尖站立", "translation": "Ballet dancers often stand on their tiptoes.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足弓", "reading": "zu2 gong1", "sentence": "扁平足的人足弓很低", "translation": "People with flat feet have low arches.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足控", "reading": "zu2 kong4", "sentence": "他自称是一个足控", "translation": "He calls himself a foot fetishist.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足月", "reading": "zu2 yue4", "sentence": "这孩子是足月出生的", "translation": "This child was born full-term.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足本", "reading": "zu2 ben3", "sentence": "我买到了这本书的足本", "translation": "I bought the unabridged version of this book.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足岁", "reading": "zu2 sui4", "sentence": "孩子今年已经五足岁了", "translation": "The child is five years old this year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足浴", "reading": "zu2 yu4", "sentence": "晚上泡脚有助于足浴养生", "translation": "Soaking feet at night is helpful for foot bath health.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足疗", "reading": "zu2 liao2", "sentence": "工作一天后去做个足疗", "translation": "Go for a foot massage after a day of work.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足癣", "reading": "zu2 xuan3", "sentence": "他因为穿运动鞋得了足癣", "translation": "He got athlete's foot from wearing sneakers.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足色", "reading": "zu2 se4", "sentence": "这块金子是足色的", "translation": "This piece of gold is of standard purity.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足见", "reading": "zu2 jian4", "sentence": "这足见他非常有诚意", "translation": "This goes to show that he is very sincere.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足赤", "reading": "zu2 chi4", "sentence": "这是纯度极高的足赤", "translation": "This is pure gold of very high purity.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足迹", "reading": "zu2 ji4", "sentence": "他留下了成功的足迹", "translation": "He left behind footprints of success.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足量", "reading": "zu2 liang4", "sentence": "请确保药物的服用量足量。", "translation": "Please ensure the dosage of the medicine is sufficient.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足金", "reading": "zu2 jin1", "sentence": "这枚戒指是纯度极高的足金。", "translation": "This ring is made of pure gold with very high purity.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "足额", "reading": "zu2 e2", "sentence": "公司会按时足额支付工资。", "translation": "The company will pay wages in full on time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趴伏", "reading": "pa1 fu2", "sentence": "猫咪正安静地趴伏在地上。", "translation": "The cat is quietly crouching on the ground.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趴窝", "reading": "pa1 wo1", "sentence": "那只老母鸡又在窝里趴窝了。", "translation": "That old hen is sitting in the nest to lay eggs again.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趴踢", "reading": "pa1 ti5", "sentence": "我们周末一起去参加趴踢吧。", "translation": "Let us go to a party together this weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趴体", "reading": "pa1 ti3", "sentence": "他们昨晚举办了一场热闹的趴体。", "translation": "They held a lively party last night.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趺坐", "reading": "fu1 zuo4", "sentence": "老和尚正在寺庙里闭眼趺坐。", "translation": "The old monk is sitting in the lotus position with his eyes closed in the temple.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趼子", "reading": "jian3 zi5", "sentence": "他手掌上因为练琴磨出了趼子。", "translation": "He developed calluses on his palms from practicing the piano.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趼足", "reading": "jian3 zu2", "sentence": "他常年奔波，双脚尽是趼足。", "translation": "He travels all year round, and his feet are covered with calluses.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趾尖", "reading": "zhi3 jian1", "sentence": "她轻轻地踮起趾尖走过去。", "translation": "She tiptoed over gently.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趾甲", "reading": "zhi3 jia3", "sentence": "你的趾甲长得太快了。", "translation": "Your toenails are growing too fast.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趾疔", "reading": "zhi3 ding1", "sentence": "这颗趾疔疼得他无法走路。", "translation": "This boil on his toe makes it impossible for him to walk.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "趿拉", "reading": "ta1 la5", "sentence": "他趿拉着拖鞋在走廊里走动。", "translation": "He is walking in the hallway wearing his slippers like babouches.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跂坐", "reading": "qi4 zuo4", "sentence": "古人有时也喜欢随意跂坐。", "translation": "People in ancient times also liked to sit with their legs dangling freely at times.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跂想", "reading": "qi3 xiang3", "sentence": "大家都在跂想好消息的到来。", "translation": "Everyone is anxiously expecting the arrival of good news.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跂訾", "reading": "qi3 zi3", "sentence": "他总是固执己见，显得非常跂訾。", "translation": "He is always stubborn and appears very opinionated.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跂跂", "reading": "qi2 qi2", "sentence": "草丛里有很多小虫在跂跂爬行。", "translation": "There are many small insects crawling in the grass.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跋扈", "reading": "ba2 hu4", "sentence": "他作风跋扈，很难与人共事。", "translation": "He is domineering and very difficult to work with.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跋杯", "reading": "ba2 bei1", "sentence": "他在庙里虔诚地向神明跋杯。", "translation": "He is devoutly casting moon blocks before the deity in the temple.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跋涉", "reading": "ba2 she4", "sentence": "他们翻山越岭，长途跋涉。", "translation": "They trudged over mountains and across ridges on a long journey.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跋语", "reading": "ba2 yu3", "sentence": "这本书的跋语写得非常精彩。", "translation": "The postscript of this book is written very brilliantly.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌份", "reading": "die1 fen4", "sentence": "在这种场合说错话真跌份。", "translation": "It is really losing face to say the wrong thing on such an occasion.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌停", "reading": "die1 ting2", "sentence": "这只股票今天不幸跌停了。", "translation": "This stock unfortunately hit the daily lower limit today.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌价", "reading": "die1 jia4", "sentence": "由于供过于求，商品开始跌价。", "translation": "Due to oversupply, the price of the goods began to fall.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌坐", "reading": "die1 zuo4", "sentence": "他脚下一滑跌坐在地上", "translation": "He slipped and dropped into a seated position on the floor.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌宕", "reading": "die1 dang4", "sentence": "他性格跌宕不羁很有个性", "translation": "He has an uninhibited personality and is very unique.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌市", "reading": "die1 shi4", "sentence": "大家都很担心最近的跌市", "translation": "Everyone is very worried about the recent falling stock prices.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌幅", "reading": "die1 fu2", "sentence": "今年金价的跌幅很大", "translation": "The decline in gold prices is significant this year.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌扑", "reading": "die1 pu1", "sentence": "小孩子走路容易跌扑", "translation": "Small children are prone to tumbling while walking.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌断", "reading": "die1 duan4", "sentence": "他不小心从楼梯跌断了腿", "translation": "He accidentally fell down the stairs and broke his leg.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌水", "reading": "die1 shui3", "sentence": "这里有一处人工跌水", "translation": "There is an artificial waterfall here.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌破", "reading": "die1 po4", "sentence": "股价已经跌破了发行价", "translation": "The stock price has fallen below the issue price.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌至", "reading": "die1 zhi4", "sentence": "气温已经跌至零度以下", "translation": "The temperature has fallen to below zero.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌足", "reading": "die1 zu2", "sentence": "他气得直跌足叹息", "translation": "He was so angry that he stamped his feet and sighed.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌跤", "reading": "die1 jiao1", "sentence": "他在雪地上不小心跌跤了", "translation": "He accidentally fell down on the snow.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌进", "reading": "die1 jin4", "sentence": "他一不留神跌进了水坑", "translation": "He wasn't paying attention and fell into a puddle.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跌风", "reading": "die1 feng1", "sentence": "现在市场上弥漫着跌风", "translation": "The market is currently filled with a trend of falling prices.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跏趺", "reading": "jia1 fu1", "sentence": "大师正在静室里跏趺", "translation": "The master is sitting in the lotus position in the quiet room.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑出", "reading": "pao3 chu1", "sentence": "小狗从大门跑出去了", "translation": "The puppy ran out of the gate.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑刀", "reading": "pao3 dao1", "sentence": "他穿上跑刀去滑冰场", "translation": "He put on his racing skates and went to the skating rink.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑分", "reading": "pao3 fen1", "sentence": "我想给新手机跑分看看", "translation": "I want to benchmark my new phone.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑味", "reading": "pao3 wei4", "sentence": "咖啡放久了会跑味", "translation": "Coffee loses its flavor if left for too long.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑咖", "reading": "pao3 ka1", "sentence": "周末我喜欢去跑咖", "translation": "I like to go to coffee shops on the weekends.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑团", "reading": "pao3 tuan2", "sentence": "我们今晚约了去跑团", "translation": "We have an appointment to play a tabletop RPG tonight.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑垒", "reading": "pao3 lei3", "sentence": "他在关键时刻加速跑垒", "translation": "He accelerated to run between the bases at a critical moment.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑官", "reading": "pao3 guan1", "sentence": "他花钱到处跑官", "translation": "He spends money everywhere trying to buy a government post.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑掉", "reading": "pao3 diao4", "sentence": "小偷看到警察就跑掉了", "translation": "The thief ran away as soon as he saw the police.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑法", "reading": "pao3 fa3", "sentence": "他练习了很久跑步的跑法", "translation": "He has been practicing his running style for a long time.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑票", "reading": "pao3 piao4", "sentence": "议员在表决时跑票了", "translation": "The councilor voted against the party line during the vote.", "model": "gemini-3.1-flash-lite", "added": "2026-11-30"}
+{"word": "跑者", "reading": "pao3 zhe3", "sentence": "那个跑者每天早晨都去公园锻炼。", "translation": "That runner goes to the park to exercise every morning.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑肚", "reading": "pao3 du4", "sentence": "他吃了变质的食物今天一直跑肚。", "translation": "He ate spoiled food and has been having diarrhea all day.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑腿", "reading": "pao3 tui3", "sentence": "老板经常让我出去帮他跑腿。", "translation": "The boss often asks me to go out and run errands for him.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑赢", "reading": "pao3 ying2", "sentence": "这只基金今年成功跑赢了市场。", "translation": "This fund successfully outperformed the market this year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑走", "reading": "pao3 zou3", "sentence": "小偷看到警察来马上跑走了。", "translation": "The thief ran away immediately when he saw the police coming.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑路", "reading": "pao3 lu4", "sentence": "老板欠了太多钱居然连夜跑路了。", "translation": "The boss owed too much money and actually ran away overnight.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑遍", "reading": "pao3 bian4", "sentence": "摄影师跑遍了祖国的名山大川。", "translation": "The photographer traveled all over the famous mountains and rivers of the motherland.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑酷", "reading": "pao3 ku4", "sentence": "年轻人喜欢在墙头练习跑酷。", "translation": "Young people like to practice parkour on the walls.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑表", "reading": "pao3 biao3", "sentence": "体育老师手里拿着一个跑表。", "translation": "The PE teacher is holding a stopwatch in his hand.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑电", "reading": "pao3 dian4", "sentence": "这辆老汽车最近总是跑电。", "translation": "This old car has been having electrical leakage recently.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑鞋", "reading": "pao3 xie2", "sentence": "我需要去买一双新的跑鞋。", "translation": "I need to buy a pair of new running shoes.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跑马", "reading": "pao3 ma3", "sentence": "草原上的人们每年都举行跑马比赛。", "translation": "People on the grassland hold horse races every year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跗猴", "reading": "fu1 hou2", "sentence": "树枝上有一只可爱的跗猴。", "translation": "There is a cute tarsier on the branch.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跛子", "reading": "bo3 zi5", "sentence": "那个跛子走路的时候一晃一晃的。", "translation": "That lame person wobbles when walking.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跛脚", "reading": "bo3 jiao3", "sentence": "他走路一瘸一拐是因为脚受伤了，有点跛脚。", "translation": "He walks with a limp because his foot is injured and he is a bit lame.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跛足", "reading": "bo3 zu2", "sentence": "小狗的左腿受伤了导致它有点跛足。", "translation": "The puppy's left leg was injured, causing it to be slightly lame.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "距角", "reading": "ju4 jiao3", "sentence": "天文学家正在计算行星的最大距角。", "translation": "Astronomers are calculating the maximum elongation of the planet.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟丢", "reading": "gen1 diu1", "sentence": "森林里雾太大我差点跟丢了朋友。", "translation": "The fog was too heavy in the forest and I almost lost track of my friend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟人", "reading": "gen1 ren2", "sentence": "古代的女子希望能嫁一个好人家跟人。", "translation": "Women in ancient times hoped to marry into a good family.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟包", "reading": "gen1 bao1", "sentence": "旧社会富家少爷出门总带着跟包。", "translation": "Rich young masters in the old society always brought footmen with them when going out.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟差", "reading": "gen1 chai1", "sentence": "大人出门办事身边总跟着几个跟差。", "translation": "When adults went out on business, they were always accompanied by several attendants.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟从", "reading": "gen1 cong2", "sentence": "我们要坚定不移地跟从党的领导。", "translation": "We must unswervingly follow the leadership of the Party.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟手", "reading": "gen1 shou3", "sentence": "他顺手关上门跟手把钥匙放在桌上。", "translation": "He closed the door and right after that put the key on the table.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟投", "reading": "gen1 tou2", "sentence": "这家创业公司吸引了很多机构跟投。", "translation": "This startup attracted many institutions to co-invest.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟拍", "reading": "gen1 pai1", "sentence": "摄制组决定全程跟拍选手的比赛过程。", "translation": "The production team decided to document the contestants' competition process all the way through.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟斗", "reading": "gen1 dou5", "sentence": "小男孩在草地上翻了一个跟斗。", "translation": "The little boy turned a somersault on the grass.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟注", "reading": "gen1 zhu4", "sentence": "他看了看牌决定跟注。", "translation": "He looked at his cards and decided to match the bet.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟监", "reading": "gen1 jian1", "sentence": "警方对嫌疑人展开了跟监。", "translation": "The police initiated surveillance on the suspect.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟腱", "reading": "gen1 jian4", "sentence": "运动员在训练中不小心拉伤了跟腱。", "translation": "The athlete accidentally strained his Achilles tendon during training.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟脚", "reading": "gen1 jiao3", "sentence": "这双新鞋穿起来很舒服也很跟脚。", "translation": "These new shoes are very comfortable and fit the feet perfectly when walking.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟随", "reading": "gen1 sui2", "sentence": "小狗总是跟随在主人身后。", "translation": "The puppy always follows behind its owner.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟头", "reading": "gen1 tou5", "sentence": "走路不小心就会摔跟头。", "translation": "If you are not careful while walking, you will take a tumble.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跟风", "reading": "gen1 feng1", "sentence": "买股票不要盲目跟风。", "translation": "Do not blindly follow the trend when buying stocks.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "迹线", "reading": "ji4 xian4", "sentence": "物理老师在黑板上画出了一道迹线。", "translation": "The physics teacher drew a trajectory on the blackboard.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "迹证", "reading": "ji4 zheng4", "sentence": "警方在现场搜集到了重要的迹证。", "translation": "The police collected important traces at the scene.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨上", "reading": "kua4 shang4", "sentence": "他跨上自行车骑向远方。", "translation": "He mounted his bicycle and rode into the distance.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨刀", "reading": "kua4 dao1", "sentence": "著名演员应邀为好友的演唱会跨刀。", "translation": "The famous actor was invited to make a guest appearance in his friend's concert.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨境", "reading": "kua4 jing4", "sentence": "现在很多人喜欢进行跨境网购。", "translation": "Many people nowadays like to do cross-border online shopping.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨度", "reading": "kua4 du4", "sentence": "这座桥的跨度非常大。", "translation": "The span of this bridge is very large.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨径", "reading": "kua4 jing4", "sentence": "这根梁的跨径符合设计标准。", "translation": "The span of this beam meets the design standards.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨栏", "reading": "kua4 lan2", "sentence": "他在运动会上参加了男子跨栏。", "translation": "He participated in the men's hurdles at the sports meeting.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨步", "reading": "kua4 bu4", "sentence": "他向前跨步接住了皮球。", "translation": "He took a step forward and caught the ball.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨洲", "reading": "kua4 zhou1", "sentence": "这是一次跨洲的文化交流活动。", "translation": "This is an intercontinental cultural exchange activity.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨界", "reading": "kua4 jie4", "sentence": "这家公司近年来积极发展跨界合作。", "translation": "This company has actively developed cross-border cooperation in recent years.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨灶", "reading": "kua4 zao4", "sentence": "人们常用青出于蓝来形容没有跨灶。", "translation": "People often use the idiom to describe not surpassing one's father.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨足", "reading": "kua4 zu2", "sentence": "那家科技公司最近开始跨足金融业。", "translation": "That tech company recently started entering the financial industry.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨距", "reading": "kua4 ju4", "sentence": "工程师仔细计算了桥梁的跨距。", "translation": "The engineer carefully calculated the span of the bridge.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨院", "reading": "kua4 yuan4", "sentence": "老人坐在古老四合院的跨院里晒太阳。", "translation": "The old man sat in the lateral court of the traditional courtyard house to sunbathe.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跨鹤", "reading": "kua4 he4", "sentence": "古代文人常在诗词中借跨鹤表达隐逸之志。", "translation": "Ancient scholars often used riding a crane in poems to express the aspiration of reclusion.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪下", "reading": "gui4 xia5", "sentence": "求婚时他单膝跪下向女友表白。", "translation": "He knelt down on one knee to confess his love to his girlfriend when proposing.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪乳", "reading": "gui4 ru3", "sentence": "羊羔跪乳象征感恩孝顺。", "translation": "The lamb kneeling to suckle symbolizes gratitude and filial piety.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪伏", "reading": "gui4 fu2", "sentence": "那只小狗在草地上跪伏。", "translation": "That puppy crouched down on the grass.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪倒", "reading": "gui4 dao3", "sentence": "他激动得一下子跪倒在地。", "translation": "He was so emotional that he fell to his knees on the ground.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪叩", "reading": "gui4 kou4", "sentence": "信徒们在神像前跪叩祈福。", "translation": "The believers kowtowed before the deity to pray for blessings.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪坐", "reading": "gui4 zuo4", "sentence": "她习惯在榻榻米上跪坐。", "translation": "She is used to sitting in a kneeling position on tatami.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪拜", "reading": "gui4 bai4", "sentence": "古代人们进宫需要跪拜行礼。", "translation": "In ancient times, people had to kowtow and salute when entering the palace.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪毯", "reading": "gui4 tan3", "sentence": "老人膝盖不好所以垫了跪毯。", "translation": "The elderly person used a prayer mat because of bad knees.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跪祷", "reading": "gui4 dao3", "sentence": "她安静地跪祷祈求平安。", "translation": "She knelt in prayer to ask for peace.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路亚", "reading": "lu4 ya4", "sentence": "周末我和朋友一起去玩路亚。", "translation": "My friend and I went lure fishing together over the weekend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路向", "reading": "lu4 xiang4", "sentence": "公司未来的路向需要讨论。", "translation": "The future direction of the company needs to be discussed.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路堤", "reading": "lu4 di1", "sentence": "大雨冲刷着铁路旁的路堤。", "translation": "Heavy rain was washing away the embankment beside the railway.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路堑", "reading": "lu4 qian4", "sentence": "这段高速公路穿过了深路堑。", "translation": "This section of the highway passes through a deep cutting.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路子", "reading": "lu4 zi5", "sentence": "做这件事情有很多好路子。", "translation": "There are many good methods to do this thing.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路径", "reading": "lu4 jing4", "sentence": "公园里的小路径通向湖边。", "translation": "The small path in the park leads to the lakeside.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路得", "reading": "Lu4 de2", "sentence": "圣经里记载了路得的故事。", "translation": "The story of Ruth is recorded in the Bible.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路政", "reading": "lu4 zheng4", "sentence": "工作人员正在进行路政巡查。", "translation": "The staff members are conducting road administration patrols.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路数", "reading": "lu4 shu4", "sentence": "他做生意的路数非常灵活。", "translation": "His approach to doing business is very flexible.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路易", "reading": "Lu4 yi4", "sentence": "法国历史上有很多个路易。", "translation": "There were many Louises in French history.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路条", "reading": "lu4 tiao2", "sentence": "过去出行需要开具特别的路条。", "translation": "In the past, traveling required a special travel pass.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路桩", "reading": "lu4 zhuang1", "sentence": "汽车不小心撞上了路桩。", "translation": "The car accidentally hit the bollard.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路权", "reading": "lu4 quan2", "sentence": "转弯车辆应当让直行车享有路权。", "translation": "Turning vehicles should yield the right of way to straight-moving cars.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路杀", "reading": "lu4 sha1", "sentence": "我们需要采取措施减少路杀。", "translation": "We need to take measures to reduce roadkill.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路氹", "reading": "Lu4 dang4", "sentence": "澳门路氹建有很多大型酒店。", "translation": "Many large hotels are built in Cotai, Macau.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路况", "reading": "lu4 kuang4", "sentence": "出门前请先查看今天的路况。", "translation": "Please check today's road conditions before going out.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路演", "reading": "lu4 yan3", "sentence": "新电影的主演正在进行路演。", "translation": "The lead actors of the new movie are doing a promotional roadshow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路灯", "reading": "lu4 deng1", "sentence": "夜深了路灯亮了起来", "translation": "The street lamps lit up late at night.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路环", "reading": "Lu4 huan2", "sentence": "周末我去路环游玩", "translation": "I went to Coloane for sightseeing on the weekend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路由", "reading": "lu4 you2", "sentence": "请检查网络路由设置", "translation": "Please check the network routing settings.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路税", "reading": "lu4 shui4", "sentence": "今年我的车要交路税了", "translation": "I need to pay the road tax for my car this year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路缘", "reading": "lu4 yuan2", "sentence": "车子不小心撞上了路缘", "translation": "The car accidentally hit the curb.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路考", "reading": "lu4 kao3", "sentence": "我明天要参加汽车路考", "translation": "I am taking the driving test tomorrow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路虎", "reading": "Lu4 hu3", "sentence": "他刚刚买了一辆路虎", "translation": "He just bought a Land Rover.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路冲", "reading": "lu4 chong1", "sentence": "这栋房子面临路冲的问题", "translation": "This house faces the problem of a T-intersection street layout.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路费", "reading": "lu4 fei4", "sentence": "这次出差的路费很高", "translation": "The travel expenses for this business trip are high.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路轨", "reading": "lu4 gui3", "sentence": "工人们在维修铁轨路轨", "translation": "The workers are repairing the railway tracks.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路透", "reading": "Lu4 tou4", "sentence": "路透发布了最新消息", "translation": "Reuters released the latest news.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路遇", "reading": "lu4 yu4", "sentence": "我在路上偶然路遇老友", "translation": "I met an old friend by chance on the way.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路锥", "reading": "lu4 zhui1", "sentence": "施工队在路上摆了路锥", "translation": "The construction crew placed traffic cones on the road.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路队", "reading": "lu4 dui4", "sentence": "小学生们排着整齐的路队回家", "translation": "The primary school students walked home in a neat procession.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路障", "reading": "lu4 zhang4", "sentence": "警察在前方设置了路障", "translation": "The police set up a roadblock ahead.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "路霸", "reading": "lu4 ba4", "sentence": "交警严厉打击公路路霸", "translation": "Traffic police severely crack down on highway thugs.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳井", "reading": "tiao4 jing3", "sentence": "古代故事里常有人跳井", "translation": "In ancient stories, people often jump into wells.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳伞", "reading": "tiao4 san3", "sentence": "伞兵们正在进行跳伞训练", "translation": "The paratroopers are conducting parachute training.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳价", "reading": "tiao4 jia4", "sentence": "市场上的蔬菜突然跳价了", "translation": "Vegetable prices in the market suddenly jumped.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳崖", "reading": "tiao4 ya2", "sentence": "电影里的主角不小心跳崖", "translation": "The main character in the movie accidentally jumped off a cliff.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳弹", "reading": "tiao4 dan4", "sentence": "靶场上偶尔会出现跳弹", "translation": "Ricochets occasionally occur at the shooting range.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳挡", "reading": "tiao4 dang3", "sentence": "老旧的汽车经常发生跳挡", "translation": "Old cars frequently slip out of gear.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳板", "reading": "tiao4 ban3", "sentence": "运动员从跳板上跳入水中", "translation": "The athlete jumped into the water from the springboard.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳梁", "reading": "tiao4 liang2", "sentence": "这些坏蛋还在到处跳梁", "translation": "These villains are still running rampant everywhere.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳棋", "reading": "tiao4 qi2", "sentence": "我和弟弟在家一起玩跳棋", "translation": "My younger brother and I play Chinese checkers together at home.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳楼", "reading": "tiao4 lou2", "sentence": "遇到困难绝不能选择跳楼。", "translation": "Never choose to jump from a building when facing difficulties.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳水", "reading": "tiao4 shui3", "sentence": "他站在泳池边准备跳水。", "translation": "He stood by the pool preparing to dive.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳河", "reading": "tiao4 he2", "sentence": "冲动之下千万不要跳河。", "translation": "Never jump into the river in a moment of impulse.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳票", "reading": "tiao4 piao4", "sentence": "这张支票因为资金不足跳票了。", "translation": "This check bounced due to insufficient funds.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳级", "reading": "tiao4 ji2", "sentence": "他因为成绩优异申请了跳级。", "translation": "He applied to skip a grade because of his excellent grades.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳脱", "reading": "tiao4 tuo1", "sentence": "我们要学会跳脱传统的思维。", "translation": "We must learn to break free from traditional thinking.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳脚", "reading": "tiao4 jiao3", "sentence": "听到这个消息他气得直跳脚。", "translation": "Hearing this news, he stamped his feet in anger.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳台", "reading": "tiao4 tai2", "sentence": "运动员正走上十米跳台。", "translation": "The athlete is walking up to the ten-meter diving platform.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳蛋", "reading": "tiao4 dan4", "sentence": "她在商店里买了一个跳蛋。", "translation": "She bought a love egg in the store.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳蛛", "reading": "tiao4 zhu1", "sentence": "墙壁上有一只毛茸茸的跳蛛。", "translation": "There is a fluffy jumping spider on the wall.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳视", "reading": "tiao4 shi4", "sentence": "阅读时我们的眼睛会产生跳视。", "translation": "Our eyes produce saccades when reading.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳越", "reading": "tiao4 yue4", "sentence": "这匹马轻松地跳越了栅栏。", "translation": "The horse easily jumped over the fence.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳车", "reading": "tiao4 che1", "sentence": "情况危急时他选择跳车逃生。", "translation": "In a critical situation, he chose to jump from the car to escape.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳轨", "reading": "tiao4 gui3", "sentence": "地铁站发生了一起乘客跳轨事件。", "translation": "A passenger jumped onto the tracks at the subway station.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳进", "reading": "tiao4 jin4", "sentence": "小男孩高兴地跳进水里。", "translation": "The little boy happily plunged into the water.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳远", "reading": "tiao4 yuan3", "sentence": "他在运动会上报名了跳远。", "translation": "He signed up for the long jump at the sports meeting.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳闸", "reading": "tiao4 zha2", "sentence": "家里的空调开太大导致跳闸了。", "translation": "The home air conditioner was turned on too high, causing the circuit breaker to trip.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳电", "reading": "tiao4 dian4", "sentence": "雷雨天气时常常会突然跳电。", "translation": "Power trips often happen suddenly during thunderstorms.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳频", "reading": "tiao4 pin2", "sentence": "这种对讲机采用了先进的跳频技术。", "translation": "This walkie-talkie uses advanced frequency-hopping technology.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳马", "reading": "tiao4 ma3", "sentence": "女运动员正在练习跳马项目。", "translation": "The female athlete is practicing the vault event.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跳高", "reading": "tiao4 gao1", "sentence": "他在学校的跳高比赛中夺得冠军。", "translation": "He won the championship in the school high jump competition.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跺脚", "reading": "duo4 jiao3", "sentence": "他气得在原地直跺脚。", "translation": "He was so angry that he stamped his feet in place.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踅摸", "reading": "xue2 mo5", "sentence": "他在屋子里到处踅摸那把钥匙。", "translation": "He looked around the room everywhere for that key.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踉跄", "reading": "liang4 qiang4", "sentence": "喝醉酒的他走路有些踉跄。", "translation": "He walked a bit falteringly because he was drunk.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏勘", "reading": "ta4 kan1", "sentence": "工程队明天要去现场踏勘。", "translation": "The engineering team is going to inspect the site tomorrow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏垫", "reading": "ta4 dian4", "sentence": "请把门口的踏垫擦干净。", "translation": "Please wipe the doormat clean at the door.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏实", "reading": "ta1 shi5", "sentence": "这份工作让我感到很踏实。", "translation": "This job makes me feel very secure.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏春", "reading": "ta4 chun1", "sentence": "周末我们一起去公园踏春吧。", "translation": "Let us go for a spring hike in the park this weekend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏月", "reading": "ta4 yue4", "sentence": "他喜欢在晚上出门踏月散步。", "translation": "He likes to go for a moonlight walk at night.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏查", "reading": "ta4 cha2", "sentence": "工程队去现场进行实地踏查。", "translation": "The engineering team went to the site to conduct an on-the-spot investigation.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏歌", "reading": "ta4 ge1", "sentence": "村民们围着篝火欢快地踏歌。", "translation": "The villagers sang and danced happily around the bonfire.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏步", "reading": "ta4 bu4", "sentence": "士兵们在操场上练习原地踏步。", "translation": "The soldiers are practicing marking time on the playground.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏看", "reading": "ta4 kan4", "sentence": "经理去新店址踏看了一番。", "translation": "The manager went to inspect the new store location.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏袭", "reading": "ta4 xi2", "sentence": "我们做事不能盲目踏袭旧规。", "translation": "We should not blindly follow old rules in our work.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏访", "reading": "ta4 fang3", "sentence": "记者去灾区进行了深入踏访。", "translation": "The reporter went to the disaster area for an in-depth visit.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏足", "reading": "ta4 zu2", "sentence": "他第一次踏足这片神秘的土地。", "translation": "He set foot on this mysterious land for the first time.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏车", "reading": "ta4 che1", "sentence": "农夫用脚踏车来灌溉田地。", "translation": "The farmer used a treadwheel to irrigate the fields.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踏雪", "reading": "ta4 xue3", "sentence": "冬日里去公园踏雪很有意思。", "translation": "It is a lot of fun to go for a walk in the snow in the park during winter.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "践约", "reading": "jian4 yue1", "sentence": "他是一个十分注重践约的人。", "translation": "He is a person who pays great attention to keeping his promises.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "践踏", "reading": "jian4 ta4", "sentence": "我们不应该随意践踏草坪。", "translation": "We should not trample on the lawn casually.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踝骨", "reading": "huai2 gu3", "sentence": "跑步时他的踝骨不小心扭伤了。", "translation": "His ankle bone was accidentally sprained while running.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踟蹰", "reading": "chi2 chu2", "sentence": "他在门口踟蹰了一会儿才进去。", "translation": "He hesitated at the door for a while before going in.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踢拳", "reading": "ti1 quan2", "sentence": "弟弟最近报名去学习踢拳了。", "translation": "My younger brother recently signed up to learn kickboxing.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踢爆", "reading": "ti1 bao4", "sentence": "这则新闻把当年的黑幕踢爆了。", "translation": "This news completely revealed the dark secrets of that year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踢腿", "reading": "ti1 tui3", "sentence": "教练要求队员每天练习踢腿。", "translation": "The coach asks the team members to practice kicking every day.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踢馆", "reading": "ti1 guan3", "sentence": "那个年轻人去武馆公开踢馆。", "translation": "That young man went to the martial arts school to openly challenge them.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踥踥", "reading": "qie4 qie4", "sentence": "小猫在门前踥踥不前显得很犹豫。", "translation": "The kitten moved back and forth in front of the door, looking very hesitant.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩动", "reading": "cai3 dong4", "sentence": "她轻轻踩动缝纫机的踏板。", "translation": "She gently operated the pedal of the sewing machine.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩奶", "reading": "cai3 nai3", "sentence": "我的小猫正在沙发上踩奶。", "translation": "My kitten is kneading on the sofa.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩水", "reading": "cai3 shui3", "sentence": "他在深水区学会了踩水。", "translation": "He learned how to tread water in the deep end.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩空", "reading": "cai3 kong1", "sentence": "下楼梯时千万别踩空。", "translation": "Be careful not to miss your step when going down the stairs.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩线", "reading": "cai3 xian4", "sentence": "导游经常去景区踩线。", "translation": "Tour guides often go to scenic spots to scout.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩踏", "reading": "cai3 ta4", "sentence": "请不要随意踩踏草坪。", "translation": "Please do not trample on the lawn.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩道", "reading": "cai3 dao4", "sentence": "警察提前去现场踩道。", "translation": "The police went to scout the scene in advance.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩镲", "reading": "cai3 cha3", "sentence": "爵士鼓手用力敲击踩镲。", "translation": "The jazz drummer hits the hi-hat hard.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩雷", "reading": "cai3 lei2", "sentence": "买基金一定要小心踩雷。", "translation": "Be sure to avoid pitfalls when buying mutual funds.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踩点", "reading": "cai3 dian3", "sentence": "我们明天去商场踩点。", "translation": "We are going to case the mall tomorrow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踱步", "reading": "duo2 bu4", "sentence": "他在房间里来回踱步。", "translation": "He paced back and forth in the room.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踊跃", "reading": "yong3 yue4", "sentence": "同学们踊跃报名参加比赛。", "translation": "The students eagerly signed up for the competition.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踶跂", "reading": "di4 zhi1", "sentence": "他那副神情显得十分踶跂。", "translation": "His expression looked rather conceited.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踹共", "reading": "chuai4 gong4", "sentence": "有意见就当面出来踹共。", "translation": "If you have issues, speak your mind face to face.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踺子", "reading": "jian4 zi5", "sentence": "运动员在垫子上翻了个踺子。", "translation": "The athlete did a roundoff on the mat.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹀足", "reading": "die2 zu2", "sentence": "她气得在原地不停蹀足。", "translation": "She was so angry that she kept stamping her feet in place.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹀蹀", "reading": "die2 die2", "sentence": "宫廷舞者迈着蹀蹀的步子。", "translation": "The palace dancers walked in a mincing gait.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹀躞", "reading": "die2 xie4", "sentence": "他们沿着林荫小路缓缓蹀躞。", "translation": "They walked in small steps along the shaded path.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹂躏", "reading": "rou2 lin4", "sentence": "战争无情地蹂躏了这片土地。", "translation": "The war ruthlessly ravaged this land.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹄印", "reading": "ti2 yin4", "sentence": "雪地里留下一串深深的蹄印。", "translation": "A string of deep hoofprints was left in the snow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹄子", "reading": "ti2 zi5", "sentence": "老马的蹄子被石头划破了。", "translation": "The old horse's hoof was scratched by a stone.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹇修", "reading": "jian3 xiu1", "sentence": "多亏这位蹇修促成了美满姻缘。", "translation": "Thanks to this matchmaker, a happy marriage was made.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹇拙", "reading": "jian3 zhuo1", "sentence": "这篇文章的文风略显蹇拙。", "translation": "The writing style of this article is somewhat clumsy.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹇滞", "reading": "jian3 zhi4", "sentence": "他的动作在镜头前显得十分蹇滞。", "translation": "His movements appeared quite awkward in front of the camera.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹇涩", "reading": "jian3 se4", "sentence": "这段古文的字句读起来有些蹇涩。", "translation": "The wording of this classical text reads a bit awkwardly.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹇运", "reading": "jian3 yun4", "sentence": "他感叹自己近年来总是蹇运连连。", "translation": "He lamented that he had been plagued by misfortune in recent years.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹉跎", "reading": "cuo1 tuo2", "sentence": "不要白白蹉跎宝贵的青春时光", "translation": "Do not waste your precious youth in vain.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹊径", "reading": "xi1 jing4", "sentence": "科学研究并没有什么捷径蹊径", "translation": "There are no shortcuts or alternative paths in scientific research.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹊跷", "reading": "qi1 qiao1", "sentence": "这件事情看起来有点蹊跷", "translation": "This matter looks a bit fishy.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹙眉", "reading": "cu4 mei2", "sentence": "听到这个消息他不禁蹙眉", "translation": "Hearing this news, he could not help but frown.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跖骨", "reading": "zhi2 gu3", "sentence": "我的右脚跖骨有点疼痛", "translation": "The metatarsal bones of my right foot hurt a bit.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹒跚", "reading": "pan2 shan1", "sentence": "老人扶着墙壁蹒跚地走着", "translation": "The old person walked unsteadily, holding onto the wall.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹦极", "reading": "beng4 ji2", "sentence": "年轻人非常喜欢玩蹦极", "translation": "Young people really like playing bungee jumping.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹦跳", "reading": "beng4 tiao4", "sentence": "小孩子在客厅里高兴地蹦跳", "translation": "The little child hopped around happily in the living room.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹦跶", "reading": "beng4 da5", "sentence": "他在那里蹦跶不了几天了", "translation": "He won't be able to act up there for many more days.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹦迪", "reading": "beng4 di2", "sentence": "周末晚上年轻人去蹦迪", "translation": "On weekend nights, young people go disco dancing.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹦高", "reading": "beng4 gao1", "sentence": "听到好消息他高兴得蹦高", "translation": "Hearing the good news, he jumped up high with joy.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹬子", "reading": "deng1 zi5", "sentence": "骑自行车时脚要踩稳蹬子", "translation": "When riding a bicycle, your feet should firmly step on the pedals.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹬脚", "reading": "deng1 jiao3", "sentence": "他气得直蹬脚却没办法", "translation": "He stamped his feet in anger but could do nothing about it.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹬腿", "reading": "deng1 tui3", "sentence": "醒来后他习惯性地蹬腿", "translation": "After waking up, he habitually kicked his legs.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭吃", "reading": "ceng4 chi1", "sentence": "他经常去朋友家蹭吃蹭喝", "translation": "He often goes to friends' houses to freeload food and drinks.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭网", "reading": "ceng4 wang3", "sentence": "我在咖啡馆里蹭网办公", "translation": "I used the café's internet connection to work.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭课", "reading": "ceng4 ke4", "sentence": "大学生喜欢去别的专业蹭课", "translation": "College students like to sit in on classes from other majors.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭蹬", "reading": "ceng4 deng4", "sentence": "他一生历经坎坷十分蹭蹬", "translation": "He experienced many hardships and had terrible luck throughout his life.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭车", "reading": "ceng4 che1", "sentence": "下班后我顺便蹭车回家", "translation": "After work, I caught a free ride home.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹭饭", "reading": "ceng4 fan4", "sentence": "今晚去室友宿舍蹭饭吃", "translation": "Tonight I will mooch a meal at my roommate's dorm.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲下", "reading": "dun1 xia4", "sentence": "请大家迅速蹲下来避雨", "translation": "Please everyone squat down quickly to avoid the rain.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲伏", "reading": "dun1 fu2", "sentence": "猎豹在草丛中静静蹲伏", "translation": "The cheetah crouched quietly in the grass.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲守", "reading": "dun1 shou3", "sentence": "记者在门外蹲守大明星", "translation": "Reporters hung around outside the door watching for the major star.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲厕", "reading": "dun1 ce4", "sentence": "这家老店只有传统的蹲厕", "translation": "This old shop only has traditional squat toilets.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲膘", "reading": "dun1 biao1", "sentence": "冬季农户把牛关在棚里蹲膘", "translation": "In winter, farmers keep cows in the shed to fatten them up.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲踞", "reading": "dun1 ju4", "sentence": "那只青蛙蹲踞在荷叶上。", "translation": "That frog is squatting on the lotus leaf.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹲点", "reading": "dun1 dian3", "sentence": "村长去基层蹲点了解情况。", "translation": "The village head went to the grassroots level to stay and understand the situation firsthand.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹴鞠", "reading": "cu4 ju1", "sentence": "古人非常喜欢踢蹴鞠。", "translation": "Ancient people loved playing cuju.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跷家", "reading": "qiao1 jia1", "sentence": "他因为和父母吵架而跷家了。", "translation": "He ran away from home because he argued with his parents.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跷课", "reading": "qiao1 ke4", "sentence": "他今天下午竟然跷课去上网。", "translation": "He actually skipped class this afternoon to surf the internet.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躁动", "reading": "zao4 dong4", "sentence": "台下的观众开始有些躁动。", "translation": "The audience in the audience started to become a bit restless.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躁热", "reading": "zao4 re4", "sentence": "夏天的午后让人感觉十分躁热。", "translation": "Summer afternoons make people feel uncomfortably hot.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躁狂", "reading": "zao4 kuang2", "sentence": "医生诊断他有轻微的躁狂症状。", "translation": "The doctor diagnosed him with mild manic symptoms.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "趸售", "reading": "dun3 shou4", "sentence": "这家商场主要经营商品趸售业务。", "translation": "This mall mainly deals in wholesale business.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "趸批", "reading": "dun3 pi1", "sentence": "老板打算直接从工厂趸批这批货。", "translation": "The boss plans to buy this batch of goods wholesale directly from the factory.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "趸柱", "reading": "dun3 zhu4", "sentence": "大桥的趸柱稳稳地支撑着桥面。", "translation": "The main supporting pillar of the bridge firmly supports the deck.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "趸船", "reading": "dun3 chuan2", "sentence": "码头边停泊着一艘巨大的趸船。", "translation": "A huge barge is moored by the dock.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "趸卖", "reading": "dun3 mai4", "sentence": "这家店只接受大宗商品趸卖。", "translation": "This shop only accepts bulk wholesale selling.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跻身", "reading": "ji1 shen1", "sentence": "公司今年成功跻身行业前三名。", "translation": "The company successfully entered the top three of the industry this year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃升", "reading": "yue4 sheng1", "sentence": "我国的高铁技术实现了跃升。", "translation": "Our country's high-speed rail technology has achieved a leap.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃居", "reading": "yue4 ju1", "sentence": "这家企业跃居全球销量第一。", "translation": "This enterprise vaulted to the global sales number one.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃层", "reading": "yue4 ceng2", "sentence": "他们刚买了一套漂亮的跃层住宅。", "translation": "They just bought a beautiful duplex apartment.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃然", "reading": "yue4 ran2", "sentence": "画家笔下的小鸟跃然纸上。", "translation": "The bird from the painter's brush comes alive on the paper.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃进", "reading": "yue4 jin4", "sentence": "全厂职工都在努力实现生产跃进。", "translation": "All factory workers are striving to achieve a production leap forward.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃迁", "reading": "yue4 qian1", "sentence": "电子在不同能级之间发生跃迁。", "translation": "Electrons transition between different energy levels.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "跃马", "reading": "yue4 ma3", "sentence": "将军骑着战马在草原上跃马飞驰。", "translation": "The general galloped his warhorse across the grassland.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "踯躅", "reading": "zhi2 zhu2", "sentence": "他在十字路口独自踯躅不前。", "translation": "He paced back and forth alone at the crossroads.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躞蹀", "reading": "xie4 die2", "sentence": "宫廷舞者穿着华丽的服装躞蹀入场。", "translation": "The court dancers entered with a mincing gait wearing gorgeous costumes.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑履", "reading": "nie4 lu:3", "sentence": "出门时匆忙，他竟然忘了蹑履。", "translation": "He was in such a rush when going out that he actually forgot to put on his shoes.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑机", "reading": "nie4 ji1", "sentence": "织女坐在古老的蹑机前织布。", "translation": "The weaver sat in front of the ancient silk loom weaving cloth.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑登", "reading": "nie4 deng1", "sentence": "他扶着栏杆轻轻蹑登而上。", "translation": "He held onto the handrail and climbed up lightly.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑脚", "reading": "nie4 jiao3", "sentence": "她生怕吵醒孩子，只好蹑脚走进房间。", "translation": "Fearing she would wake the child, she had to walk cautiously into the room.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑足", "reading": "nie4 zu2", "sentence": "为了不惊动熟睡的猫，他蹑足走过。", "translation": "In order not to disturb the sleeping cat, he walked on tiptoe.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑跟", "reading": "nie4 gen1", "sentence": "这双鞋穿起来有点蹑跟。", "translation": "This pair of shoes feels a bit loose on the heels.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑迹", "reading": "nie4 ji4", "sentence": "侦探在雪地里悄悄蹑迹追寻。", "translation": "The detective quietly followed the tracks in the snow.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑蹀", "reading": "nie4 die2", "sentence": "古代仕女穿着长裙缓缓蹑蹀。", "translation": "Ancient court ladies in long skirts walked with mincing steps.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹑踪", "reading": "nie4 zong1", "sentence": "捕快在夜色中暗暗蹑踪前行。", "translation": "The constable followed closely along behind in the dark night.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿升", "reading": "cuan1 sheng1", "sentence": "今年房价再次快速蹿升。", "translation": "House prices rose rapidly again this year.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿稀", "reading": "cuan1 xi1", "sentence": "他吃了生冷的东西开始蹿稀。", "translation": "He ate raw and cold food and started to have diarrhea.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿红", "reading": "cuan1 hong2", "sentence": "这个年轻演员凭借一部剧蹿红。", "translation": "This young actor became suddenly popular thanks to a TV drama.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿货", "reading": "cuan1 huo4", "sentence": "这款新型智能手机成了市场上的蹿货。", "translation": "This new smartphone has become a product in great demand on the market.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿跳", "reading": "cuan1 tiao4", "sentence": "小兔子在草地上高兴地蹿跳。", "translation": "The little rabbit bounded forward happily on the grass.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿蹦", "reading": "cuan1 beng4", "sentence": "院子里的小狗欢快地蹿蹦。", "translation": "The puppy in the courtyard leaped and bounded joyfully.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "蹿腾", "reading": "cuan1 teng2", "sentence": "猴子在树枝间上蹿腾。", "translation": "The monkey jumped about wildly among the tree branches.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身世", "reading": "shen1 shi4", "sentence": "这本小说详细记录了主人公的身世。", "translation": "This novel records the protagonist's life experience in detail.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身价", "reading": "shen1 jia4", "sentence": "跳槽后他的身价得到了极大的提升。", "translation": "After changing jobs, his social status was greatly enhanced.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身型", "reading": "shen1 xing2", "sentence": "坚持锻炼能帮你保持良好的身型。", "translation": "Insisting on exercise can help you maintain a good body shape.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身姿", "reading": "shen1 zi1", "sentence": "舞蹈演员的身姿非常优美。", "translation": "The dancer's posture is extremely graceful.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身态", "reading": "shen1 tai4", "sentence": "模特优雅的身态吸引了所有目光。", "translation": "The model's elegant pose attracted all eyes.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身才", "reading": "shen1 cai2", "sentence": "他身高体壮，有着一副好身才。", "translation": "He is tall and strong, possessing a fine stature.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身故", "reading": "shen1 gu4", "sentence": "老艺术家于去年秋天不幸身故。", "translation": "The veteran artist unfortunately passed away last autumn.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身教", "reading": "shen1 jiao4", "sentence": "父母应当以言传和身教来教育孩子。", "translation": "Parents should educate children through personal example and precepts.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身板", "reading": "shen1 ban3", "sentence": "爷爷虽然年纪大了，但身板依然硬朗。", "translation": "Although grandpa is old, his body is still robust.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身段", "reading": "shen1 duan4", "sentence": "她跳舞时身段十分优美", "translation": "Her physique was very graceful when she danced.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身法", "reading": "shen1 fa3", "sentence": "他的武术身法非常敏捷", "translation": "His martial arts body movements were very agile.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "身量", "reading": "shen1 liang5", "sentence": "这个孩子的身量长得很快", "translation": "This child is growing in height very fast.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躬履", "reading": "gong1 lu:3", "sentence": "他决定躬履实践这个计划", "translation": "He decided to carry out this plan personally.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躬行", "reading": "gong1 xing2", "sentence": "我们要躬行节约的传统", "translation": "We must personally practice the tradition of thrift.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躬亲", "reading": "gong1 qin1", "sentence": "经理凡事都喜欢躬亲处理", "translation": "The manager likes to attend to everything personally.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躬诣", "reading": "gong1 yi4", "sentence": "他决定躬诣拜访老教授", "translation": "He decided to call on the old professor personally.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躬身", "reading": "gong1 shen1", "sentence": "他向老师躬身表示感谢", "translation": "He bowed to the teacher to show gratitude.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲债", "reading": "duo3 zhai4", "sentence": "他因为欠钱到处躲债", "translation": "He is dodging creditors everywhere because of debts.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲年", "reading": "duo3 nian2", "sentence": "年轻人为了清静选择躲年", "translation": "The young person chose to avoid the New Year hustle for peace and quiet.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲懒", "reading": "duo3 lan3", "sentence": "工作时不要总是躲懒", "translation": "Do not always shy away from work when working.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲穷", "reading": "duo3 qiong2", "sentence": "他去投奔亲戚以此躲穷", "translation": "He went to depend on relatives to escape poverty.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲让", "reading": "duo3 rang4", "sentence": "过马路时要懂得躲让车辆", "translation": "You should know how to step aside for vehicles when crossing the street.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲闪", "reading": "duo3 shan3", "sentence": "看到危险他迅速躲闪", "translation": "Seeing the danger, he evaded quickly.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲开", "reading": "duo3 kai1", "sentence": "遇到这种麻烦最好躲开", "translation": "It is best to stay out of this kind of trouble.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲难", "reading": "duo3 nan4", "sentence": "难民为了安全出门躲难", "translation": "The refugees went out to take refuge for safety.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躲风", "reading": "duo3 feng1", "sentence": "外面风大大家都在躲风", "translation": "The wind outside is strong and everyone is seeking shelter.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺下", "reading": "tang3 xia4", "sentence": "累了一天他躺下就睡着了", "translation": "Tired after a whole day, he lay down and fell asleep.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺倒", "reading": "tang3 dao3", "sentence": "他生病了直接躺倒在床上", "translation": "He fell ill and lay right down on the bed.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺尸", "reading": "tang3 shi1", "sentence": "周末不要总是在家躺尸", "translation": "Do not just lie around doing nothing at home all weekend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺平", "reading": "tang3 ping2", "sentence": "年轻人累了也想偶尔躺平", "translation": "Young people also want to lie down and chill occasionally when tired.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺椅", "reading": "tang3 yi3", "sentence": "他躺在阳台的躺椅上休息", "translation": "He rested on the deck chair on the balcony.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺枪", "reading": "tang3 qiang1", "sentence": "我什么都没说怎么又躺枪了", "translation": "I said nothing, how did I get implicated yet again?", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躺赢", "reading": "tang3 ying2", "sentence": "这场游戏队友太厉害我躺赢了", "translation": "Teammates were so good in this game that I won without effort.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躯干", "reading": "qu1 gan4", "sentence": "人的身体主要包括头部四肢和躯干", "translation": "The human body mainly includes the head, limbs, and trunk.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "躯壳", "reading": "qu1 qiao4", "sentence": "他的灵魂已经离开了这具躯壳。", "translation": "His soul has already left this body.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "軃神", "reading": "duo3 shen2", "sentence": "那个年轻人整天无所事事像个軃神。", "translation": "That young man does nothing all day and acts like a frivolous youth.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车主", "reading": "che1 zhu3", "sentence": "请车主把车停在指定的车位上。", "translation": "Please ask the vehicle owner to park the car in the designated space.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车份", "reading": "che1 fen4", "sentence": "师傅今天还没交够车份。", "translation": "The driver has not paid enough vehicle rental fee today.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车前", "reading": "che1 qian2", "sentence": "路边长了许多车前。", "translation": "Many Chinese plantain herbs are growing by the roadside.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车型", "reading": "che1 xing2", "sentence": "这款新车的车型非常受欢迎。", "translation": "The vehicle model of this new car is very popular.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车夫", "reading": "che1 fu1", "sentence": "老张年轻的时候当过车夫。", "translation": "Old Zhang used to be a cart driver when he was young.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车奴", "reading": "che1 nu2", "sentence": "买车之后他成了真正的车奴。", "translation": "After buying a car, he became a true car slave.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车展", "reading": "che1 zhan3", "sentence": "我们周末一起去看车展吧。", "translation": "Let us go to the auto show together this weekend.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车工", "reading": "che1 gong1", "sentence": "工厂正在招聘经验丰富的车工。", "translation": "The factory is recruiting experienced lathe workers.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车带", "reading": "che1 dai4", "sentence": "自行车车带不小心被扎破了。", "translation": "The bicycle tire was accidentally punctured.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车床", "reading": "che1 chuang2", "sentence": "工人师傅正在操作一台车床。", "translation": "The worker is operating a lathe.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车厂", "reading": "che1 chang3", "sentence": "公交车已经开回车厂了。", "translation": "The bus has already driven back to the depot.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车房", "reading": "che1 fang2", "sentence": "他把汽车停在自家的车房里。", "translation": "He parked his car in his own garage.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车手", "reading": "che1 shou3", "sentence": "那名优秀的车手赢得了比赛。", "translation": "That outstanding racing driver won the race.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车技", "reading": "che1 ji4", "sentence": "这位司机的车技非常娴熟。", "translation": "This driver has very skillful driving skills.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车把", "reading": "che1 ba3", "sentence": "他双手紧紧握住自行车车把。", "translation": "He held the bicycle handlebars tightly with both hands.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车斗", "reading": "che1 dou3", "sentence": "卡车车斗里装满了新鲜蔬菜。", "translation": "The truck bed was filled with fresh vegetables.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车架", "reading": "che1 jia4", "sentence": "这辆旧车架已经不能用了。", "translation": "This old cart frame can no longer be used.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车条", "reading": "che1 tiao2", "sentence": "这辆自行车的车条断了一根。", "translation": "One spoke of this bicycle's wheel is broken.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车标", "reading": "che1 biao1", "sentence": "这辆豪华轿车的车标很醒目。", "translation": "The car logo of this luxury sedan is very eye-catching.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车模", "reading": "che1 mo2", "sentence": "小朋友非常喜欢这个车模。", "translation": "The child likes this model car very much.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车机", "reading": "che1 ji1", "sentence": "新车的车机系统操作很流畅。", "translation": "The new car's infotainment system operates very smoothly.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车检", "reading": "che1 jian3", "sentence": "我的汽车下周该去车检了。", "translation": "My car is due for a vehicle inspection next week.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车次", "reading": "che1 ci4", "sentence": "这条线路上每天有很多车次。", "translation": "There are many train services on this route every day.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车照", "reading": "che1 zhao4", "sentence": "请出示你的车照", "translation": "Please show your vehicle license.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车灯", "reading": "che1 deng1", "sentence": "这辆车的车灯坏了", "translation": "The headlights of this car are broken.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车牌", "reading": "che1 pai2", "sentence": "记下前面那辆车的车牌", "translation": "Note down the license plate of that car in front.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车皮", "reading": "che1 pi2", "sentence": "大批货物装在铁车皮里", "translation": "A large batch of goods is loaded into the iron wagon.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车程", "reading": "che1 cheng2", "sentence": "这次车程需要两小时", "translation": "This trip takes two hours.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车窗", "reading": "che1 chuang1", "sentence": "请把车窗打开透透气", "translation": "Please open the car window for some fresh air.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车筐", "reading": "che1 kuang1", "sentence": "妈妈把菜放在车筐里", "translation": "Mom put the vegetables in the bicycle basket.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车篮", "reading": "che1 lan2", "sentence": "自行车的前面有个车篮", "translation": "There is a bicycle basket in the front of the bike.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车籍", "reading": "che1 ji2", "sentence": "这台新车的车籍在台北", "translation": "The vehicle registration of this new car is in Taipei.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车胎", "reading": "che1 tai1", "sentence": "骑车时要注意车胎气压", "translation": "Pay attention to the tire pressure when riding.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车号", "reading": "che1 hao4", "sentence": "你记得刚才坐的公交车号吗", "translation": "Do you remember the bus number you took just now?", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车行", "reading": "che1 hang2", "sentence": "他在街角开了一家自行车车行", "translation": "He opened a bicycle shop on the street corner.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车裂", "reading": "che1 lie4", "sentence": "古代有一种刑罚叫作车裂", "translation": "In ancient times there was a punishment called being torn apart by chariots.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车贷", "reading": "che1 dai4", "sentence": "他通过银行办理了买车车贷", "translation": "He applied for a car loan through the bank.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车贴", "reading": "che1 tie1", "sentence": "公司这个月发了车贴", "translation": "The company issued a car allowance this month.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车身", "reading": "che1 shen1", "sentence": "这辆跑车的车身线条很流畅", "translation": "The body lines of this sports car are very smooth.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车轴", "reading": "che1 zhou2", "sentence": "这辆推车的车轴需要加点油", "translation": "The axle of this cart needs some oil.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车载", "reading": "che1 zai4", "sentence": "这个音响系统支持车载蓝牙", "translation": "This audio system supports in-car Bluetooth.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车轮", "reading": "che1 lun2", "sentence": "行驶中车轮转得很决", "translation": "The wheels spin fast while driving.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车辕", "reading": "che1 yuan2", "sentence": "老牛用力拉着沉重的车辕", "translation": "The old ox pulled hard on the heavy shafts.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车辙", "reading": "che1 zhe2", "sentence": "泥地里留下了深深的车辙", "translation": "Deep ruts were left in the mud.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车道", "reading": "che1 dao4", "sentence": "请不要在应急车道上停车", "translation": "Please do not park in the emergency lane.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车铃", "reading": "che1 ling2", "sentence": "他按了一下车铃提醒行人", "translation": "He rang the bicycle bell to remind pedestrians.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车钱", "reading": "che1 qian2", "sentence": "下车的时候记得付车钱", "translation": "Remember to pay the fare when getting off.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
+{"word": "车闸", "reading": "che1 zha2", "sentence": "这辆自行车的车闸不太灵敏", "translation": "The brakes of this bicycle are not very sensitive.", "model": "gemini-flash-lite-latest", "added": "2026-11-30"}
