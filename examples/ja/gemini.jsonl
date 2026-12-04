@@ -46676,3 +46676,983 @@
 {"word": "魔剤", "reading": "まざい", "sentence": "徹夜の仕事には魔剤が欠かせない。", "translation": "Energy drinks are essential for working all night.", "model": "gemini-3.1-flash-lite", "added": "2026-12-03"}
 {"word": "ＣＳ", "reading": "シー・エス", "sentence": "山の上でＣＳアンテナを設置する。", "translation": "I am installing a communications satellite antenna on the mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-03"}
 {"word": "外膜", "reading": "がいまく", "sentence": "細胞の外膜を顕微鏡で観察する。", "translation": "I observe the outer membrane of the cell under a microscope.", "model": "gemini-3.1-flash-lite", "added": "2026-12-03"}
+{"word": "馬来", "reading": "マレー", "sentence": "彼は馬来半島の歴史を調べている。", "translation": "He is researching the history of the Malay Peninsula.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "拗れ", "reading": "こじれ", "sentence": "話の拗れを直すのは大変だった。", "translation": "It was tough to resolve the complications in the discussion.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ＸＯ", "reading": "エックス・オー", "sentence": "父の誕生日に高級なＸＯを贈った。", "translation": "I gave my father high-end XO brandy for his birthday.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "Ｌ判", "reading": "エルばん", "sentence": "旅の写真をＬ判で印刷した。", "translation": "I printed out my travel photos in L size.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "糠薄", "reading": "ヌカススキ", "sentence": "道端に糠薄がたくさん生えている。", "translation": "A lot of silver hairgrass is growing along the roadside.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "背子", "reading": "せこ", "sentence": "背子を思う歌が万葉集にある。", "translation": "There is a poem yearning for one's beloved in the Manyoshu.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "Ｈ本", "reading": "エッチぼん", "sentence": "兄の部屋で古いＨ本を見つけた。", "translation": "I found an old adult book in my older brother's room.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "川蜷", "reading": "カワニナ", "sentence": "きれいな小川で川蜷を見つけた。", "translation": "I found freshwater snails in the clean stream.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "水韮", "reading": "ミズニラ", "sentence": "池の浅い水底に水韮が生えている。", "translation": "Japanese quillwort is growing on the shallow bed of the pond.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "滑瓢", "reading": "ぬらりひょん", "sentence": "滑瓢は妖怪の総大将と言われる。", "translation": "The nurarihyon is said to be the supreme leader of yokai.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "月橘", "reading": "ゲッキツ", "sentence": "庭の月橘から甘い香りがする。", "translation": "A sweet scent comes from the orange jasmine in the garden.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "峰楓", "reading": "ミネカエデ", "sentence": "秋になると峰楓の葉が黄色くなる。", "translation": "In autumn, the leaves of Tschonoski's maple turn yellow.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "毬杖", "reading": "ぎっちょう", "sentence": "正月に毬杖を楽しむ風習があった。", "translation": "There used to be a custom of playing giccho at New Year's.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "磯菊", "reading": "イソギク", "sentence": "海岸の岩場に磯菊が咲いている。", "translation": "Gold and silver chrysanthemums are blooming on the rocky shore.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "柿蘭", "reading": "カキラン", "sentence": "湿地にオレンジ色の柿蘭が咲いた。", "translation": "Orange stream orchids bloomed in the wetland.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "麓菫", "reading": "フモトスミレ", "sentence": "春の山道で小さな麓菫を見つけた。", "translation": "I found a small Viola sieboldii on the spring mountain path.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "蛍葛", "reading": "ホタルカズラ", "sentence": "日当たりのよい草地に蛍葛が咲く。", "translation": "Lithospermum zollingeri blooms in sunny meadows.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "露虫", "reading": "ツユムシ", "sentence": "草むらから露虫の鳴き声が聞こえる。", "translation": "I can hear the chirp of a bush-cricket from the grassy bushes.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "卵茸", "reading": "タマゴタケ", "sentence": "森で鮮やかな赤い卵茸を採った。", "translation": "I gathered vivid red caesars mushrooms in the forest.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "鱒茸", "reading": "マスタケ", "sentence": "枯れ木に大きな鱒茸が生えている。", "translation": "A large chicken-of-the-woods is growing on the dead tree.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "蔓菜", "reading": "ツルナ", "sentence": "砂浜で採れた蔓菜をおひたしにした。", "translation": "I boiled and seasoned the New Zealand spinach picked at the sandy beach.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "浜朴", "reading": "ハマボウ", "sentence": "夏に河口近くで浜朴の黄色い花を見た。", "translation": "In summer, I saw yellow hardy hibiscus flowers near the estuary.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "石斛", "reading": "セッコク", "sentence": "古い大木の幹に石斛が着生している。", "translation": "Dendrobium orchids are growing on the trunk of an old large tree.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "孟買", "reading": "ボンベイ", "sentence": "祖父は昔の孟買で貿易をしていた。", "translation": "My grandfather was engaged in trade in old Bombay.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "榾場", "reading": "ほたば", "sentence": "父は榾場でシイタケの様子を確認した。", "translation": "My father checked on the shiitake mushrooms at the log-cultivation site.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "榾木", "reading": "ほたぎ", "sentence": "暖炉にくべる榾木を庭に集めておく。", "translation": "I gather firewood kindling in the yard to put into the fireplace.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ロト", "reading": "ロト", "sentence": "駅前の売り場でロトを買ってみた。", "translation": "I bought a lotto ticket at the booth in front of the station.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "箱罠", "reading": "はこわな", "sentence": "畑を荒らす害獣を箱罠で捕まえた。", "translation": "We caught the pest damaging the fields with a box trap.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "拍節", "reading": "はくせつ", "sentence": "演奏に合わせて正確な拍節を刻む。", "translation": "I keep a precise pulse in time with the performance.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "橋塔", "reading": "きょうとう", "sentence": "大きな吊り橋の橋塔が見えてきた。", "translation": "The bridge tower of the large suspension bridge came into view.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "響板", "reading": "きょうばん", "sentence": "ピアノの響板が美しい音を響かせる。", "translation": "The piano soundboard resonates with a beautiful sound.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ソー", "reading": "ソー", "sentence": "新しいソーを使って木材を切り分けた。", "translation": "I cut up the lumber using a new saw.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "停刊", "reading": "ていかん", "sentence": "読者の減少によりあの雑誌は停刊した。", "translation": "That magazine suspended publication due to a decline in readership.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "声区", "reading": "せいく", "sentence": "高音を出すときは声区の切り替えが大切だ。", "translation": "Switching vocal registers is important when singing high notes.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "彫器", "reading": "ちょうき", "sentence": "職人は鋭い彫器で銅板に模様を刻んだ。", "translation": "The craftsman carved patterns into the copper plate with a sharp burin.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "細客", "reading": "ほそきゃく", "sentence": "彼はいつも安い酒ばかり頼む細客だ。", "translation": "He is a frugal customer who always orders only cheap sake.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "刻器", "reading": "こっき", "sentence": "古代人は刻器を使って骨に溝を掘った。", "translation": "Ancient people used burins to carve grooves into bone.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "酒林", "reading": "さかばやし", "sentence": "造り酒屋の軒先に青い酒林が飾られた。", "translation": "A green cedar ball was displayed under the eaves of the sake brewery.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "砂漏", "reading": "さろう", "sentence": "机の上の砂漏が静かに時を刻んでいる。", "translation": "The hourglass on the desk quietly marks the time.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "尾角", "reading": "びかく", "sentence": "この昆虫の腹部の先端には尾角がある。", "translation": "This insect has cerci at the tip of its abdomen.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "霊体", "reading": "れいたい", "sentence": "古い洋館に半透明の霊体が現れた。", "translation": "A translucent spirit appeared in the old western-style mansion.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "土禁", "reading": "どきん", "sentence": "この部屋は土禁なので靴を脱いでください。", "translation": "No shoes are allowed in this room, so please take off your shoes.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "各者", "reading": "かくしゃ", "sentence": "会議で各者がそれぞれの意見を述べた。", "translation": "Each party expressed their own opinion at the meeting.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "複業", "reading": "ふくぎょう", "sentence": "最近は複業を認める会社が増えている。", "translation": "Recently, companies that allow holding multiple jobs are increasing.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "野兎", "reading": "やと", "sentence": "森の中で素早く走る野兎を見かけた。", "translation": "I saw a wild rabbit running quickly in the forest.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "場況", "reading": "ばきょう", "sentence": "捨て牌を見て麻雀の場況を判断する。", "translation": "I judge the state of remaining tiles by looking at the discards.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "右室", "reading": "うしつ", "sentence": "検査で右室の働きに問題が見つかった。", "translation": "The examination revealed a problem with the function of the right ventricle.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "秘唇", "reading": "ひしん", "sentence": "指先でそっと彼女の秘唇に触れた。", "translation": "He gently touched her labia with his fingertips.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫唇", "reading": "いんしん", "sentence": "淫唇を優しく撫でられて吐息を漏らす。", "translation": "She let out a sigh as her labia were gently stroked.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "蜜肉", "reading": "みつにく", "sentence": "興奮して彼女の蜜肉は熱を帯びていた。", "translation": "Her private parts were warm with excitement.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "蜜液", "reading": "みつえき", "sentence": "愛撫を続けると透明な蜜液があふれた。", "translation": "As the caressing continued, clear love fluids overflowed.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "膣肉", "reading": "ちつにく", "sentence": "熱く濡れた膣肉が指を締めつける。", "translation": "The hot, wet flesh tightly squeezed the finger.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "秘肉", "reading": "ひにく", "sentence": "敏感な秘肉を刺激されて身をよじった。", "translation": "She squirmed as her sensitive parts were stimulated.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "膣穴", "reading": "ちつあな", "sentence": "奥の膣穴に向かってゆっくり指を入れた。", "translation": "He slowly inserted a finger into her vaginal opening.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "飼い", "reading": "かい", "sentence": "犬の室内飼いを始める準備をしている。", "translation": "I am preparing to start keeping a dog indoors.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "モイ", "reading": "モイ", "sentence": "モイ、今日の調子はどうですか。", "translation": "Hi, how are you feeling today?", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "頻拍", "reading": "ひんぱく", "sentence": "急な頻拍を感じて病院で検査を受けた。", "translation": "I felt sudden tachycardia and got examined at the hospital.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "肉穴", "reading": "にくあな", "sentence": "濡れた肉穴にゆっくりと指を沈めた。", "translation": "He slowly sank his finger into her wet passage.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "膣道", "reading": "ちつどう", "sentence": "薬を膣道から直接投与することになった。", "translation": "It was decided to administer the medicine directly through the vaginal canal.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "血風", "reading": "けっぷう", "sentence": "戦場に生々しい血風が吹き荒れていた。", "translation": "A bloody wind blew wildly across the battlefield.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "真ん", "reading": "まん", "sentence": "的の真ん中を狙って矢を放った。", "translation": "I aimed right at the center of the target and shot the arrow.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "方計", "reading": "ほうけい", "sentence": "成功のための適切な方計を立てる。", "translation": "We formulate an appropriate plan for success.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "毒煙", "reading": "どくえん", "sentence": "火災現場から危険な毒煙が立ち上った。", "translation": "Dangerous toxic smoke rose from the fire scene.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "割断", "reading": "かつだん", "sentence": "巨大な岩を一刀のもとに割断した。", "translation": "He cleaved the giant rock in two with a single strike.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "開散", "reading": "かいさん", "sentence": "遠くを見る時に目の開散が起こる。", "translation": "Divergence of the eyes occurs when looking into the distance.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "県獣", "reading": "けんじゅう", "sentence": "カモシカがこの県の県獣に選ばれている。", "translation": "The serow has been chosen as this prefecture's official animal.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "飛輪", "reading": "ひりん", "sentence": "飛輪が空で輝いている。", "translation": "The sun is shining in the sky.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "転社", "reading": "てんしゃ", "sentence": "来月別の会社へ転社する。", "translation": "I am changing companies next month.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "円月", "reading": "えんげつ", "sentence": "夜空に美しい円月が浮かんでいる。", "translation": "A beautiful full moon is floating in the night sky.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "承接", "reading": "しょうせつ", "sentence": "文章の承接を意識して書く。", "translation": "I write with awareness of the linkage of sentences.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ばや", "reading": "ばや", "sentence": "故郷へ帰らばやと思う。", "translation": "I feel that I would like to return to my hometown.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "母衣", "reading": "ほろ", "sentence": "武士は背中に母衣を付けて戦った。", "translation": "The samurai fought with a helmet cape on his back.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "正転", "reading": "せいてん", "sentence": "スイッチを押してモーターを正転させる。", "translation": "Press the switch to rotate the motor forward.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "金探", "reading": "きんたん", "sentence": "空港で金探の検査を受けた。", "translation": "I underwent a metal detector check at the airport.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "草鷸", "reading": "クサシギ", "sentence": "川辺で綺麗な草鷸を見つけた。", "translation": "I found a pretty green sandpiper by the river.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "甲介", "reading": "こうかい", "sentence": "鼻の甲介が腫れて息がしづらい。", "translation": "My nasal concha is swollen and it is hard to breathe.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "骨導", "reading": "こつどう", "sentence": "骨導の補聴器を試してみる。", "translation": "I will try out bone-conduction hearing aids.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "気導", "reading": "きどう", "sentence": "聴力検査で気導の音を聞く。", "translation": "Listen to the air conduction sound during a hearing test.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "頸飾", "reading": "けいしょく", "sentence": "彼女は綺麗な頸飾を着けている。", "translation": "She is wearing a beautiful necklace.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "指間", "reading": "しかん", "sentence": "指間の汚れを綺麗に洗う。", "translation": "Wash the dirt between your fingers thoroughly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "閑人", "reading": "かんじん", "sentence": "彼は毎日公園を歩く閑人だ。", "translation": "He is an idler who walks in the park every day.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ユダ", "reading": "ユダ", "sentence": "彼は仲間を裏切ったユダだ。", "translation": "He is a Judas who betrayed his comrades.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "秋桐", "reading": "アキギリ", "sentence": "庭に綺麗な秋桐が咲いている。", "translation": "Beautiful Salvia glabrescens is blooming in the garden.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "顎菫", "reading": "アギスミレ", "sentence": "山道で小ぶりの顎菫を見つけた。", "translation": "I found a small Viola verecunda on the mountain path.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "屍鬼", "reading": "しき", "sentence": "古い物語に恐ろしい屍鬼が出る。", "translation": "A terrifying corpse demon appears in the old tale.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "千歳", "reading": "ちとせ", "sentence": "この神社は千歳の歴史がある。", "translation": "This shrine has a thousand years of history.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "千載", "reading": "せんざい", "sentence": "千載の一遇の機会を逃さない。", "translation": "Do not miss this once-in-a-thousand-years opportunity.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "殺鬼", "reading": "せっき", "sentence": "伝説の殺鬼が村を襲う。", "translation": "The legendary man-slaying demon attacks the village.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "躰道", "reading": "たいどう", "sentence": "彼は週に三回躰道を練習している。", "translation": "He practices taido three times a week.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "抜管", "reading": "ばっかん", "sentence": "手術が終わり無事に抜管された。", "translation": "The surgery finished and extubation was performed safely.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "下腕", "reading": "かわん", "sentence": "下腕の筋肉を鍛えている。", "translation": "I am training my forearm muscles.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "成童", "reading": "せいどう", "sentence": "彼も今年で成童の年を迎えた。", "translation": "He also reached the age of fifteen this year.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "利確", "reading": "りかく", "sentence": "株価が上がったので利確した。", "translation": "I took profits because the stock price went up.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "他我", "reading": "たが", "sentence": "他我の存在について深く考えた。", "translation": "I thought deeply about the existence of other minds.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "廃都", "reading": "はいと", "sentence": "廃都の静けさに圧倒された。", "translation": "I was overwhelmed by the quietness of the abandoned city.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "暗意", "reading": "あんい", "sentence": "彼の言葉には強い暗意があった。", "translation": "There was a strong implicit meaning in his words.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "明意", "reading": "めいい", "sentence": "文章の明意を正確に読み取る。", "translation": "Read the explicit meaning of the text accurately.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "術法", "reading": "じゅつほう", "sentence": "魔法使いが恐ろしい術法を使った。", "translation": "The wizard used terrible sorcery.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "極径", "reading": "きょっけい", "sentence": "地球の極径を計算する問題だ。", "translation": "This is a problem to calculate the Earth's polar diameter.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鋼尺", "reading": "こうじゃく", "sentence": "精密な測定のために鋼尺を使う。", "translation": "Use a steel ruler for precise measurements.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "直尺", "reading": "ちょくじゃく", "sentence": "作業台の上に直尺を置いておく。", "translation": "Keep a ruler on the workbench.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "足糸", "reading": "そくし", "sentence": "ムール貝は足糸で岩に張り付く。", "translation": "Mussels attach to rocks using byssus.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "小考", "reading": "しょうこう", "sentence": "しばらく小考してから返事をした。", "translation": "I gave a brief consideration before replying.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "臍炎", "reading": "さいえん", "sentence": "赤ちゃんが臍炎にならないか心配だ。", "translation": "I am worried whether the baby will develop omphalitis.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "石絨", "reading": "せきじゅう", "sentence": "古い建物には石絨が使われていた。", "translation": "Asbestos was used in old buildings.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "検脈", "reading": "けんみゃく", "sentence": "医者が患者の腕をとって検脈した。", "translation": "The doctor took the patient's arm and checked their pulse.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "皇家", "reading": "こうか", "sentence": "皇家ゆかりの寺院を訪れた。", "translation": "I visited a temple associated with the Imperial family.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "蘭和", "reading": "らんわ", "sentence": "幕末に作られた蘭和辞典を見る。", "translation": "I looked at a Dutch-Japanese dictionary made at the end of the Edo period.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "帝宮", "reading": "ていきゅう", "sentence": "帝宮の庭園はとても美しい。", "translation": "The gardens of the imperial palace are very beautiful.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "金打", "reading": "きんちょう", "sentence": "二人は固く金打を交わした。", "translation": "The two made a solemn promise to each other.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "神泉", "reading": "しんせん", "sentence": "山の奥深くに湧き出る神泉を探す。", "translation": "Search for the miraculous fountain springing up deep in the mountains.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "溶鉄", "reading": "ようてつ", "sentence": "工場で真っ赤な溶鉄が流れる。", "translation": "Bright red molten iron flows in the factory.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "板木", "reading": "ばんぎ", "sentence": "お寺で合図の板木が鳴らされた。", "translation": "A wooden board was struck as a signal at the temple.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ラリ", "reading": "ラリ", "sentence": "ジョージアでラリを日本円に両替した。", "translation": "I exchanged lari for Japanese yen in Georgia.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "レク", "reading": "レク", "sentence": "アルバニアの通貨はレクと呼ばれる。", "translation": "Albania's currency is called lek.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "木鶏", "reading": "もっけい", "sentence": "彼は木鶏のように動かずに構えた。", "translation": "He stood motionless like a wooden rooster.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "跫音", "reading": "きょうおん", "sentence": "静かな廊下に跫音が響いた。", "translation": "Footsteps echoed in the quiet hallway.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "滲み", "reading": "にじみ", "sentence": "紙にインクの滲みができている。", "translation": "There is an ink bleed on the paper.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ロチ", "reading": "ロチ", "sentence": "レソトの通貨はロチです。", "translation": "The currency of Lesotho is the loti.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ソム", "reading": "ソム", "sentence": "キルギスではソムが使われています。", "translation": "The som is used in Kyrgyzstan.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "後掲", "reading": "こうけい", "sentence": "詳細については後掲の表をご覧ください。", "translation": "Please see the table given below for details.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ＡＡ", "reading": "エー・エー", "sentence": "ネット掲示板で可愛いＡＡを見た。", "translation": "I saw cute ASCII art on an internet message board.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "芒蘭", "reading": "ノギラン", "sentence": "山道で綺麗な芒蘭の花を見つけた。", "translation": "I found a beautiful Metanarthecium luteoviride flower on the mountain path.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "跨下", "reading": "こか", "sentence": "ボールが相手の跨下を通り抜けた。", "translation": "The ball passed through the opponent's legs.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "葬斂", "reading": "そうれん", "sentence": "故人の葬斂が静かに行われた。", "translation": "The burial of the deceased was conducted quietly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "嚢胚", "reading": "のうはい", "sentence": "受精卵は発生が進み嚢胚になる。", "translation": "The fertilized egg develops and becomes a gastrula.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "内等", "reading": "うちら", "sentence": "内等は明日一緒に映画を見に行く。", "translation": "We are going to see a movie together tomorrow.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "牙獐", "reading": "キバノロ", "sentence": "牙獐は長い犬歯を持つ鹿の仲間だ。", "translation": "The water deer is a relative of deer that has long canine teeth.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "柞蚕", "reading": "さくさん", "sentence": "柞蚕から取れる糸で布を織る。", "translation": "Cloth is woven using thread obtained from the Chinese oak silkmoth.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "絹紡", "reading": "けんぼう", "sentence": "この地域は古くから絹紡が盛んだ。", "translation": "Silk spinning has been thriving in this area for a long time.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "向点", "reading": "こうてん", "sentence": "天文学で太陽の向点を計算する。", "translation": "In astronomy, the solar apex is calculated.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "亜節", "reading": "あせつ", "sentence": "生物の分類で亜節を確認する。", "translation": "I check the subsection in biological classification.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "亜列", "reading": "あれつ", "sentence": "植物の分類体系で亜列を設定する。", "translation": "A subseries is established in the plant classification system.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "遐齢", "reading": "かれい", "sentence": "祖父の遐齢を家族でお祝いした。", "translation": "The family celebrated my grandfather's longevity.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "貴息", "reading": "きそく", "sentence": "貴息の今後のご活躍をお祈りします。", "translation": "I pray for your son's future success.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鉄坑", "reading": "てっこう", "sentence": "かつてこの町には大きな鉄坑があった。", "translation": "There used to be a large iron mine in this town.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "預貸", "reading": "よたい", "sentence": "銀行の預貸比率が改善された。", "translation": "The bank's loan-to-deposit ratio has improved.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "オム", "reading": "オム", "sentence": "フランス語でオムは男を意味する。", "translation": "In French, homme means man.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "後檣", "reading": "こうしょう", "sentence": "船の後檣に風が強く吹きつける。", "translation": "The wind blows hard against the ship's mizzenmast.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "区部", "reading": "くぶ", "sentence": "彼は東京都の区部に住んでいる。", "translation": "He lives in the special ward area of Tokyo.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "索痕", "reading": "さっこん", "sentence": "首にうっすらと索痕が残っていた。", "translation": "A faint ligature mark remained on the neck.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "索溝", "reading": "さくこう", "sentence": "首に鮮やかな索溝が残っていた。", "translation": "A vivid ligature mark remained on the neck.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "城番", "reading": "じょうばん", "sentence": "城番たちが夜の巡回を始めた。", "translation": "The castle guards began their night patrol.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "輸率", "reading": "ゆりつ", "sentence": "この実験でイオンの輸率を測定した。", "translation": "We measured the ion transport number in this experiment.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "底物", "reading": "そこもの", "sentence": "今日は海で底物をたくさん釣った。", "translation": "I caught a lot of bottom fish in the sea today.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "青看", "reading": "あおかん", "sentence": "大きな青看に従って右に曲がった。", "translation": "I turned right following the big blue road sign.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "対償", "reading": "たいしょう", "sentence": "損失に対して十分な対償を支払う。", "translation": "They will pay adequate compensation for the loss.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "目路", "reading": "めじ", "sentence": "地平線の彼方まで目路が広がっている。", "translation": "The line of sight extends to the far side of the horizon.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "写場", "reading": "しゃじょう", "sentence": "新しい写場で家族写真を撮影した。", "translation": "We took a family photo at the new photo studio.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "心炎", "reading": "しんえん", "sentence": "医師から心炎の診断を受けた。", "translation": "I received a diagnosis of carditis from the doctor.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "商相", "reading": "しょうしょう", "sentence": "商相が新しい貿易政策を発表した。", "translation": "The Minister of Commerce announced a new trade policy.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "魚蠟", "reading": "ぎょろう", "sentence": "伝統的な製法で魚蠟を作り出した。", "translation": "They produced marine wax using traditional methods.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "所帯", "reading": "しょたい", "sentence": "兄は結婚して新しい所帯を持った。", "translation": "My brother got married and set up a new household.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "出離", "reading": "しゅつり", "sentence": "苦しみからの出離を願っている。", "translation": "I pray for egress from suffering.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "支根", "reading": "しこん", "sentence": "植物の支根が土の中に深く伸びる。", "translation": "The lateral roots of the plant extend deep into the soil.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "馬飼", "reading": "うまかい", "sentence": "馬飼の男性が馬のお世話をしている。", "translation": "The horse breeder is taking care of the horses.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "愚老", "reading": "ぐろう", "sentence": "愚老の意見ですが聞いてください。", "translation": "Please listen to this humble old man's opinion.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "弔詩", "reading": "ちょうし", "sentence": "亡き友のために悲しい弔詩を読んだ。", "translation": "I read a sad elegy for my deceased friend.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "晶出", "reading": "しょうしゅつ", "sentence": "実験室で塩の晶出を確認した。", "translation": "We confirmed the crystallization of salt in the laboratory.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "復氷", "reading": "ふくひょう", "sentence": "圧力の変化により復氷が起こる。", "translation": "Regelation occurs due to changes in pressure.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "溶性", "reading": "ようせい", "sentence": "この製品には溶性コラーゲンが入っている。", "translation": "This product contains soluble collagen.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "戦姫", "reading": "せんき", "sentence": "物語の主人公は強い戦姫だった。", "translation": "The main character of the story was a strong warrior princess.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "生声", "reading": "なまごえ", "sentence": "彼女の美しい生声が会場に響いた。", "translation": "Her beautiful natural voice echoed throughout the venue.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "趣意", "reading": "しゅい", "sentence": "計画の趣意を書類にまとめて説明した。", "translation": "I summarized the intent of the plan in a document and explained it.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "眼形", "reading": "がんけい", "sentence": "人によって眼形は大きく異なる。", "translation": "Eye shape varies greatly depending on the person.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鷲鴎", "reading": "ワシカモメ", "sentence": "海岸で鷲鴎の群れを見つけた。", "translation": "I found a flock of glaucous-winged gulls on the coast.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "蜆花", "reading": "シジミバナ", "sentence": "庭に綺麗な蜆花が咲いている。", "translation": "Beautiful bridal-wreath spirea is blooming in the garden.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "糊板", "reading": "のりいた", "sentence": "昔の職人は糊板を使って作業した。", "translation": "Craftsmen in the past worked using pasteboards.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "曲赦", "reading": "きょくしゃ", "sentence": "律令制の下で特定の地域に曲赦が出された。", "translation": "A special pardon was issued to a specific region under the ritsuryo system.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "横展", "reading": "よこてん", "sentence": "この技術を他部署に横展する予定です。", "translation": "We plan to horizontally deploy this technology to other departments.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "粉韲", "reading": "ふんせい", "sentence": "大きな岩が瞬時に粉韲された。", "translation": "The huge rock was pulverized in an instant.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "滔天", "reading": "とうてん", "sentence": "滔天の勢いで波が押し寄せてきた。", "translation": "Waves rushed in with overwhelming force.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "穢身", "reading": "えしん", "sentence": "仏道において穢身を清める修行を行う。", "translation": "In Buddhism, training is conducted to purify the defiled body.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "灌注", "reading": "かんちゅう", "sentence": "農地に水を灌注して育てる。", "translation": "Water is irrigated into the farmland to grow crops.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "印泥", "reading": "いんでい", "sentence": "朱肉の代わりに上質な印泥を使う。", "translation": "High-quality red ink paste is used instead of a standard stamp pad.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "車站", "reading": "しゃたん", "sentence": "明日の朝に車站で待ち合わせよう。", "translation": "Let's meet at the railway station tomorrow morning.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "怱忙", "reading": "そうぼう", "sentence": "怱忙な毎日を過ごしている。", "translation": "I am spending busy days.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "秉燭", "reading": "へいしょく", "sentence": "夜道を行くために秉燭した。", "translation": "I held a lamp to walk down the night road.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "旌表", "reading": "せいひょう", "sentence": "彼の功績を讃えて政府が旌表した。", "translation": "The government praised and honored his achievements publicly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "流眄", "reading": "りゅうべん", "sentence": "彼女は静かに部屋の中に流眄した。", "translation": "She cast a quiet sidelong glance inside the room.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "肉阜", "reading": "にくふ", "sentence": "ニワトリの頭に赤い肉阜がある。", "translation": "The chicken has a red cockscomb on its head.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "衍義", "reading": "えんぎ", "sentence": "先生が古典の文章を詳しく衍義した。", "translation": "The teacher amplified and explained the classic text in detail.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "捕虫", "reading": "ほちゅう", "sentence": "子供たちが公園で捕虫を楽しんでいる。", "translation": "Children are enjoying catching insects in the park.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "皎々", "reading": "きょうきょう", "sentence": "満月が夜空に皎々と輝いている。", "translation": "The full moon is shining brightly in the night sky.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "木樽", "reading": "きだる", "sentence": "古い木樽の中でワインを熟成させる。", "translation": "Wine is aged inside old wooden barrels.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "雁瘡", "reading": "がんがさ", "sentence": "皮膚にできた雁瘡の治療を受ける。", "translation": "I receive treatment for the ecthyma on my skin.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "松魚", "reading": "しょうぎょ", "sentence": "新鮮な松魚の刺身を食べた。", "translation": "I ate fresh skipjack tuna sashimi.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "腹皮", "reading": "はらかわ", "sentence": "カツオの腹皮を塩焼きにして食べた。", "translation": "I grilled the bonito belly meat with salt and ate it.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "膿瘡", "reading": "のうそう", "sentence": "足の傷口から膿瘡が広がった。", "translation": "Ecthyma spread from the wound on the leg.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "外勢", "reading": "がいせい", "sentence": "囲碁の対局で強力な外勢を築いた。", "translation": "He built up a powerful influence in the game of Go.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "簫鼓", "reading": "しょうこ", "sentence": "祭りの夜に簫鼓の音が響き渡る。", "translation": "The sounds of flutes and drums echo through the night of the festival.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鷙鳥", "reading": "しちょう", "sentence": "鷙鳥が空を優雅に飛んでいる。", "translation": "A bird of prey is flying gracefully in the sky.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "数霊", "reading": "かずたま", "sentence": "彼は数霊を使って運勢を占った。", "translation": "He used kazutama to tell fortunes.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "多銭", "reading": "たせん", "sentence": "多銭を得るために毎日働いている。", "translation": "I work every day to earn lots of money.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "虎毛", "reading": "とらげ", "sentence": "虎毛の秋田犬を散歩させた。", "translation": "I took the brindle Akita dog for a walk.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "直管", "reading": "ちょっかん", "sentence": "部屋の直管を新しい物に交換した。", "translation": "I replaced the linear fluorescent tube in the room with a new one.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "睚眥", "reading": "がいさい", "sentence": "敵を睚眥の眼差しで見つめた。", "translation": "He stared at the enemy with a glare filled with hatred.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "外鰓", "reading": "がいさい", "sentence": "ウーパールーパーには赤い外鰓がある。", "translation": "Axolotls have red external gills.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "土篩", "reading": "つちふるい", "sentence": "土篩を使って大きな石を取り除いた。", "translation": "I used a dirt sifter to remove large stones.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "飛信", "reading": "ひしん", "sentence": "城へ向けて飛信が届けられた。", "translation": "An urgent message was delivered toward the castle.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "通教", "reading": "つうきょう", "sentence": "仕事をしながら通教で資格を取る。", "translation": "I am taking a correspondence course to get a qualification while working.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "白秋", "reading": "はくしゅう", "sentence": "白秋の季節に風が心地よく吹く。", "translation": "In the season of autumn, the breeze blows comfortably.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "相生", "reading": "そうしょう", "sentence": "五行説では木と火は相生の関係だ。", "translation": "In Five Elements theory, wood and fire have a generating cycle relationship.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "松炭", "reading": "まつずみ", "sentence": "松炭を使って美味しい肉を焼いた。", "translation": "I used pine charcoal to grill delicious meat.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鬼ご", "reading": "おにご", "sentence": "放課後に公園で鬼ごをして遊んだ。", "translation": "After school, we played tag in the park.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "壁外", "reading": "へきがい", "sentence": "探検隊が壁外の調査に向かった。", "translation": "The expedition team headed out to investigate outside the wall.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "重鎧", "reading": "じゅうがい", "sentence": "騎士は頑丈な重鎧を身につけている。", "translation": "The knight is wearing sturdy heavy armor.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "主情", "reading": "しゅじょう", "sentence": "彼の文学作品は主情的な傾向が強い。", "translation": "His literary works have a strong tendency toward emotionality.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "主知", "reading": "しゅち", "sentence": "彼は感情より主知を重んじる性格だ。", "translation": "He has a personality that values intellect over emotion.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "撮可", "reading": "さつか", "sentence": "このステージは撮可エリアに指定された。", "translation": "This stage was designated as an area where photography is allowed.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鞭虫", "reading": "べんちゅう", "sentence": "検査で消化管に鞭虫が見つかった。", "translation": "A whipworm was found in the digestive tract during the examination.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "口部", "reading": "こうぶ", "sentence": "医師が患者の口部を丁寧に診察した。", "translation": "The doctor carefully examined the patient's oral region.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "横髪", "reading": "よこがみ", "sentence": "風で横髪が乱れたので手で直した。", "translation": "My side hair got messy in the wind, so I fixed it with my hand.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "とき", "reading": "とき", "sentence": "先に行くからここで待っとき。", "translation": "I'm going ahead, so please wait here.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "初列", "reading": "しょれつ", "sentence": "鷲の初列風切羽はとても長い。", "translation": "The primary flight feathers of an eagle are very long.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "次列", "reading": "じれつ", "sentence": "この鳥の次列風切羽は美しい。", "translation": "This bird's secondary flight feathers are beautiful.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "豚串", "reading": "ぶたくし", "sentence": "居酒屋で豚串を注文した。", "translation": "I ordered pork skewers at the izakaya.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "じー", "reading": "じー", "sentence": "蝉がじーと鳴いている。", "translation": "The cicadas are chirping away.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ずら", "reading": "ずら", "sentence": "明日はきっと晴れるずら。", "translation": "It will probably be sunny tomorrow.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "焼尽", "reading": "しょうじん", "sentence": "家屋が全焼し完全に焼尽した。", "translation": "The house burned down completely.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "老嚥", "reading": "ろうえん", "sentence": "祖父は老嚥のため食事が遅い。", "translation": "My grandfather eats slowly due to presbyphagia.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "掌上", "reading": "しょうじょう", "sentence": "彼は掌上の玉のように娘を育てた。", "translation": "He raised his daughter as the apple of his eye.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "受光", "reading": "じゅこう", "sentence": "このセンサーは受光感度が高い。", "translation": "This sensor has high light sensitivity.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "獣眼", "reading": "じゅうがん", "sentence": "彼は鋭い獣眼で周囲を見回した。", "translation": "He looked around with sharp, beast-like eyes.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "直筋", "reading": "ちょっきん", "sentence": "筋トレで大腿直筋を鍛える。", "translation": "I train my rectus femoris muscle through strength training.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "玉毛", "reading": "たまげ", "sentence": "この筆には質の良い玉毛が使われている。", "translation": "High-quality cat hair is used in this calligraphy brush.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "両頬", "reading": "りょうほお", "sentence": "彼女は両頬を赤く染めた。", "translation": "Her cheeks turned red.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "詰屈", "reading": "きっくつ", "sentence": "詰屈な表現が多くて読みづらい。", "translation": "It is hard to read because there are many convoluted expressions.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "持物", "reading": "じもつ", "sentence": "仏像の持物を確認する。", "translation": "I check the hand-held attributes of the Buddhist statue.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "池魚", "reading": "ちぎょ", "sentence": "庭の池で美しい池魚が泳いでいる。", "translation": "Beautiful pond fish are swimming in the garden pond.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "雄臭", "reading": "おすしゅう", "sentence": "この肉は雄臭が強くて食べにくい。", "translation": "This meat has a strong male odor and is hard to eat.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "便女", "reading": "べんじょ", "sentence": "歴史小説で便女という言葉を見た。", "translation": "I saw the word benjo in a historical novel.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "続巻", "reading": "ぞっかん", "sentence": "人気漫画の続巻を楽しみに待つ。", "translation": "I am looking forward to the next volume of the popular manga.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "確反", "reading": "かくはん", "sentence": "相手の隙にしっかり確反を入れる。", "translation": "I land a guaranteed counter-attack when the opponent leaves an opening.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "けっ", "reading": "けっ", "sentence": "けっ、また失敗してしまった。", "translation": "Ugh, I failed again.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "動索", "reading": "どうさく", "sentence": "船員が帆船の動索をしっかり調整した。", "translation": "The sailor carefully adjusted the sailing ship's running rigging.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "霧灯", "reading": "むとう", "sentence": "濃霧のため車の霧灯を点灯させた。", "translation": "I turned on the car's fog lights due to the heavy fog.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "百遍", "reading": "ひゃっぺん", "sentence": "同じ注意を百遍も言われた。", "translation": "I was given the same warning a hundred times.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "真券", "reading": "しんけん", "sentence": "鑑定士がこの紙幣を真券だと認めた。", "translation": "The appraiser confirmed that this bill is genuine.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "覚弥", "reading": "かくや", "sentence": "祖母が作った覚弥をご飯にのせる。", "translation": "I put the finely chopped pickles my grandmother made on rice.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "幸薄", "reading": "さちうす", "sentence": "彼女はどこか幸薄そうな顔立ちをしている。", "translation": "She has a somewhat tragic, sorrowful look about her.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "汚液", "reading": "おえき", "sentence": "排水管から悪臭のする汚液が漏れた。", "translation": "Foul liquid with a bad smell leaked from the drainpipe.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "肉壁", "reading": "にくかべ", "sentence": "敵の攻撃から仲間を守る肉壁となる。", "translation": "He became a meat shield to protect his friends from the enemy attack.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫獣", "reading": "いんじゅう", "sentence": "森の奥に怪しい淫獣が潜んでいる。", "translation": "A lustful beast lurks in the depths of the forest.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫気", "reading": "いんき", "sentence": "彼の目には怪しい淫気が漂っていた。", "translation": "A strange lust lingered in his eyes.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "書淫", "reading": "しょいん", "sentence": "彼は休日に本を買いあさる書淫だ。", "translation": "He is an avid bookworm who buys up books on his days off.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫口", "reading": "いんこう", "sentence": "小説には淫口についての描写があった。", "translation": "There was a description of the vulva in the novel.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫水", "reading": "いんすい", "sentence": "興奮が高まるにつれて淫水が溢れた。", "translation": "As the arousal grew, sexual fluids overflowed.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫液", "reading": "いんえき", "sentence": "彼女の体から熱い淫液が垂れ落ちた。", "translation": "Hot arousal fluid dripped from her body.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫筒", "reading": "いんとう", "sentence": "その医学書には淫筒の構造が書かれている。", "translation": "The structure of the vaginal canal was described in that medical text.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫裂", "reading": "いんれつ", "sentence": "濡れた淫裂を指で優しく撫でた。", "translation": "He gently stroked the wet vulva with his finger.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "淫楽", "reading": "いんらく", "sentence": "二人は夜通し淫楽に溺れていた。", "translation": "The two of them indulged in carnal pleasure all night long.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "誨淫", "reading": "かいいん", "sentence": "その過激な雑誌は誨淫の罪で回収された。", "translation": "The radical magazine was recalled on charges of promoting obscenity.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "火遁", "reading": "かとん", "sentence": "忍者は火遁の術を使って煙の中に消えた。", "translation": "The ninja used the fire-escape technique and vanished into the smoke.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "陣所", "reading": "じんしょ", "sentence": "武士たちは山頂に陣所を構えた。", "translation": "The samurai warriors set up an encampment on the mountain summit.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "郡代", "reading": "ぐんだい", "sentence": "郡代が地域の治安維持を担当した。", "translation": "The district deputy was in charge of maintaining peace and order in the region.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "巨竜", "reading": "きょりゅう", "sentence": "空を覆うほどの巨竜が現れた。", "translation": "A giant dragon appeared, massive enough to cover the sky.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "精察", "reading": "せいさつ", "sentence": "医師がレントゲン画像を精察した。", "translation": "The doctor carefully examined the X-ray image.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "くい", "reading": "くい", "sentence": "袖をくいと引いて母の注意を引いた。", "translation": "I caught my mother's attention with a gentle tug on her sleeve.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "髪膚", "reading": "はっぷ", "sentence": "親からもらった髪膚を傷つけてはならない。", "translation": "You must not harm the body given to you by your parents.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "地黒", "reading": "じぐろ", "sentence": "彼は地黒なので日焼けが目立たない。", "translation": "Because he is naturally dark-skinned, sunburns are not noticeable.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ピッ", "reading": "ピッ", "sentence": "改札機に定期券をピッとかざした。", "translation": "I tapped my commuter pass on the ticket gate with a beep.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ぴっ", "reading": "ぴっ", "sentence": "背筋をぴっと伸ばして整列した。", "translation": "They lined up straight with their backs held completely upright.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "採蜜", "reading": "さいみつ", "sentence": "春になるとミツバチが花から採蜜する。", "translation": "In the spring, honeybees gather nectar from flowers.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "祖形", "reading": "そけい", "sentence": "この方言の祖形を古い文献で調べる。", "translation": "I will examine the protoform of this dialect in old documents.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "祝花", "reading": "いわいばな", "sentence": "新しい店の開店祝いに祝花を贈った。", "translation": "I sent celebratory flowers for the opening of the new shop.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "双剣", "reading": "そうけん", "sentence": "ゲームの主人公が双剣を素早く振るう。", "translation": "The protagonist of the game swiftly wields twin swords.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "双刀", "reading": "そうとう", "sentence": "その剣士は双刀を巧みに操って戦った。", "translation": "The swordsman fought skillfully manipulating dual blades.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "戮力", "reading": "りくりょく", "sentence": "市民が戮力して町の復興に取り組む。", "translation": "The citizens cooperate to work toward the town's reconstruction.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "船艦", "reading": "せんかん", "sentence": "港には多くの船艦が集まっている。", "translation": "Many civilian ships and warships are gathered at the harbor.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "月魄", "reading": "げっぱく", "sentence": "夜の庭に静かな月魄が差し込んでいる。", "translation": "Quiet moonlight is shining into the nighttime garden.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "病相", "reading": "びょうそう", "sentence": "医師は患者の病相の変化を慎重に見守った。", "translation": "The doctor carefully monitored changes in the patient's phase of illness.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "量定", "reading": "りょうてい", "sentence": "裁判官は諸事情を考慮して刑を量定した。", "translation": "The judge determined the sentence after considering various circumstances.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "力動", "reading": "りきどう", "sentence": "この絵画には激しい力動が感じられる。", "translation": "A fierce dynamism can be felt in this painting.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "蔵置", "reading": "ぞうち", "sentence": "輸入した荷物を港の倉庫に蔵置する。", "translation": "We store the imported goods in the port warehouse.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "死胎", "reading": "したい", "sentence": "検査の結果、母体内に死胎が確認された。", "translation": "As a result of the examination, a dead fetus was confirmed in the womb.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "在席", "reading": "ざいせき", "sentence": "担当者は現在自席に在席しています。", "translation": "The person in charge is currently at their desk.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "何君", "reading": "なにくん", "sentence": "あそこにいる男の子は何君ですか。", "translation": "What is the name of that boy over there?", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "潜龍", "reading": "せんりゅう", "sentence": "彼は機会を待つ潜龍のような人物だ。", "translation": "He is like a hidden dragon biding his time.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "十翼", "reading": "じゅうよく", "sentence": "易経の理解を深めるために十翼を読む。", "translation": "I read the Ten Wings to deepen my understanding of the I Ching.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "鼻紋", "reading": "びもん", "sentence": "牛の個体識別には鼻紋が使われる。", "translation": "Nose prints are used for individual identification of cattle.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "鉢金", "reading": "はちがね", "sentence": "武士は頭を守るために鉢金を締めた。", "translation": "The samurai fastened a forehead protector to shield his head.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "束感", "reading": "たばかん", "sentence": "ワックスを使って髪に束感を出す。", "translation": "Use hair wax to give your hair a well-bundled look.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "桜木", "reading": "さくらぎ", "sentence": "春になると庭の桜木が見事に咲く。", "translation": "When spring comes, the cherry tree in the garden blooms beautifully.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "発地", "reading": "はっち", "sentence": "荷物の発地と届け先を用紙に記入する。", "translation": "Write the departure point and destination of the package on the form.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "刑務", "reading": "けいむ", "sentence": "彼は刑務官として刑務の仕事に励んでいる。", "translation": "He works hard at prison affairs as a correctional officer.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "御祖", "reading": "みおや", "sentence": "遠い御祖の教えを今も大切に守っている。", "translation": "I still cherish and preserve the teachings of my distant ancestors.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "疏状", "reading": "そじょう", "sentence": "役所に事情を説明するため疏状を提出した。", "translation": "I submitted a letter of justification to the government office to explain the circumstances.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "笑筋", "reading": "しょうきん", "sentence": "笑筋を鍛えると笑顔が良くなる。", "translation": "Training your risorius muscles will improve your smile.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "くっ", "reading": "くっ", "sentence": "くっ、こんなところで負けるとは。", "translation": "Damn, I can't believe I lost in a place like this.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "んっ", "reading": "んっ", "sentence": "んっ、この料理はとても美味しい。", "translation": "Mm, this dish is really delicious.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "盗泉", "reading": "とうせん", "sentence": "盗泉の水は決して飲まない。", "translation": "I will never drink water from Robber's Spring.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "紅鏡", "reading": "こうきょう", "sentence": "東の空に紅鏡が昇ってきた。", "translation": "The sun has risen in the eastern sky.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "軽騎", "reading": "けいき", "sentence": "軽騎が敵の陣地を素早く偵察した。", "translation": "The light cavalry quickly scouted the enemy's camp.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "丼屋", "reading": "どんぶりや", "sentence": "駅前の丼屋で牛丼を食べた。", "translation": "I ate a beef bowl at the rice bowl shop in front of the station.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "敵人", "reading": "てきじん", "sentence": "我々は敵人の動きを警戒した。", "translation": "We were wary of the enemy's movements.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "信賞", "reading": "しんしょう", "sentence": "功績を称えて信賞を行う方針だ。", "translation": "The policy is to reward merit in recognition of achievements.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "郭門", "reading": "かくもん", "sentence": "兵士たちが郭門の前に集まった。", "translation": "Soldiers gathered in front of the outer gate.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "悲風", "reading": "ひふう", "sentence": "荒野に冷たい悲風が吹き抜けた。", "translation": "A dreary wind blew across the wasteland.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "愁殺", "reading": "しゅうさつ", "sentence": "友の死が彼を愁殺した。", "translation": "The death of his friend filled him with deep sorrow.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "里閭", "reading": "りりょ", "sentence": "里閭の道に子どもたちの声が響く。", "translation": "Children's voices echoed in the village street.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "閭里", "reading": "りょり", "sentence": "古い閭里の暮らしを調査する。", "translation": "We are investigating the life of the old hamlet.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "断琴", "reading": "だんきん", "sentence": "友を失った詩人は断琴の思いだった。", "translation": "Having lost his friend, the poet felt like cutting the strings of his koto.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "飛箭", "reading": "ひせん", "sentence": "暗闇から飛箭が一本飛んできた。", "translation": "A flying arrow came shooting out of the darkness.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "雨庭", "reading": "あめにわ", "sentence": "公園に雨庭を造って水を溜める。", "translation": "We are building a rain garden in the park to collect water.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "湿拓", "reading": "しったく", "sentence": "石碑の文字を湿拓で写し取った。", "translation": "I copied the inscription on the stone monument using wet rubbing.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "Ｍ男", "reading": "エムお", "sentence": "彼は自分を典型的なＭ男だと言う。", "translation": "He says he is a typical masochistic man.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "片子", "reading": "かたこ", "sentence": "母が片子を胸に抱いてあやした。", "translation": "The mother held the infant to her chest and soothed it.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "荘田", "reading": "しょうでん", "sentence": "秋になると荘田の実りが豊かだ。", "translation": "In autumn, the manor fields yield a rich harvest.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "押丁", "reading": "おうてい", "sentence": "押丁が牢屋の鍵を厳重に管理する。", "translation": "The jailer strictly manages the keys to the cells.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "丹唇", "reading": "たんしん", "sentence": "彼女の丹唇が美しく微笑んだ。", "translation": "Her red lips smiled beautifully.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "塩井", "reading": "えんせい", "sentence": "この村には古い塩井が残っている。", "translation": "An old brine well remains in this village.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "僧林", "reading": "そうりん", "sentence": "静かな僧林で多くの修行僧が祈る。", "translation": "Many monks pray in the quiet, large temple.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "国儀", "reading": "こくぎ", "sentence": "国儀の準備が円滑に進んでいる。", "translation": "Preparations for the national ceremony are progressing smoothly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "両儀", "reading": "りょうぎ", "sentence": "陰陽の両儀について学んだ。", "translation": "I learned about the dual principles of yin and yang.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "凸字", "reading": "とつじ", "sentence": "この絵本には凸字が使われています。", "translation": "Embossed lettering is used in this picture book.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "服屋", "reading": "ふくや", "sentence": "駅の近くの服屋で上着を買った。", "translation": "I bought a jacket at a clothing shop near the station.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "快悦", "reading": "かいえつ", "sentence": "勝利の快悦をみんなで分かち合った。", "translation": "We all shared the delight of victory.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "狂化", "reading": "きょうか", "sentence": "敵の武将が狂化して暴れ出した。", "translation": "The enemy general fell into madness and went wild.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "偉志", "reading": "いし", "sentence": "彼は若くして偉志を抱いていた。", "translation": "He held grand ambitions from a young age.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "総算", "reading": "そうさん", "sentence": "今月の費用を総算してみた。", "translation": "I tried calculating all the expenses for this month.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "良作", "reading": "りょうさく", "sentence": "この映画は心に残る良作だ。", "translation": "This movie is a memorable fine piece of work.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "益体", "reading": "やくたい", "sentence": "益体のない話ばかりで時間が過ぎた。", "translation": "Time passed with nothing but useless talk.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "現身", "reading": "げんしん", "sentence": "神が現身となって地上に現れた。", "translation": "The god appeared on earth in a mortal shell.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "至弱", "reading": "しじゃく", "sentence": "至弱な立場を克服するために努力した。", "translation": "I made efforts to overcome my position of extreme weakness.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "大婆", "reading": "おおばば", "sentence": "大婆は今年で百歳になります。", "translation": "My great-grandmother turns one hundred years old this year.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "二刀", "reading": "にとう", "sentence": "その剣士は二刀を使って戦う。", "translation": "That swordsman fights using two swords.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "細眉", "reading": "ほそまゆ", "sentence": "彼女はきれいな細眉をしている。", "translation": "She has beautiful, thin eyebrows.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "術理", "reading": "じゅつり", "sentence": "武道の術理を深く理解する。", "translation": "Deeply understand the principles of martial arts.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "養兎", "reading": "ようと", "sentence": "祖父は昔、養兎を営んでいた。", "translation": "My grandfather used to run a rabbit farm in the past.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "米加", "reading": "べいか", "sentence": "米加の経済関係について調べた。", "translation": "I looked into economic relations between the US and Canada.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "虎鱓", "reading": "トラウツボ", "sentence": "水族館で美しい虎鱓を見た。", "translation": "I saw a beautiful leopard moray eel at the aquarium.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "兵棋", "reading": "へいぎ", "sentence": "地図の上に兵棋を並べて作戦を練る。", "translation": "They arrange wargame pieces on the map to devise a strategy.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "遊兵", "reading": "ゆうへい", "sentence": "前線に出さず遊兵として温存する。", "translation": "They were kept in reserve without being sent to the front lines.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "直掩", "reading": "ちょくえん", "sentence": "主力艦の直掩に戦闘機を配備した。", "translation": "Fighter aircraft were deployed for direct escort of the main fleet.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "逆探", "reading": "ぎゃくたん", "sentence": "犯人からの電話を逆探する。", "translation": "Trace the phone call from the criminal.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "曳火", "reading": "えいか", "sentence": "上空で砲弾が曳火して大きな音がした。", "translation": "The shell burst in the air overhead with a loud sound.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "伏撃", "reading": "ふくげき", "sentence": "狭い谷間で敵の伏撃に遭った。", "translation": "We encountered an enemy ambush in the narrow valley.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "射点", "reading": "しゃてん", "sentence": "ロケットは射点から無事に打ち上げられた。", "translation": "The rocket was successfully launched from the launch site.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "町医", "reading": "まちい", "sentence": "祖父は昔この村で町医をしていた。", "translation": "My grandfather used to be a town doctor in this village.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "徹甲", "reading": "てっこう", "sentence": "この戦車は徹甲弾を発射することができる。", "translation": "This tank is capable of firing armor-piercing rounds.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "初報", "reading": "しょほう", "sentence": "事故についての初報がニュースで流れた。", "translation": "The initial report about the accident was broadcast on the news.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "重装", "reading": "じゅうそう", "sentence": "重装の兵士たちが門を守っている。", "translation": "Heavily equipped soldiers are guarding the gate.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "戦爆", "reading": "せんばく", "sentence": "新型の戦爆が空を飛んでいる。", "translation": "A new model of fighter-bomber is flying in the sky.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "病性", "reading": "びょうせい", "sentence": "詳しい検査で病性を調べる必要がある。", "translation": "It is necessary to investigate the nature of the disease with detailed tests.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ＡＭ", "reading": "エーエム", "sentence": "明日の打ち合わせはＡＭ１０時に始まります。", "translation": "Tomorrow's meeting starts at 10 a.m.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "禁術", "reading": "きんじゅつ", "sentence": "魔法使いは禁術を使うことを拒んだ。", "translation": "The wizard refused to use the forbidden technique.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "夏風", "reading": "なつかぜ", "sentence": "心地よい夏風が頬をかすめた。", "translation": "A pleasant summer breeze brushed against my cheek.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "羽先", "reading": "はさき", "sentence": "鳥の羽先が白く光っている。", "translation": "The tips of the bird's feathers are shining white.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "神作", "reading": "しんさく", "sentence": "このアニメは間違いなく神作だと思う。", "translation": "I definitely think this anime is a masterpiece.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "正妃", "reading": "せいひ", "sentence": "王は正妃とともに儀式に出席した。", "translation": "The king attended the ceremony with his queen consort.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "賢王", "reading": "けんおう", "sentence": "国民は新しい王を賢王とたたえた。", "translation": "The citizens praised the new king as a wise ruler.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鈴鏡", "reading": "れいきょう", "sentence": "博物館で古い鈴鏡が展示されている。", "translation": "An ancient bronze mirror with bells is on display at the museum.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "封じ", "reading": "ふうじ", "sentence": "魔物の封じに成功した。", "translation": "We succeeded in the sealing away of the monster.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "後背", "reading": "こうはい", "sentence": "この地域は広い後背地を持っている。", "translation": "This area has a vast hinterland.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "数本", "reading": "すうほん", "sentence": "机の上にペンが数本置いてある。", "translation": "There are several pens placed on the desk.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "巨腕", "reading": "きょわん", "sentence": "巨腕の男が大きな岩を持ち上げた。", "translation": "A man with giant arms lifted a large rock.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "母神", "reading": "ぼしん", "sentence": "人々は母神に豊作を祈った。", "translation": "The people prayed to the mother goddess for a bountiful harvest.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "尚書", "reading": "しょうしょ", "sentence": "尚書は王に報告書を手渡した。", "translation": "The minister handed the report to the king.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "自領", "reading": "じりょう", "sentence": "領主は自領の発展に力を尽くした。", "translation": "The lord exerted every effort for the development of his territory.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "王兄", "reading": "おうけい", "sentence": "王兄は弟の即位を心から祝った。", "translation": "The king's elder brother congratulated his younger brother on his accession to the throne.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "王姉", "reading": "おうし", "sentence": "王姉は国政について助言を与えた。", "translation": "The king's elder sister gave advice regarding state affairs.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "王妹", "reading": "おうまい", "sentence": "王妹は隣国の王子と結婚した。", "translation": "The king's younger sister married the prince of a neighboring country.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "家母", "reading": "かぼ", "sentence": "私の家母はとても料理が得意です。", "translation": "My mother is very good at cooking.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "侍ふ", "reading": "さぶらう", "sentence": "侍臣たちが殿下のそばに侍ふ。", "translation": "Retainers wait upon His Highness.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "革鎧", "reading": "かわよろい", "sentence": "兵士は軽くて強い革鎧を着ている。", "translation": "The soldier is wearing light and strong leather armor.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "音具", "reading": "おんぐ", "sentence": "子供たちが音具を鳴らして遊んだ。", "translation": "The children played by making sounds with sound-producing tools.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "勲し", "reading": "いさおし", "sentence": "彼の勲しは末永く語り継がれる。", "translation": "His achievements will be passed down for generations.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "解呪", "reading": "かいじゅ", "sentence": "魔法使は呪われた王子の解呪を行った。", "translation": "The wizard performed the spell-breaking on the cursed prince.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ＬＡ", "reading": "エル・エー", "sentence": "来月の休暇にＬＡへ旅行する予定です。", "translation": "I plan to travel to LA during next month's vacation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "も些", "reading": "もちっと", "sentence": "も些静かに話してください。", "translation": "Please speak a little more quietly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "誰ぞ", "reading": "だれぞ", "sentence": "部屋の中に誰ぞ居るのではないか。", "translation": "Isn't there someone inside the room?", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "矢盾", "reading": "やたて", "sentence": "弓兵は矢盾の陰に隠れて矢を放った。", "translation": "The archer hid behind the wooden shield and shot an arrow.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "寿ぎ", "reading": "ことほぎ", "sentence": "新しい門出に祝福と寿ぎの言葉を贈る。", "translation": "I send words of blessing and congratulations for the new beginning.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "黒虫", "reading": "クロムシ", "sentence": "釣りの餌として黒虫を買いに行った。", "translation": "I went to buy eunicid worms as fishing bait.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "賢帝", "reading": "けんてい", "sentence": "賢帝の治世により国は平和に栄えた。", "translation": "Thanks to the wise emperor's reign, the country prospered in peace.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "伊州", "reading": "いしゅう", "sentence": "伊州の地は忍者の故郷として有名だ。", "translation": "The land of Iga Province is famous as the home of ninjas.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "手縄", "reading": "てなわ", "sentence": "風で幕が落ちないように手縄を縛る。", "translation": "Tie the rope tightly so the curtain does not fall in the wind.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "業前", "reading": "わざまえ", "sentence": "彼の見事な刀の業前に誰もが驚いた。", "translation": "Everyone was amazed by his magnificent sword skill.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "瀛州", "reading": "えいしゅう", "sentence": "仙人が住むと伝えられる瀛州を目指す。", "translation": "We aim for Yingzhou Island, where immortals are said to dwell.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "尸解", "reading": "しかい", "sentence": "道士は尸解の法により仙人となった。", "translation": "The Taoist became an immortal through the practice of shijie.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "宗師", "reading": "そうし", "sentence": "彼は武術の宗師として尊敬されている。", "translation": "He is respected as a great master of martial arts.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "仙道", "reading": "せんどう", "sentence": "彼は山にこもって仙道の修行に励んだ。", "translation": "He secluded himself in the mountains and devoted himself to Taoist practices.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "胎息", "reading": "たいそく", "sentence": "胎息の法を学び深い呼吸を意識する。", "translation": "Learning the practice of Taixi, one focuses on deep breathing.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "守一", "reading": "しゅいつ", "sentence": "守一の冥想で精神を一つに集中させる。", "translation": "Through shouyi meditation, one concentrates the mind into unity.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "二極", "reading": "にきょく", "sentence": "世界の経済は二極に分かれつつある。", "translation": "The global economy is splitting into two dominant forces.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "尺沢", "reading": "しゃくたく", "sentence": "肘の近くにある尺沢を押すと痛みが和らぐ。", "translation": "Pressing the Chize point near the elbow eases the pain.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "別式", "reading": "べつしき", "sentence": "江戸時代には別式と呼ばれる女性武芸者がいた。", "translation": "In the Edo period, there were female martial artists known as betsushiki.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "忠心", "reading": "ちゅうしん", "sentence": "彼は忠心を尽くして君主に仕えた。", "translation": "He served his lord with total devotion.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "力み", "reading": "りきみ", "sentence": "肩の力みを抜いてリラックスしてください。", "translation": "Please relax and take the tension out of your shoulders.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "外城", "reading": "がいじょう", "sentence": "外城の壁は敵の攻撃を防ぐために建てられた。", "translation": "The outer castle walls were built to defend against enemy attacks.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "内城", "reading": "ないじょう", "sentence": "王様は安全な内城で暮らしている。", "translation": "The king lives in the safe inner castle.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "化勁", "reading": "かけい", "sentence": "太極拳では化勁の技術が重視される。", "translation": "The technique of Hua Jin is emphasized in Tai Chi.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "酒種", "reading": "さかだね", "sentence": "このパンは酒種を使って作られている。", "translation": "This bread is made using sakadane yeast starter.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "唐船", "reading": "からふね", "sentence": "港に珍しい唐船が到着した。", "translation": "An unusual Chinese ship arrived at the port.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "三戦", "reading": "サンチン", "sentence": "空手の練習で三戦の形を繰り返し行った。", "translation": "In karate practice, we repeatedly performed the Sanchin kata.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "綬鶏", "reading": "ジュケイ", "sentence": "山の中で美しい綬鶏の姿を見かけた。", "translation": "I spotted a beautiful tragopan in the mountains.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "渋墨", "reading": "しぶずみ", "sentence": "木の板に渋墨を塗って防腐処理をする。", "translation": "Applying shibuzumi to the wooden boards preserves them.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "腰丈", "reading": "こしたけ", "sentence": "草が腰丈まで伸びていて歩きにくい。", "translation": "The grass has grown up to waist height, making it hard to walk.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "軽音", "reading": "けいおん", "sentence": "彼は高校で軽音の部活動を楽しんでいる。", "translation": "He is enjoying light music club activities in high school.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "洗薬", "reading": "せんやく", "sentence": "医師から患部を洗うための洗薬を処方された。", "translation": "The doctor prescribed a wash for the affected area.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鞭打", "reading": "べんだ", "sentence": "敵への鞭打は非常に残忍な刑罰だった。", "translation": "Flogging enemies was a very brutal punishment.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "網紅", "reading": "ワンホン", "sentence": "彼女は中国で人気の網紅として活動している。", "translation": "She is active as a popular influencer in China.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "隊服", "reading": "たいふく", "sentence": "新しい隊服を着て写真を撮影した。", "translation": "We put on our new unit uniforms and took a photo.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "切店", "reading": "きりみせ", "sentence": "江戸時代には切店と呼ばれる場所があった。", "translation": "In the Edo period, there were places called kirimise.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "正矢", "reading": "せいし", "sentence": "数学の授業で正矢の計算方法を習った。", "translation": "I learned how to calculate the versine in math class.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鍛人", "reading": "かぬち", "sentence": "古い鍛人が素晴らしい刀を作り上げた。", "translation": "An old blacksmith crafted a wonderful sword.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "聖年", "reading": "せいねん", "sentence": "教会は聖年を祝うために多くの人を迎えた。", "translation": "The church welcomed many people to celebrate the holy year.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "成歯", "reading": "せいし", "sentence": "永久歯は成歯とも呼ばれている。", "translation": "Permanent teeth are also called seishi.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "勢至", "reading": "せいし", "sentence": "この寺には勢至菩薩の像が祀られている。", "translation": "A statue of Mahasthamaprapta is enshrined at this temple.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "精糸", "reading": "せいし", "sentence": "手術で精糸の状態を確認した。", "translation": "The condition of the spermatic cord was checked during surgery.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "杣人", "reading": "そまびと", "sentence": "杣人たちが山で木を切り倒している。", "translation": "Lumberjacks are cutting down trees in the mountains.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "比高", "reading": "ひこう", "sentence": "二つの山頂の比高を正確に測定した。", "translation": "We accurately measured the relative height between the two peaks.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "巣蜜", "reading": "すみつ", "sentence": "朝食に美味しい巣蜜を食べました。", "translation": "I ate delicious comb honey for breakfast.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "胃底", "reading": "いてい", "sentence": "検査で胃底の近くにポリープが見つかった。", "translation": "A polyp was found near the gastric fundus during the examination.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "大序", "reading": "だいじょ", "sentence": "歌舞伎の大序が間もなく始まります。", "translation": "The opening act of the kabuki play is about to start.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "修験", "reading": "しゅげん", "sentence": "父は山で修験の修行を続けている。", "translation": "My father continues his Shugendo practice in the mountains.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "膿腫", "reading": "のうしゅ", "sentence": "手首に膿腫ができて痛いです。", "translation": "An abscess formed on my wrist and it hurts.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "香元", "reading": "こうもと", "sentence": "今日は彼が香元を務めることになった。", "translation": "He was chosen to be the host of the incense ceremony today.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "昼練", "reading": "ひるれん", "sentence": "昼練のために急いで弁当を食べた。", "translation": "I ate my lunch quickly for lunchtime practice.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "夕練", "reading": "ゆうれん", "sentence": "毎日の夕練でとても疲れています。", "translation": "I am very tired from the daily evening practice.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "桑茶", "reading": "くわちゃ", "sentence": "健康のために毎日桑茶を飲んでいます。", "translation": "I drink mulberry leaf tea every day for my health.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "瓜実", "reading": "うりざね", "sentence": "彼女は瓜実顔の美しい女性です。", "translation": "She is a beautiful woman with an oval face.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "抽苔", "reading": "ちゅうだい", "sentence": "春になって野菜の抽苔が始まった。", "translation": "The vegetables began bolting in the spring.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "麹屋", "reading": "こうじや", "sentence": "近所の麹屋で新鮮な味噌を買った。", "translation": "I bought fresh miso at the local koji store.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "大我", "reading": "たいが", "sentence": "瞑想を通じて大我の境地に達する。", "translation": "Reaching the state of true self through meditation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "花唇", "reading": "かしん", "sentence": "美しい花唇が風に揺れている。", "translation": "Beautiful flower petals are swaying in the wind.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "ＦＫ", "reading": "エフ・ケー", "sentence": "彼は見事なＦＫでゴールを決めた。", "translation": "He scored a goal with a wonderful free kick.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "法場", "reading": "ほうじょう", "sentence": "静かな法場で心を落ち着かせた。", "translation": "I calmed my mind at a quiet sacred place.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "映え", "reading": "ばえ", "sentence": "この料理は写真映えがとてもいい。", "translation": "This dish looks very good in photos.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "お職", "reading": "おしょく", "sentence": "物語の主人公はお職として働いている。", "translation": "The protagonist of the story works as the head courtesan.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "霰星", "reading": "あられぼし", "sentence": "鉄瓶の表面に霰星が並んでいる。", "translation": "Small protrusions are lined up on the surface of the iron kettle.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "砂虫", "reading": "すなむし", "sentence": "海岸の砂浜で砂虫を見つけた。", "translation": "I found a sandworm on the sandy beach.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "疑氷", "reading": "ぎひょう", "sentence": "彼の言葉で疑氷がようやく解けた。", "translation": "The lingering doubts were finally cleared by his words.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "快美", "reading": "かいび", "sentence": "快美な音楽を聴いてリラックスした。", "translation": "I listened to delightfully sweet music and relaxed.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "アピ", "reading": "アピ", "sentence": "自分の魅力をしっかりアピした。", "translation": "I made a strong appeal of my charm.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "無免", "reading": "むめん", "sentence": "無免で運転することは犯罪です。", "translation": "Driving without a license is a crime.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "芻霊", "reading": "すうれい", "sentence": "古代の儀式で芻霊が使われた。", "translation": "A straw doll was used in the ancient ritual.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "技前", "reading": "わざまえ", "sentence": "剣道では技前が極めて重要だ。", "translation": "In kendo, the pre-strike setup is extremely important.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "蓋棺", "reading": "がいかん", "sentence": "蓋棺の儀式が静かに執り行われた。", "translation": "The ceremony of closing the coffin was quietly conducted.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "個握", "reading": "こあく", "sentence": "好きなアイドルの個握に参加した。", "translation": "I attended an individual handshake event with my favorite idol.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "郷校", "reading": "きょうこう", "sentence": "江戸時代に各地で郷校が作られた。", "translation": "Village schools were established in various regions during the Edo period.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "九相", "reading": "くそう", "sentence": "寺院の壁画に九相が描かれている。", "translation": "The nine stages of corpse decomposition are depicted on the temple walls.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "超速", "reading": "ちょうそく", "sentence": "この車は超速で走ることができる。", "translation": "This car can drive at extreme speeds.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "卒パ", "reading": "そつパ", "sentence": "来週の週末に友達と卒パを開く。", "translation": "I will hold a graduation party with my friends next weekend.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "物界", "reading": "ぶっかい", "sentence": "精神だけでなく物界の観察も大切だ。", "translation": "Observing the material world is important, not just the spiritual.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "心界", "reading": "しんかい", "sentence": "彼の芸術は深い心界を表現している。", "translation": "His art expresses a deep inner world.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "児化", "reading": "アルか", "sentence": "中国語の北方方言では児化がよく起こる。", "translation": "Erhua often occurs in northern dialects of Chinese.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "長州", "reading": "ちょうしゅう", "sentence": "彼は長州の出身だと聞いている。", "translation": "I heard that he is originally from Choshu.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "短身", "reading": "たんしん", "sentence": "彼は短身だが足がとても速い。", "translation": "He is of short stature, but he is very fast on his feet.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "木砲", "reading": "もくほう", "sentence": "博物館に珍しい木砲が展示されている。", "translation": "A rare wooden cannon is displayed in the museum.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "国賠", "reading": "こくばい", "sentence": "被害者たちが国賠訴訟を起こした。", "translation": "The victims filed a lawsuit for state compensation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "艦影", "reading": "かんえい", "sentence": "遠くの水平線に艦影が見えた。", "translation": "The silhouette of a warship was seen on the distant horizon.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "技士", "reading": "ぎし", "sentence": "専門の技士が機器を修理した。", "translation": "A specialized technician repaired the equipment.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "降生", "reading": "こうせい", "sentence": "仏の降生を祝う祭りが開かれた。", "translation": "A festival celebrating the Buddha's descent into this world was held.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鉤葛", "reading": "カギカズラ", "sentence": "鉤葛は生薬として利用される。", "translation": "Cat's claw herb is utilized as crude medicine.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "親鍵", "reading": "おやかぎ", "sentence": "管理人が親鍵で部屋を開けた。", "translation": "The manager opened the room with a master key.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "薄布", "reading": "うすぬの", "sentence": "窓に白い薄布のカーテンをかけた。", "translation": "I hung curtains made of thin white cloth on the window.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "淫虐", "reading": "いんぎゃく", "sentence": "その映画には淫虐な場面が含まれる。", "translation": "That movie contains scenes of sexual brutality.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "焼滅", "reading": "しょうめつ", "sentence": "火災によって古い家屋が焼滅した。", "translation": "The old house was destroyed by fire.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "割薬", "reading": "わりやく", "sentence": "花火の中に割薬が詰められている。", "translation": "Bursting charges are packed inside the fireworks.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "綿紗", "reading": "めんしゃ", "sentence": "傷口を保護するために綿紗を使う。", "translation": "Cotton gauze is used to protect the wound.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "酸血", "reading": "さんけつ", "sentence": "血液検査で重い酸血が見つかった。", "translation": "Severe acidemia was found in the blood test.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ＭＥ", "reading": "エム・イー", "sentence": "大学で最新のＭＥ技術を学んでいる。", "translation": "I am studying the latest microelectronics technology at university.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "松菊", "reading": "しょうきく", "sentence": "庭に植えた松菊を静かに眺める。", "translation": "I quietly gaze at the pines and chrysanthemums planted in the garden.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "病誌", "reading": "びょうし", "sentence": "彼は有名な作家の病誌を研究している。", "translation": "He is researching the pathography of a famous writer.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "書契", "reading": "しょけい", "sentence": "古い書契が蔵の奥から発見された。", "translation": "Ancient written records were discovered in the back of the storehouse.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "激弱", "reading": "げきよわ", "sentence": "このゲームの最初の敵は激弱だ。", "translation": "The first enemy in this game is super weak.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "腐卵", "reading": "ふらん", "sentence": "台所から腐卵のような臭いが漂う。", "translation": "A smell like rotten eggs is drifting from the kitchen.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "平庸", "reading": "へいよう", "sentence": "彼の成績は常に平庸で目立たない。", "translation": "His grades are always mediocre and do not stand out.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "魔軍", "reading": "まぐん", "sentence": "勇者たちが迫り来る魔軍に立ち向かう。", "translation": "The heroes confront the approaching demonic horde.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "魔素", "reading": "まそ", "sentence": "この森は大気中の魔素が非常に濃い。", "translation": "The magical particles in the air are very dense in this forest.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "川砂", "reading": "かわずな", "sentence": "庭の池の底にきれいな川砂を敷いた。", "translation": "I spread clean river sand on the bottom of the garden pond.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "猥歌", "reading": "わいか", "sentence": "酒場で男たちが下品な猥歌を歌っている。", "translation": "Men are singing lewd songs at the bar.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "焼殺", "reading": "しょうさつ", "sentence": "敵の城に火を放ち全員を焼殺した。", "translation": "They set fire to the enemy castle and burned everyone to death.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "鬼道", "reading": "きどう", "sentence": "悪行を重ねた者は死後に鬼道に堕ちる。", "translation": "Those who commit repeated evils fall into the hungry ghost realm after death.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "ブヒ", "reading": "ブヒ", "sentence": "子豚がブヒと小さく鳴いた。", "translation": "The piglet gave a small oink.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "孤閨", "reading": "こけい", "sentence": "夫の長い出張中に彼女は孤閨を守った。", "translation": "She slept alone while her husband was away on a long business trip.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "岩体", "reading": "がんたい", "sentence": "トンネル工事で固い岩体に突き当たった。", "translation": "Tunnel construction struck a solid rock mass.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "鏡肌", "reading": "かがみはだ", "sentence": "断層の表面に光る鏡肌を観察した。", "translation": "We observed the shiny slickenside on the surface of the fault.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "扼死", "reading": "やくし", "sentence": "検視の結果で死因は扼死と判明した。", "translation": "The autopsy revealed that the cause of death was strangulation.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "扼痕", "reading": "やくこん", "sentence": "被害者の首にはっきりとした扼痕があった。", "translation": "There were clear throttling marks on the victim's neck.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "驍勇", "reading": "ぎょうゆう", "sentence": "その騎士は戦場で驍勇を示した。", "translation": "The knight demonstrated bravery on the battlefield.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "厚葬", "reading": "こうそう", "sentence": "古代の王は盛大な厚葬を望んだ。", "translation": "The ancient king desired a lavish burial.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "瓶底", "reading": "びんぞこ", "sentence": "瓶底に少しだけジュースが残っている。", "translation": "A little bit of juice remains at the bottom of the bottle.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "石質", "reading": "せきしつ", "sentence": "この地域は石質が硬く加工が難しい。", "translation": "The stone quality in this region is hard and difficult to work with.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "水都", "reading": "すいと", "sentence": "運河が巡る美しい水都を船で旅した。", "translation": "We traveled by boat through a beautiful water city surrounded by canals.", "model": "gemini-3.8-flash", "added": "2026-12-04"}
+{"word": "魔都", "reading": "まと", "sentence": "かつて上海は魔都と呼ばれていた。", "translation": "Shanghai was once called a city of temptation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "脈圧", "reading": "みゃくあつ", "sentence": "脈圧が大きいと注意が必要です。", "translation": "High pulse pressure requires attention.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "構音", "reading": "こうおん", "sentence": "彼は構音障害の治療を受けている。", "translation": "He is undergoing treatment for an articulation disorder.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "猟区", "reading": "りょうく", "sentence": "この山は冬の間だけ猟区になる。", "translation": "This mountain becomes a hunting area only during winter.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "拝廊", "reading": "はいろう", "sentence": "教会の拝廊で静かに祈りを捧げた。", "translation": "I prayed quietly in the church's narthex.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "光弾", "reading": "こうだん", "sentence": "暗闇の中で光弾が空高く上がった。", "translation": "A flare rose high into the sky in the darkness.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "痴戯", "reading": "ちぎ", "sentence": "二人は人前で痴戯に興じていた。", "translation": "The two were engaged in erotic dalliance in public.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "主機", "reading": "しゅき", "sentence": "船の主機が故障して動かなくなった。", "translation": "The ship's main engine broke down and stopped working.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "翻心", "reading": "ほんしん", "sentence": "彼の突然の翻心に誰もが驚いた。", "translation": "Everyone was surprised by his sudden change of mind.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "片頬", "reading": "かたほお", "sentence": "彼女は片頬だけにえくぼができる。", "translation": "She gets a dimple on only one cheek.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "補機", "reading": "ほき", "sentence": "船の補機を定期的に点検する。", "translation": "The auxiliary machinery of the ship is inspected regularly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "銀光", "reading": "ぎんこう", "sentence": "湖面が月明かりで銀光を放つ。", "translation": "The lake surface emits a silvery light in the moonlight.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "狗吠", "reading": "くはい", "sentence": "遠くから狗吠の声が聞こえる。", "translation": "The sound of dogs barking can be heard from afar.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "葉面", "reading": "ようめん", "sentence": "葉面に散布する農薬を購入した。", "translation": "I purchased pesticide to spray on the leaf surface.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "祓戸", "reading": "はらえど", "sentence": "神道の神事の前に祓戸へ向かう。", "translation": "Before the Shinto ritual, we head to the site of purification.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "自罰", "reading": "じばつ", "sentence": "失敗した後に過剰な自罰に陥る。", "translation": "He falls into excessive self-punishment after a failure.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "再認", "reading": "さいにん", "sentence": "記憶の再認に関する実験を行った。", "translation": "We conducted an experiment on the recognition of memory.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "夢遊", "reading": "むゆう", "sentence": "彼は夜中に夢遊状態になることがある。", "translation": "He sometimes enters a sleepwalking state in the middle of the night.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "将領", "reading": "しょうりょう", "sentence": "優れた将領が部隊を正しく率いた。", "translation": "An excellent commander led the unit properly.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "喉首", "reading": "のどくび", "sentence": "怪獣が相手の喉首に噛みついた。", "translation": "The monster bit into the opponent's throat.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "霊障", "reading": "れいしょう", "sentence": "霊障に悩まされてお払いを受けた。", "translation": "Troubled by spiritual afflictions, I received an exorcism.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "禁戒", "reading": "きんかい", "sentence": "宗教の厳しい禁戒を守っている。", "translation": "They observe the strict prohibitions of their religion.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "粘質", "reading": "ねんしつ", "sentence": "この土壌は粘質で水はけが悪い。", "translation": "This soil is viscous and has poor drainage.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "自評", "reading": "じひょう", "sentence": "作品の自評を提出してください。", "translation": "Please submit a self-appraisal of your work.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "敗兵", "reading": "はいへい", "sentence": "逃げ延びた敗兵たちが森に集まった。", "translation": "The defeated soldiers who escaped gathered in the forest.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "狂愛", "reading": "きょうあい", "sentence": "彼の主人公に対する狂愛は恐ろしい。", "translation": "His mad love for the protagonist is terrifying.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鋒矢", "reading": "ほうし", "sentence": "部隊は鋒矢の陣で敵に向かった。", "translation": "The unit advanced toward the enemy in a wedge formation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "聖性", "reading": "せいせい", "sentence": "この神社には独特の聖性がある。", "translation": "This shrine has a unique sanctity.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "朱線", "reading": "しゅせん", "sentence": "地図の朱線に沿って歩いた。", "translation": "I walked along the red line on the map.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "憂う", "reading": "うれう", "sentence": "祖父はいつも国の将来を憂いている。", "translation": "My grandfather is always worried about the country's future.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "背な", "reading": "せな", "sentence": "彼女の背なに優しく手を当てた。", "translation": "I gently placed my hand on her back.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "創口", "reading": "そうこう", "sentence": "医師は慎重に創口を消毒した。", "translation": "The doctor carefully disinfected the opening of the wound.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "魔的", "reading": "まてき", "sentence": "彼女は魔的な魅力を持っている。", "translation": "She has a bewitching charm.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "宙空", "reading": "ちゅうくう", "sentence": "鳥が宙空で羽を休めている。", "translation": "A bird is resting its wings in midair.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "粉芽", "reading": "ふんが", "sentence": "地衣類は粉芽によって繁殖する。", "translation": "Lichens reproduce through soredia.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "裂芽", "reading": "れつが", "sentence": "観察で表面に小さな裂芽を見つけた。", "translation": "Upon observation, I found small isidia on the surface.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "合目", "reading": "ごうめ", "sentence": "私たちはようやく五合目に到着した。", "translation": "We finally arrived at the fifth station.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "恐惶", "reading": "きょうこう", "sentence": "大地震のニュースに恐惶した。", "translation": "I was struck with dread at the news of the major earthquake.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "成膜", "reading": "せいまく", "sentence": "この装置で金属の成膜を行う。", "translation": "Film deposition of metal is carried out using this device.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "黙活", "reading": "もくかつ", "sentence": "感染予防のため教室で黙活を行った。", "translation": "We did silent activities in the classroom to prevent infection.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "期生", "reading": "きせい", "sentence": "彼は警察学校の第一期生だ。", "translation": "He is a member of the police academy's first batch.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "著変", "reading": "ちょへん", "sentence": "患者のバイタルに著変は見られない。", "translation": "No marked changes are observed in the patient's vitals.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "珍か", "reading": "めずらか", "sentence": "公園で珍かな鳥の姿を見かけた。", "translation": "I spotted a rare bird in the park.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "尽量", "reading": "じんりょう", "sentence": "二つの数値の尽量を取り計算した。", "translation": "I calculated by taking the commensurable quantity of the two numbers.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "背斜", "reading": "はいしゃ", "sentence": "地層の観察で背斜構造を確認した。", "translation": "We confirmed an anticline structure during geological observation.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "骨湯", "reading": "こつゆ", "sentence": "魚のあらで温かい骨湯を作った。", "translation": "I made warm fish-bone soup using fish trimmings.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "死徒", "reading": "しと", "sentence": "物語に恐ろしい死徒が登場する。", "translation": "A terrifying apostle of death appears in the story.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "離魂", "reading": "りこん", "sentence": "劇の主人公が離魂の体験をした。", "translation": "The protagonist of the play experienced the separation of soul from body.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "生霊", "reading": "せいれい", "sentence": "古い怪談に生霊の噂が出てくる。", "translation": "Rumors of vengeful spirits appear in old ghost stories.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "中着", "reading": "なかぎ", "sentence": "寒いのでジャケットの下に中着を着た。", "translation": "Since it was cold, I wore a mid-layer under my jacket.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "優麗", "reading": "ゆうれい", "sentence": "彼女の立ち居振る舞いは優麗だ", "translation": "Her manners are elegant.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "拝伏", "reading": "はいふく", "sentence": "王の前に拝伏して挨拶する", "translation": "I prostrate myself before the king to greet him.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "西棟", "reading": "にしとう", "sentence": "図書館は西棟にあります", "translation": "The library is in the west wing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東棟", "reading": "ひがしとう", "sentence": "会議室は東棟の二階です", "translation": "The conference room is on the second floor of the east wing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "北棟", "reading": "きたとう", "sentence": "北棟は現在工事中です", "translation": "The north wing is currently under construction.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "南棟", "reading": "みなみとう", "sentence": "南棟には食堂があります", "translation": "There is a cafeteria in the south wing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "純黒", "reading": "じゅんこく", "sentence": "その猫は純黒の毛並みだ", "translation": "That cat has a pitch-black coat.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "刃音", "reading": "はおと", "sentence": "静寂の中に鋭い刃音が響く", "translation": "A sharp sound of a blade echoes in the silence.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "来た", "reading": "きた", "sentence": "よし、来た、勝負しよう", "translation": "All right, you're on, let's compete.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "立式", "reading": "りっしき", "sentence": "数学のテストで立式に迷う", "translation": "I am struggling with setting up the equation on the math test.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "出癖", "reading": "でぐせ", "sentence": "最近は出癖が強くなった", "translation": "Lately, I have a restless urge to go out.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "区外", "reading": "くがい", "sentence": "区外へ引っ越す予定です", "translation": "I plan to move outside the ward.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "検使", "reading": "けんし", "sentence": "検使が現場に到着した", "translation": "The investigator arrived at the scene.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "組対", "reading": "そたい", "sentence": "組対の刑事が聞き込みに来た", "translation": "An officer from the Organized Crime Department came to make inquiries.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "奥州", "reading": "おうしゅう", "sentence": "昔は奥州と呼ばれた地域だ", "translation": "This is a region that was once called Ōshū.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "秘す", "reading": "ひす", "sentence": "真実を誰にも秘すつもりだ", "translation": "I intend to keep the truth secret from everyone.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大甕", "reading": "おおがめ", "sentence": "蔵に大きな大甕がある", "translation": "There is a large earthenware pot in the storehouse.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "一仏", "reading": "いちぶつ", "sentence": "一仏を信じて毎日祈る", "translation": "I believe in one buddha and pray every day.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "陣代", "reading": "じんだい", "sentence": "彼は主君の陣代を務めた", "translation": "He served as a deputy for his lord on the battlefield.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "帰館", "reading": "きかん", "sentence": "夕方になり帰館する", "translation": "It is evening, so I am returning to my quarters.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "申状", "reading": "もうしじょう", "sentence": "裁判官に申状を提出する", "translation": "I will submit my statement to the judge.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "下天", "reading": "げてん", "sentence": "下天の夢は儚いものだ", "translation": "The dreams of the lower heavens are fleeting.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "密訴", "reading": "みっそ", "sentence": "匿名で警察へ密訴する", "translation": "I am secretly informing the police anonymously.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "涸沢", "reading": "からさわ", "sentence": "山の中に涸沢を見つけた", "translation": "I found a dried-up marsh in the mountains.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "弓杖", "reading": "ゆんづえ", "sentence": "老人は弓杖をついてゆっくり歩く", "translation": "The old man walks slowly using his bow as a cane.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "新関", "reading": "しんせき", "sentence": "峠に新関が置かれて警備が厳しくなった", "translation": "A newly built checkpoint was placed at the mountain pass and security tightened.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "険山", "reading": "けんざん", "sentence": "その険山を登りきるのは困難だ", "translation": "It is difficult to climb to the top of that steep mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "狂疾", "reading": "きょうしつ", "sentence": "彼は長い間狂疾に苦しんでいた", "translation": "He had been suffering from mental illness for a long time.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "狂笑", "reading": "きょうしょう", "sentence": "部屋から不気味な狂笑が聞こえる", "translation": "Eerie maniacal laughter can be heard from the room.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "調室", "reading": "しらべしつ", "sentence": "容疑者は調室へ連れて行かれた", "translation": "The suspect was taken to the interrogation room.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "古塚", "reading": "ふるづか", "sentence": "森の奥に古い古塚を見つけた", "translation": "I found an ancient burial mound deep in the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "共融", "reading": "きょうゆう", "sentence": "この合金は共融の状態にある", "translation": "This alloy is in a eutectic state.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "巨視", "reading": "きょし", "sentence": "問題の解決には巨視的な視点が必要だ", "translation": "A macroscopic view is necessary to solve the problem.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "微視", "reading": "びし", "sentence": "細胞を微視的に観察する", "translation": "Observe the cells microscopically.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "還送", "reading": "かんそう", "sentence": "捕虜の還送が今日行われる", "translation": "The repatriation of prisoners will take place today.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "彦頁", "reading": "ひこページ", "sentence": "彼女はとても美しい彦頁をしている", "translation": "She has a very beautiful face.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "蒼炎", "reading": "そうえん", "sentence": "暗闇に青白い蒼炎が揺れている", "translation": "A pale blue flame is flickering in the darkness.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "叩っ", "reading": "たたっ", "sentence": "彼は机を叩っ切って怒りを表した", "translation": "He slammed the desk violently to express his anger.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "水粥", "reading": "みずがゆ", "sentence": "貧しい朝食に水粥をすする", "translation": "I sip watery rice gruel for a poor breakfast.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "五濁", "reading": "ごじょく", "sentence": "この世は五濁に満ちている", "translation": "This world is full of the five defilements.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "五欲", "reading": "ごよく", "sentence": "人は五欲に振り回されやすい", "translation": "People are easily swayed by the desires of the five senses.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "採暖", "reading": "さいだん", "sentence": "サウナで採暖して汗を流す", "translation": "I experience the heat in the sauna and sweat.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "夜闇", "reading": "よやみ", "sentence": "深い夜闇が街を包み込んだ", "translation": "The deep darkness of the night wrapped around the city.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "宝具", "reading": "ほうぐ", "sentence": "伝説の勇者が宝具を手に入れた", "translation": "The legendary hero obtained the sacred artifact.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "納米", "reading": "のうまい", "sentence": "村人は毎年納米を収めていた", "translation": "The villagers paid rice as tax every year.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "宸筆", "reading": "しんぴつ", "sentence": "その掛け軸には宸筆が残されている", "translation": "The imperial autograph remains on that hanging scroll.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "西甌", "reading": "せいおう", "sentence": "歴史書に西甌の文化が記されている", "translation": "The culture of the Xi Ou is recorded in history books.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "同型", "reading": "どうけい", "sentence": "二つの製品は全く同型だ", "translation": "The two products are of the exact same model.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "廟所", "reading": "びょうしょ", "sentence": "山の上にひっそりと廟所がある", "translation": "There is a mausoleum quietly located on the mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "戦人", "reading": "いくさびと", "sentence": "彼は勇敢な戦人として知られている", "translation": "He is known as a brave warrior.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "現界", "reading": "げんかい", "sentence": "神が現界する伝説を信じている", "translation": "I believe in the legend that gods manifest in the physical world.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "品管", "reading": "ひんかん", "sentence": "工場で品管の仕事を担当している", "translation": "I am in charge of quality control at the factory.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "祖法", "reading": "そほう", "sentence": "この家には古い祖法が残っている", "translation": "Old customs passed down through generations remain in this house.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "異相", "reading": "いそう", "sentence": "彼は周囲を圧倒する異相の持ち主だ", "translation": "He has a striking appearance that overwhelms those around him.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "讐敵", "reading": "しゅうてき", "sentence": "長年の讐敵とついに決着をつける", "translation": "I will finally settle things with my mortal enemy of many years.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "死合", "reading": "しあい", "sentence": "二人は命をかけた死合に臨む", "translation": "The two of them face a fight to the death.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "判鑑", "reading": "はんかがみ", "sentence": "役所で判鑑を提出して手続きをした", "translation": "I submitted a seal sample at the office to complete the procedure.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "剣気", "reading": "けんき", "sentence": "武士の背中から鋭い剣気を感じた", "translation": "I felt a sharp aura of a sword from the samurai's back.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "鋭刃", "reading": "えいじん", "sentence": "鋭刃が光り敵の動きを封じた", "translation": "The sharp blade flashed and sealed the enemy's movements.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "俗筋", "reading": "ぞくすじ", "sentence": "その手は囲碁では俗筋とされる", "translation": "That move is considered an unsophisticated move in Go.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "俗手", "reading": "ぞくしゅ", "sentence": "初心者はつい俗手を打ってしまう", "translation": "Beginners often end up playing bad moves.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "濃州", "reading": "のうしゅう", "sentence": "濃州は刀剣の産地として有名だ", "translation": "Noshu is famous as a production area for swords.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "胴輪", "reading": "どうわ", "sentence": "散歩の前に犬に胴輪をつける", "translation": "I put a harness on the dog before taking a walk.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "原質", "reading": "げんしつ", "sentence": "この物質の原質を調査している", "translation": "We are investigating the essential quality of this substance.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "呪的", "reading": "じゅてき", "sentence": "部屋に呪的な雰囲気が漂う", "translation": "A magical atmosphere drifts through the room.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "柴舟", "reading": "しばふね", "sentence": "金沢のお土産に柴舟を買った", "translation": "I bought Shibafune as a souvenir from Kanazawa.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "精説", "reading": "せいせつ", "sentence": "教授から事件の精説を聞く", "translation": "I hear a detailed explanation of the incident from the professor.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "道悪", "reading": "みちわる", "sentence": "雨で道悪となりレースが荒れた", "translation": "The track became muddy due to rain, making the race chaotic.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "暴帝", "reading": "ぼうてい", "sentence": "暴帝が国民を苦しめる時代が続く", "translation": "The era where a tyrannical emperor makes the people suffer continues.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "斯程", "reading": "かほど", "sentence": "斯程の苦労は今までにない", "translation": "I have never experienced such a degree of hardship until now.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "報賞", "reading": "ほうしょう", "sentence": "功績に対して報賞が与えられた", "translation": "A reward was given for the achievement.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "血闘", "reading": "けっとう", "sentence": "歴史に残る血闘が幕を開ける", "translation": "A bloody battle that will go down in history begins.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "剣撃", "reading": "けんげき", "sentence": "激しい剣撃の音が響き渡る", "translation": "The sound of intense sword strikes echoes throughout.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "初撃", "reading": "しょげき", "sentence": "勝敗は初撃で決まることが多い", "translation": "Victory or defeat is often decided by the first strike.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "上清", "reading": "じょうせい", "sentence": "試験管の上清を静かに取り出す。", "translation": "I carefully extract the supernatant from the test tube.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "肩骨", "reading": "けんこつ", "sentence": "背中にある肩骨が痛みます。", "translation": "My shoulder blade on my back hurts.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "底翳", "reading": "そこひ", "sentence": "祖父は底翳を患っています。", "translation": "My grandfather suffers from a visual disorder.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "一脚", "reading": "いっきゃく", "sentence": "撮影のために一脚を使います。", "translation": "I will use a monopod for shooting.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "二脚", "reading": "にきゃく", "sentence": "この銃には二脚がついています。", "translation": "This rifle is equipped with a bipod.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "最盛", "reading": "さいせい", "sentence": "今は桜が最盛の時期です。", "translation": "Now is the peak season for cherry blossoms.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "本城", "reading": "ほんじょう", "sentence": "山の上に本城が見えます。", "translation": "I can see the main castle on the mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "膝蓋", "reading": "しつがい", "sentence": "転んで膝蓋を強く打ちました。", "translation": "I fell and hit my kneecap hard.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "二審", "reading": "にしん", "sentence": "事件は二審で判決が出た。", "translation": "A verdict was reached in the second trial for the case.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "裏布", "reading": "うらぬの", "sentence": "コートの裏布が破れました。", "translation": "The lining of my coat tore.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "枝先", "reading": "えださき", "sentence": "鳥が木の枝先に止まった。", "translation": "A bird landed on the tip of the branch.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "濯ぎ", "reading": "すすぎ", "sentence": "洗濯の最後に濯ぎをする。", "translation": "I perform a rinse at the end of the laundry.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "斜度", "reading": "しゃど", "sentence": "この坂は斜度がきついです。", "translation": "This slope has a steep gradient.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "主祭", "reading": "しゅさい", "sentence": "主祭が儀式を始めました。", "translation": "The chief priest began the ritual.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神君", "reading": "しんくん", "sentence": "歴史書に神君が登場する。", "translation": "The great ruler appears in the history book.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "常傭", "reading": "じょうよう", "sentence": "彼は会社で常傭されている。", "translation": "He is in regular employment at the company.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "晩発", "reading": "ばんぱつ", "sentence": "この病気は晩発の傾向がある。", "translation": "This disease tends to have a late onset.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "投映", "reading": "とうえい", "sentence": "画面に画像を投映する。", "translation": "I project the image onto the screen.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "私傷", "reading": "ししょう", "sentence": "彼は私傷で入院している。", "translation": "He is hospitalized due to an off-duty injury.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "混生", "reading": "こんせい", "sentence": "この森では植物が混生している。", "translation": "Plants are growing together in this forest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "小体", "reading": "こてい", "sentence": "ここは小体な家ですね。", "translation": "This is a snug house, isn't it.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "小問", "reading": "しょうもん", "sentence": "試験の小問を解き終えた。", "translation": "I finished answering the subsidiary questions of the test.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "除虫", "reading": "じょちゅう", "sentence": "庭の除虫作業を行います。", "translation": "I will perform pest control in the garden.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "減軽", "reading": "げんけい", "sentence": "刑罰を減軽する判決が出た。", "translation": "A verdict to lessen the punishment was issued.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "轟雷", "reading": "ごうらい", "sentence": "遠くで轟雷が聞こえた。", "translation": "I heard a thunderclap in the distance.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "豪雷", "reading": "ごうらい", "sentence": "激しい豪雷が夜の空に響いた", "translation": "Violent thunder echoed in the night sky.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "胴鎧", "reading": "どうよろい", "sentence": "古い博物館に重い胴鎧がある", "translation": "There is a heavy breastplate in the old museum.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "光柱", "reading": "こうちゅう", "sentence": "空から光柱が地上へ降りた", "translation": "A pillar of light descended from the sky to the ground.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "隣市", "reading": "りんし", "sentence": "明日隣市の図書館へ行きます", "translation": "I will go to the library in the neighboring city tomorrow.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神的", "reading": "しんてき", "sentence": "彼女の歌声は神的な美しさだ", "translation": "Her singing voice has a divine beauty.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "琉金", "reading": "りゅうきん", "sentence": "水槽で琉金が優雅に泳いでいる", "translation": "A ryukin goldfish is swimming gracefully in the tank.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "組代", "reading": "くみだい", "sentence": "印刷の組代を計算してください", "translation": "Please calculate the composition charges for printing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "組台", "reading": "くみだい", "sentence": "古い組台を使って作業をする", "translation": "I will work using an old composing stand.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "局勢", "reading": "きょくせい", "sentence": "今の局勢を冷静に分析します", "translation": "I will calmly analyze the current situation.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大問", "reading": "だいもん", "sentence": "試験の大問をすべて解いた", "translation": "I solved all the major questions on the exam.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "内戚", "reading": "ないせき", "sentence": "親戚が集まり内戚の話をした", "translation": "Relatives gathered and talked about paternal relatives.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "魔書", "reading": "ましょ", "sentence": "古い本棚に隠された魔書を見つけた", "translation": "I found a grimoire hidden on the old bookshelf.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "怪魔", "reading": "かいま", "sentence": "その森には怪魔が住んでいる", "translation": "A monster lives in that forest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "盟休", "reading": "めいきゅう", "sentence": "大学で突然の盟休が始まった", "translation": "A sudden student strike began at the university.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "途歩", "reading": "みちあし", "sentence": "山道の途歩を確認して歩く", "translation": "I check the route step of the mountain path as I walk.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "粳黍", "reading": "うるきび", "sentence": "秋の収穫で粳黍をたくさん得た", "translation": "I obtained a lot of nonglutinous millet in the autumn harvest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "前鰭", "reading": "まえびれ", "sentence": "この魚の前鰭は非常に大きい", "translation": "The forward fin of this fish is very large.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "長衣", "reading": "ちょうい", "sentence": "儀式のために白い長衣を着る", "translation": "I wear a white robe for the ceremony.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "桃山", "reading": "ももやま", "sentence": "お茶と一緒に桃山を食べる", "translation": "I eat a Momoyama sweet with tea.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "新台", "reading": "しんだい", "sentence": "店に新しい新台が入った", "translation": "A new machine has arrived at the store.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "主点", "reading": "しゅてん", "sentence": "レンズの主点を正しく調整する", "translation": "I adjust the principal point of the lens correctly.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "荻花", "reading": "てきか", "sentence": "川辺に荻花が静かに咲いている", "translation": "Amur silvergrass flowers are blooming quietly by the river.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "瑟瑟", "reading": "しつしつ", "sentence": "夜の風が瑟瑟と窓を叩く", "translation": "The night wind rustles and taps against the window.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "領邦", "reading": "りょうほう", "sentence": "歴史の授業で領邦について学んだ", "translation": "I learned about territorial states in history class.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "行雨", "reading": "こうう", "sentence": "激しい行雨が街を包み込んだ", "translation": "Pouring rain engulfed the city.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "我と", "reading": "われと", "sentence": "私は我とこの仕事を進める。", "translation": "I will proceed with this work by myself.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "半蔀", "reading": "はじとみ", "sentence": "古い家の半蔀を開けて風を入れる。", "translation": "I open the latticed shutters of the old house to let the breeze in.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "書机", "reading": "しょづくえ", "sentence": "書机の上に本を置いて勉強する。", "translation": "I place a book on the low desk and study.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "冠帽", "reading": "かんぼう", "sentence": "彼は黒い冠帽を深くかぶっている。", "translation": "He is wearing a black hat pulled down low.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "脱核", "reading": "だっかく", "sentence": "細胞の脱核は重要な生物現象だ。", "translation": "Enucleation of cells is an important biological phenomenon.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "九皐", "reading": "きゅうこう", "sentence": "山奥の九皐に珍しい花が咲く。", "translation": "Rare flowers bloom in the deep ravine in the mountains.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "祁寒", "reading": "きかん", "sentence": "今年の祁寒は体にこたえる。", "translation": "This year's extreme cold is hard on my body.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "芋畑", "reading": "いもばたけ", "sentence": "祖父は広い芋畑を耕している。", "translation": "My grandfather is plowing a large potato field.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "中側", "reading": "なかがわ", "sentence": "箱の中側を綺麗に拭いておく。", "translation": "I wipe the inside of the box clean.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "機捜", "reading": "きそう", "sentence": "事件現場に機捜の車が到着した。", "translation": "The mobile investigation unit's vehicle arrived at the crime scene.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "豪宕", "reading": "ごうとう", "sentence": "彼は豪宕な性格で誰からも好かれる。", "translation": "He has a bold and free-spirited personality and is liked by everyone.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "套路", "reading": "とうろ", "sentence": "道場で新しい套路の練習をする。", "translation": "I practice a new martial arts routine at the dojo.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "銃手", "reading": "じゅうしゅ", "sentence": "その優れた銃手が的を射抜いた。", "translation": "The skilled gunner hit the target.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "微音", "reading": "びおん", "sentence": "静かな夜に微音が聞こえた。", "translation": "I heard a faint sound in the quiet night.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "凍気", "reading": "とうき", "sentence": "外に出ると凍気が肌を刺す。", "translation": "When I go outside, the freezing air stings my skin.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "星光", "reading": "せいこう", "sentence": "星光の下で静かに散歩をする。", "translation": "I take a quiet walk under the starlight.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "艦内", "reading": "かんない", "sentence": "艦内はとても静かで緊張感がある。", "translation": "The interior of the warship is very quiet and tense.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "喞子", "reading": "しょくし", "sentence": "エンジンの喞子が激しく動く。", "translation": "The engine piston moves violently.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "唐丸", "reading": "とうまる", "sentence": "庭で唐丸が元気に鳴いている。", "translation": "A Tomaru chicken is crowing energetically in the garden.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "平侍", "reading": "ひらざむらい", "sentence": "彼は平侍として城を守っている。", "translation": "He is guarding the castle as a low-ranking samurai.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "成木", "reading": "せいぼく", "sentence": "庭の成木から美味しい実が落ちる。", "translation": "Delicious fruit falls from the mature tree in the garden.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "拳士", "reading": "けんし", "sentence": "彼は熟練した拳士として知られる。", "translation": "He is known as a skilled martial artist.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "尿量", "reading": "にょうりょう", "sentence": "医師は毎日の尿量を記録する。", "translation": "The doctor records the daily urine output.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "射乳", "reading": "しゃにゅう", "sentence": "子猫が母親の射乳を待っている。", "translation": "The kitten is waiting for the mother's milk ejection.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "巨女", "reading": "きょじょ", "sentence": "夢の中に不思議な巨女が現れた。", "translation": "A mysterious giantess appeared in my dream.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "巨鳥", "reading": "きょちょう", "sentence": "空に大きな巨鳥が飛んでいる。", "translation": "A giant bird is flying in the sky.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "弩弓", "reading": "どきゅう", "sentence": "彼は古い弩弓を構えた。", "translation": "He aimed the old crossbow.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "釣艇", "reading": "ちょうてい", "sentence": "港に小さな釣艇が浮かぶ。", "translation": "A small fishing boat is floating in the harbor.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "港都", "reading": "こうと", "sentence": "ここは海沿いの静かな港都だ。", "translation": "This is a quiet port town along the sea.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "弄言", "reading": "ろうげん", "sentence": "彼の軽薄な弄言に腹が立つ。", "translation": "I am angry at his frivolous remarks.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "因州", "reading": "いんしゅう", "sentence": "昔はここを因州と呼んだ。", "translation": "This place used to be called Inshu.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "巨神", "reading": "きょしん", "sentence": "物語に登場する巨神は強い。", "translation": "The giant god in the story is powerful.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "双臀", "reading": "そうでん", "sentence": "彼は転んで双臀を打った。", "translation": "He fell and hit his buttocks.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "潜艦", "reading": "せんかん", "sentence": "海深くを潜艦が通り過ぎる。", "translation": "A submarine passes deep in the ocean.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "顔筋", "reading": "がんきん", "sentence": "笑うときは顔筋をよく使う。", "translation": "I use my facial muscles a lot when I laugh.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "稼得", "reading": "かとく", "sentence": "働いて日銭を稼得する。", "translation": "I work to earn my daily wage.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "海魔", "reading": "かいま", "sentence": "海魔が現れるという伝説がある。", "translation": "There is a legend that a sea monster appears.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "河心", "reading": "かしん", "sentence": "舟を河心へゆっくり進める。", "translation": "I move the boat slowly to the center of the river.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "邪笑", "reading": "じゃしょう", "sentence": "男は不気味な邪笑を浮かべた。", "translation": "The man wore a sinister grin.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "編訳", "reading": "へんやく", "sentence": "この本は友人が編訳した。", "translation": "My friend compiled and translated this book.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "淫悦", "reading": "いんえつ", "sentence": "彼は禁断の淫悦にふけった。", "translation": "He indulged in carnal pleasure.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "腹肉", "reading": "はらにく", "sentence": "最近腹肉が少し気になっている。", "translation": "I have been worrying about my belly fat recently.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "公宅", "reading": "こうたく", "sentence": "父は公宅に住んでいる。", "translation": "My father lives in government-provided housing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "条播", "reading": "じょうは", "sentence": "畑に種を条播する。", "translation": "I drill seeds in the field.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "消し", "reading": "けし", "sentence": "その手は良い消しになった。", "translation": "That move was a good reduction.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "何万", "reading": "なんまん", "sentence": "スタジアムには何万の人がいる。", "translation": "There are tens of thousands of people in the stadium.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "何億", "reading": "なんおく", "sentence": "星は何億と輝いている。", "translation": "Hundreds of millions of stars are shining.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "何兆", "reading": "なんちょう", "sentence": "宇宙には何兆もの星がある。", "translation": "There are trillions of stars in the universe.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "同刻", "reading": "どうこく", "sentence": "二人は同刻に家を出た。", "translation": "The two left the house at the same time.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "升級", "reading": "ションジー", "sentence": "友達と升級をして遊ぶ。", "translation": "I play Sheng Ji with my friends.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "晦匿", "reading": "かいとく", "sentence": "彼は才能を晦匿して静かに暮らしている", "translation": "He hides his talents and lives quietly.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "捕鼠", "reading": "ほそ", "sentence": "猫の捕鼠能力はとても高い", "translation": "A cat's rat-catching ability is very high.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "嗜食", "reading": "ししょく", "sentence": "私は甘いものを嗜食する癖がある", "translation": "I have a habit of indulging in sweets.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "被動", "reading": "ひどう", "sentence": "この文は被動の形をしている", "translation": "This sentence is in the passive form.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "急湍", "reading": "きゅうたん", "sentence": "川の急湍を船で渡るのは危険だ", "translation": "Crossing the swift rapids by boat is dangerous.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "急灘", "reading": "きゅうだん", "sentence": "川の急灘でボートが転覆した", "translation": "The boat capsized in the swift shallows of the river.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "髪菜", "reading": "はっさい", "sentence": "中華料理店で髪菜を注文した", "translation": "I ordered fat choy at the Chinese restaurant.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "番街", "reading": "ばんがい", "sentence": "ここはニューヨークの五番街です", "translation": "This is Fifth Avenue in New York.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "上火", "reading": "うわび", "sentence": "オーブンで上火を使ってパンを焼く", "translation": "I bake bread in the oven using overhead heat.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "触毛", "reading": "しょくもう", "sentence": "猫の顔には長い触毛がある", "translation": "Cats have long whiskers on their faces.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "カカ", "reading": "カカ", "sentence": "動物園でカカという鳥を見た", "translation": "I saw a bird called a kaka at the zoo.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "輝板", "reading": "きばん", "sentence": "夜の動物の目は輝板が光る", "translation": "The tapetum of nocturnal animals reflects light.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "柔々", "reading": "やわやわ", "sentence": "彼は柔々と私に話しかけた", "translation": "He spoke to me softly.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "弾速", "reading": "だんそく", "sentence": "その銃は弾速が非常に速い", "translation": "That gun has a very high muzzle velocity.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "負い", "reading": "おい", "sentence": "負い金として千円を払う", "translation": "I will pay one thousand yen as an extra payment.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "傍視", "reading": "ぼうし", "sentence": "ただ傍視しているだけでは何も変わらない", "translation": "Nothing will change if you just stand by and watch.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "前社", "reading": "ぜんしゃ", "sentence": "前社の同僚とランチを食べた", "translation": "I had lunch with a colleague from my previous company.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "霊液", "reading": "れいえき", "sentence": "伝説の中で霊液は不老不死を与える", "translation": "In legends, the elixir grants eternal youth.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "蔑如", "reading": "べつじょ", "sentence": "他人の努力を蔑如してはいけない", "translation": "You must not look down on other people's efforts.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "行衣", "reading": "ぎょうい", "sentence": "山へ行くために白い行衣を着る", "translation": "I wear a white robe to go to the mountains.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "銅鏃", "reading": "どうぞく", "sentence": "博物館で古い銅鏃を見た", "translation": "I saw an old copper arrowhead at the museum.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "外旋", "reading": "がいせん", "sentence": "リハビリで腕の外旋運動をする", "translation": "I perform external rotation exercises for my arm in rehab.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "最狭", "reading": "さいきょう", "sentence": "ここは世界で最狭の道だ", "translation": "This is the narrowest road in the world.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "爽気", "reading": "そうき", "sentence": "朝の公園は爽気に満ちている", "translation": "The park in the morning is filled with crisp air.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "屍食", "reading": "ししょく", "sentence": "自然界には屍食をする動物がいる", "translation": "There are animals in nature that practice necrophagy.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "雪鳥", "reading": "ユキドリ", "sentence": "雪鳥が白い羽を広げて極地を飛ぶ。", "translation": "The snow petrel spreads its white wings and flies over the polar region.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "穴鳥", "reading": "アナドリ", "sentence": "海辺の岩場で珍しい穴鳥を見つけた。", "translation": "I found a rare Bulwer's petrel in the rocky area by the sea.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "戦債", "reading": "せんさい", "sentence": "政府は長年かけて戦債を返済した。", "translation": "The government paid off its war debt over many years.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "閉室", "reading": "へいしつ", "sentence": "工事のため本日は会議室が閉室となる。", "translation": "The conference room will be closed today due to construction.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "家凸", "reading": "いえとつ", "sentence": "友達の家に予告なしで家凸をした。", "translation": "I showed up uninvited at my friend's house without notice.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "小紙", "reading": "しょうし", "sentence": "連絡事項を小紙にメモして渡した。", "translation": "I jotted down the message on a small piece of paper and handed it over.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "大塊", "reading": "たいかい", "sentence": "線路の上に大きな土砂の大塊が落ちた。", "translation": "A large mass of earth and sand fell onto the railway tracks.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "孤峰", "reading": "こほう", "sentence": "遠くに夕日に照らされた孤峰が見える。", "translation": "In the distance, a solitary peak illuminated by the setting sun can be seen.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "橋頭", "reading": "きょうとう", "sentence": "橋頭の交差点で事故が発生した。", "translation": "An accident occurred at the intersection at the end of the bridge.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "霊脈", "reading": "れいみゃく", "sentence": "この神社は強い霊脈の上に建てられた。", "translation": "This shrine was built on a strong spiritual vein.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "最遅", "reading": "さいち", "sentence": "荷物の到着は最遅で来週の月曜日だ。", "translation": "The arrival of the package will be at the latest next Monday.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "併結", "reading": "へいけつ", "sentence": "この電車は途中の駅で併結が行われる。", "translation": "This train will undergo coupling at an intermediate station.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "寸書", "reading": "すんしょ", "sentence": "お礼の気持ちを込めて寸書を送った。", "translation": "I sent a brief note expressing my gratitude.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "寸楮", "reading": "すんちょ", "sentence": "恩師へ感謝の寸楮をしたためた。", "translation": "I wrote a short note of gratitude to my former teacher.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "痿疾", "reading": "いしつ", "sentence": "祖父は古い痿疾のため足が動きにくい。", "translation": "My grandfather has difficulty moving his legs due to longstanding paralysis.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "死徴", "reading": "しちょう", "sentence": "医師は患者に死徴が現れたと告げた。", "translation": "The doctor announced that signs of death had appeared in the patient.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "外甥", "reading": "がいせい", "sentence": "週末に妻の外甥が遊びに来る予定だ。", "translation": "My wife's nephew is scheduled to visit us this weekend.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鉄桶", "reading": "てっとう", "sentence": "庭に古い鉄桶が置かれている。", "translation": "An old iron tub is placed in the garden.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "蟹行", "reading": "かいこう", "sentence": "カニのように蟹行しながら移動した。", "translation": "I moved while walking sideways like a crab.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "薙髪", "reading": "ちはつ", "sentence": "彼は出家を決意して薙髪を行った。", "translation": "He decided to become a monk and underwent tonsure.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "手次", "reading": "てつぎ", "sentence": "法要のために家族で手次へ向かった。", "translation": "The family headed to our family temple for the memorial service.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "仏頭", "reading": "ぶっとう", "sentence": "博物館で古い石の仏頭が展示された。", "translation": "An old stone Buddha's head was exhibited at the museum.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "鉄艦", "reading": "てっかん", "sentence": "歴史の教科書で古い鉄艦の写真を見た。", "translation": "I saw a picture of an old armored ship in the history textbook.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "転得", "reading": "てんとく", "sentence": "不動産の転得には特別な手続きが必要だ。", "translation": "Special procedures are required for the subsequent purchase of real estate.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "肘窩", "reading": "ちゅうか", "sentence": "採血のために右腕の肘窩を出した。", "translation": "I presented the bend of my right elbow for blood sampling.", "model": "gemini-3.6-flash", "added": "2026-12-04"}
+{"word": "旄牛", "reading": "ぼうぎゅう", "sentence": "山の上で旄牛を見ました。", "translation": "I saw a yak on the mountain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "二才", "reading": "にさい", "sentence": "この馬は二才です。", "translation": "This horse is two years old.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "三歳", "reading": "さんさい", "sentence": "弟は三歳になりました。", "translation": "My younger brother turned three years old.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "四歳", "reading": "よんさい", "sentence": "娘は四歳で幼稚園に通う。", "translation": "My daughter is four years old and goes to kindergarten.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "五歳", "reading": "ごさい", "sentence": "五歳の子供が遊んでいる。", "translation": "A five-year-old child is playing.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "六歳", "reading": "ろくさい", "sentence": "息子は六歳で小学生です。", "translation": "My son is six years old and is an elementary school student.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "七歳", "reading": "ななさい", "sentence": "七歳の誕生日を祝いました。", "translation": "We celebrated her seventh birthday.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "八歳", "reading": "はっさい", "sentence": "八歳の時にピアノを始めた。", "translation": "I started playing the piano when I was eight.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "九歳", "reading": "きゅうさい", "sentence": "九歳の子が上手に歌う。", "translation": "A nine-year-old child sings very well.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "帰真", "reading": "きしん", "sentence": "長老が静かに帰真した。", "translation": "The elder passed away peacefully.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "匐枝", "reading": "ふくし", "sentence": "イチゴが匐枝を伸ばす。", "translation": "The strawberry plant extends its runners.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "農泊", "reading": "のうはく", "sentence": "週末に農泊を体験する。", "translation": "I will experience a farm stay this weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "研練", "reading": "けんれん", "sentence": "毎日の研練が大切だ。", "translation": "Daily training is important.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "険道", "reading": "けんどう", "sentence": "その険道は車で通れない。", "translation": "That road is in such poor condition that cars cannot pass.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "眷恋", "reading": "けんれん", "sentence": "故郷への眷恋が強い。", "translation": "I have a strong attachment to my hometown.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日別", "reading": "ひべつ", "sentence": "日別の売上を計算する。", "translation": "I calculate the daily sales.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "週別", "reading": "しゅうべつ", "sentence": "週別の予定を確認する。", "translation": "I check the weekly schedule.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "甘熟", "reading": "かんじゅく", "sentence": "この柿は甘熟している。", "translation": "This persimmon is ripened to sweetness.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "呼笛", "reading": "よびぶえ", "sentence": "審判が呼笛を吹いた。", "translation": "The referee blew the signal whistle.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "賜邸", "reading": "してい", "sentence": "古い賜邸を見学する。", "translation": "I will visit the old estate that was bestowed as a gift.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "旬菜", "reading": "しゅんさい", "sentence": "旬菜を使った料理を食べる。", "translation": "I eat dishes made with seasonal ingredients.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "素髪", "reading": "すがみ", "sentence": "彼女はいつも素髪だ。", "translation": "She always wears her natural hair.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "範式", "reading": "はんしき", "sentence": "これが成功の範式だ。", "translation": "This is the model for success.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "横距", "reading": "おうきょ", "sentence": "地図で横距を調べる。", "translation": "I check the geodetic longitude on the map.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "重手", "reading": "おもで", "sentence": "彼は重手を負って倒れた。", "translation": "He sustained a serious injury and collapsed.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "遺存", "reading": "いそん", "sentence": "古い習慣がこの村に遺存している。", "translation": "Old customs survive in this village.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ヘホ", "reading": "ヘホ", "sentence": "彼は有名なヘホとして知られている。", "translation": "He is known as a famous admirer of cross-dressers.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "頭師", "reading": "かしらし", "sentence": "有名な頭師が人形の顔を作った。", "translation": "A famous doll head artisan made the doll's face.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "掌部", "reading": "しょうぶ", "sentence": "手の掌部がとても熱くなっている。", "translation": "The palm of my hand is very hot.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "正宮", "reading": "しょうぐう", "sentence": "伊勢神宮の正宮へお参りに行く。", "translation": "I will go to pray at the main shrine of Ise Jingu.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "省印", "reading": "しょういん", "sentence": "書類に省印が押されている。", "translation": "The ministry seal is stamped on the document.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "塵雲", "reading": "じんうん", "sentence": "遠くの空に大きな塵雲が見える。", "translation": "A large dust cloud is visible in the distant sky.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "天弓", "reading": "てんきゅう", "sentence": "雨上がりの空に天弓がかかった。", "translation": "A rainbow appeared in the sky after the rain.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "燦点", "reading": "さんてん", "sentence": "鳥の翼にきれいな燦点がある。", "translation": "The bird's wing has a beautiful speculum.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "笛声", "reading": "てきせい", "sentence": "静かな夜に笛声が聞こえてくる。", "translation": "The sound of a flute can be heard on this quiet night.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "貝虫", "reading": "かいむし", "sentence": "池の水で貝虫を観察してみる。", "translation": "I will observe ostracods in the pond water.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "満族", "reading": "まんぞく", "sentence": "祖母は満族の出身だと言っていた。", "translation": "My grandmother said she was of Manchu descent.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "副査", "reading": "ふくさ", "sentence": "副査が論文の内容をチェックした。", "translation": "The assistant examiner checked the contents of the thesis.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "主位", "reading": "しゅい", "sentence": "彼は組織の中で主位を占めている。", "translation": "He occupies a position of leadership in the organization.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "卓布", "reading": "たくふ", "sentence": "新しい卓布をテーブルに敷いた。", "translation": "I spread a new tablecloth on the table.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "肺癆", "reading": "はいろう", "sentence": "昔は肺癆で亡くなる人が多かった。", "translation": "In the past, many people died from pulmonary phthisis.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "維摩", "reading": "ゆいま", "sentence": "維摩の教えを深く学んでいる。", "translation": "I am studying the teachings of Vimalakirti deeply.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "轟風", "reading": "ごうふう", "sentence": "轟風が窓を激しく揺らしている。", "translation": "A roaring wind is shaking the window violently.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "片荷", "reading": "かたに", "sentence": "片荷の状態で歩くのは難しい。", "translation": "It is difficult to walk with an unbalanced load.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "稟申", "reading": "りんしん", "sentence": "上司に状況を詳しく稟申する。", "translation": "I will report the situation in detail to my superior.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "判教", "reading": "はんぎょう", "sentence": "複雑な判教について調べている。", "translation": "I am researching the complex classification of the sutras.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "円教", "reading": "えんぎょう", "sentence": "これは仏教の円教の考え方です。", "translation": "This is the concept of the perfect teaching in Buddhism.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "静水", "reading": "せいすい", "sentence": "静水に空の青さが映っている。", "translation": "The blue of the sky is reflected in the still water.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "打通", "reading": "だつう", "sentence": "軍が敵の防衛線を打通した。", "translation": "The army forced a passage through the enemy's defensive line.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "縦深", "reading": "じゅうしん", "sentence": "部隊の縦深を確保して進む。", "translation": "We will advance while maintaining the depth of the formation.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "従兵", "reading": "じゅうへい", "sentence": "従兵が将軍の服を整える。", "translation": "The orderly adjusts the general's clothes.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "猟兵", "reading": "りょうへい", "sentence": "猟兵が森の中を偵察する。", "translation": "The light infantry scout the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "種銭", "reading": "たねせん", "sentence": "店を出すために種銭を貯める。", "translation": "I am saving seed money to open a shop.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "檣灯", "reading": "しょうとう", "sentence": "夜の海に檣灯が光っている。", "translation": "The masthead light is shining on the night sea.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "六即", "reading": "ろくそく", "sentence": "僧侶が六即の教えを説く。", "translation": "The monk explains the teachings of the six stages.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "斗形", "reading": "とがた", "sentence": "古い寺の柱に斗形がある。", "translation": "There is a square bearing block on the pillar of the old temple.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "海楊", "reading": "やぎ", "sentence": "水族館で海楊を見た。", "translation": "I saw a gorgonian coral at the aquarium.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "謎本", "reading": "なぞぼん", "sentence": "人気漫画の謎本を買った。", "translation": "I bought a book analyzing the mysteries of the popular manga.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "海賦", "reading": "かいぶ", "sentence": "着物に海賦の模様がある。", "translation": "The kimono has an ocean-themed decorative pattern.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "毒血", "reading": "どくち", "sentence": "傷口から毒血を絞り出す。", "translation": "I squeeze the infected blood out of the wound.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "探し", "reading": "さがし", "sentence": "落とし物の探しを始める。", "translation": "I will start the search for the lost item.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "拉く", "reading": "しだく", "sentence": "敵の陣地を力任せに拉く。", "translation": "I will crush the enemy's position with all my might.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "楽式", "reading": "がくしき", "sentence": "この曲の楽式は単純だ。", "translation": "The musical form of this piece is simple.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "中缶", "reading": "ちゅうかん", "sentence": "棚に中缶が置いてある。", "translation": "A medium-sized can is on the shelf.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "八調", "reading": "はっちょう", "sentence": "教会の聖歌は八調に従う。", "translation": "The church's chants follow the octoechos.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "帰寮", "reading": "きりょう", "sentence": "部活の後に帰寮する。", "translation": "I am returning to my dormitory after club activities.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "振れ", "reading": "ふれ", "sentence": "針の振れを確認してください。", "translation": "Please check the deflection of the needle.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "刃風", "reading": "はかぜ", "sentence": "刃風が頬をかすめる。", "translation": "The rush of air from the sword grazes my cheek.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "白鞘", "reading": "しらさや", "sentence": "刀を白鞘に収める。", "translation": "I put the sword into the plain wooden scabbard.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "奸雄", "reading": "かんゆう", "sentence": "彼は歴史上の奸雄である。", "translation": "He is a villainous hero in history.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "潰し", "reading": "つぶし", "sentence": "缶の潰し方を教える。", "translation": "I will teach you how to crush the can.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "沈み", "reading": "しずみ", "sentence": "船の沈みを確認する。", "translation": "I confirm the sinking of the ship.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "数打", "reading": "かずうち", "sentence": "それは数打の刀に過ぎない。", "translation": "That is nothing more than a mass-produced sword.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "征旅", "reading": "せいりょ", "sentence": "征旅の準備が整った。", "translation": "The preparations for the military expedition are complete.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "枕上", "reading": "ちんじょう", "sentence": "枕上にスマホを置いて寝る。", "translation": "I put my smartphone by my pillow when I sleep.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "吃吃", "reading": "きつきつ", "sentence": "彼女は肩を震わせて吃吃と笑った。", "translation": "She shook her shoulders and giggled audibly.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "将器", "reading": "しょうき", "sentence": "彼はまさに将器を備えた人物だ。", "translation": "He is truly a person with the makings of a general.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "セガ", "reading": "セガ", "sentence": "子供の頃はセガのゲームが好きだった。", "translation": "I liked Sega games when I was a child.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "タス", "reading": "タス", "sentence": "そのニュースはタス通信が報じた。", "translation": "That news was reported by TASS.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ヅカ", "reading": "ヅカ", "sentence": "今度初めてヅカを見に行く。", "translation": "I am going to see the Takarazuka Revue for the first time.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ニケ", "reading": "ニケ", "sentence": "美術館でニケの像を見た。", "translation": "I saw the statue of Nike at the art museum.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "フジ", "reading": "フジ", "sentence": "春にはフジの花が咲く。", "translation": "Wisteria flowers bloom in the spring.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ラサ", "reading": "ラサ", "sentence": "ラサの街並みはとても美しい。", "translation": "The streets of Laza are very beautiful.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "レゴ", "reading": "レゴ", "sentence": "子供とレゴで遊ぶのが楽しい。", "translation": "It is fun to play with Lego with my child.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "亜大", "reading": "あだい", "sentence": "姉は亜大に通っています。", "translation": "My older sister attends Asia University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "愛大", "reading": "あいだい", "sentence": "兄は愛大の卒業生です。", "translation": "My older brother is a graduate of Aichi University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "王蟲", "reading": "おうむ", "sentence": "森の中で巨大な王蟲を見た。", "translation": "I saw a giant Ohmu in the forest.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "岡三", "reading": "おかさん", "sentence": "駅の近くに岡三がある。", "translation": "There is an Okasan near the station.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "岡大", "reading": "おかだい", "sentence": "友人が岡大に合格した。", "translation": "My friend got into Okayama University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "音塾", "reading": "おとじゅく", "sentence": "子供が音塾でピアノを習う。", "translation": "My child learns piano at a music school.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "関大", "reading": "かんだい", "sentence": "関大のキャンパスは広い。", "translation": "The Kansai University campus is large.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "丸井", "reading": "まるい", "sentence": "買い物に行くために丸井へ寄る。", "translation": "I will stop by Marui to do some shopping.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "丸紅", "reading": "まるべに", "sentence": "丸紅で働くのが夢です。", "translation": "It is my dream to work at Marubeni.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "丸善", "reading": "まるぜん", "sentence": "丸善で本をたくさん買った。", "translation": "I bought many books at Maruzen.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "岩波", "reading": "いわなみ", "sentence": "岩波の文庫本をよく読みます", "translation": "I often read Iwanami paperback books.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "起亜", "reading": "キア", "sentence": "街で起亜の車を見かけました", "translation": "I saw a Kia car in town.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "京成", "reading": "けいせい", "sentence": "京成線で成田空港へ行きます", "translation": "I am going to Narita Airport on the Keisei line.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "京大", "reading": "きょうだい", "sentence": "兄は京大に通っています", "translation": "My older brother goes to Kyoto University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "近鉄", "reading": "きんてつ", "sentence": "近鉄に乗って奈良へ行こう", "translation": "Let's take the Kintetsu train to Nara.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "九大", "reading": "きゅうだい", "sentence": "九大のキャンパスは広いです", "translation": "The Kyushu University campus is large.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "九博", "reading": "きゅうはく", "sentence": "福岡にある九博へ行きました", "translation": "I went to the Kyushu National Museum in Fukuoka.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "愚公", "reading": "ぐこう", "sentence": "愚公は山を動かそうとしました", "translation": "Yu Gong tried to move the mountains.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "啓学", "reading": "けいがく", "sentence": "啓学の本を本棚に並べました", "translation": "I lined up the Keigaku books on the bookshelf.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "慶大", "reading": "けいだい", "sentence": "慶大の卒業生は多いです", "translation": "There are many Keio University graduates.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "藝大", "reading": "げいだい", "sentence": "友人が藝大に合格しました", "translation": "My friend passed the entrance exam for the Tokyo University of Arts.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "原宿", "reading": "はらじゅく", "sentence": "日曜日に原宿へ出かけます", "translation": "I am going out to Harajuku on Sunday.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "御文", "reading": "おふみ", "sentence": "寺で御文を拝読しました", "translation": "I read the Epistles at the temple.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "広韻", "reading": "こういん", "sentence": "広韻について調べています", "translation": "I am researching the Guangyun.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "豪鬼", "reading": "ごうき", "sentence": "ゲームで豪鬼を使って遊ぶ", "translation": "I play games using Akuma.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "国記", "reading": "くにつふみ", "sentence": "歴史の授業で国記を学んだ", "translation": "I learned about the Kunitsufumi in history class.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "阪急", "reading": "はんきゅう", "sentence": "阪急電車で梅田へ向かいます", "translation": "I am heading to Umeda on the Hankyu train.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "阪大", "reading": "はんだい", "sentence": "阪大の研究はとても有名です", "translation": "Research at Osaka University is very famous.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "三貴", "reading": "みき", "sentence": "三貴の製品を愛用しています", "translation": "I am a regular user of Miki products.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "三共", "reading": "さんきょう", "sentence": "三共の薬を病院で出された", "translation": "I was prescribed Sankyo medicine at the hospital.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "三菱", "reading": "みつびし", "sentence": "三菱の車は丈夫で有名だ", "translation": "Mitsubishi cars are famous for being durable.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "三洋", "reading": "さんよう", "sentence": "三洋の家電を昔使っていた", "translation": "I used to use Sanyo home appliances.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "山善", "reading": "やまぜん", "sentence": "山善の扇風機を買いました", "translation": "I bought a Yamazen electric fan.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "辞苑", "reading": "じえん", "sentence": "辞苑を引いて言葉を調べる", "translation": "I look up words in the Jien dictionary.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "辞海", "reading": "じかい", "sentence": "辞海でその熟語を調べた", "translation": "I looked up that idiom in the Ci Hai.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "秀和", "reading": "しゅうわ", "sentence": "秀和のビルは駅の近くにあります", "translation": "The Shuwa building is near the station.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "住友", "reading": "すみとも", "sentence": "住友のグループで働いています", "translation": "I work for the Sumitomo group.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "昭栄", "reading": "しょうえい", "sentence": "昭栄のヘルメットを買いました", "translation": "I bought a Shoei helmet.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "松屋", "reading": "まつや", "sentence": "昼ごはんは松屋で食べました", "translation": "I ate lunch at Matsuya.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "松匠", "reading": "まつしょう", "sentence": "松匠の職人が家具を作ります", "translation": "A Matsushou craftsman makes furniture.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "象印", "reading": "ぞうじるし", "sentence": "象印のポットはとても便利です", "translation": "Zojirushi pots are very convenient.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "新潮", "reading": "しんちょう", "sentence": "新潮の雑誌を毎週読みます", "translation": "I read Shinchō magazine every week.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神鋼", "reading": "しんこう", "sentence": "神鋼の製品は品質が高いです", "translation": "Shinkou products have high quality.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神鉄", "reading": "しんてつ", "sentence": "神鉄に乗って神戸に行きます", "translation": "I will take the Shintetsu line to Kobe.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神羅", "reading": "しんら", "sentence": "神羅は世界を支配しています", "translation": "Shinra dominates the world.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "盛進", "reading": "せいしん", "sentence": "盛進の新しい技術に注目します", "translation": "I am paying attention to Seishin's new technology.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "西武", "reading": "せいぶ", "sentence": "西武のデパートへ買い物に行く", "translation": "I am going shopping at the Seibu department store.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "西友", "reading": "せいゆう", "sentence": "西友で安い野菜を買います", "translation": "I buy cheap vegetables at Seiyu.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "石亭", "reading": "せきてい", "sentence": "石亭という旅館に泊まりました", "translation": "I stayed at a ryokan called Sekitei.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "雪印", "reading": "ゆきじるし", "sentence": "雪印の牛乳を毎日飲んでいます", "translation": "I drink Megmilk Snow Brand milk every day.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "川鉄", "reading": "かわてつ", "sentence": "父は川鉄で働いていました", "translation": "My father used to work at Kawasaki Steel.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "創美", "reading": "そうび", "sentence": "創美の食器はとても綺麗です", "translation": "Soubi's tableware is very beautiful.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "早大", "reading": "そうだい", "sentence": "兄は早大の学生です", "translation": "My older brother is a Waseda University student.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "台糖", "reading": "たいとう", "sentence": "台糖の砂糖を店で売っています", "translation": "The store sells Taito sugar.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大宇", "reading": "ダイウ", "sentence": "昔は街で大宇の車を見ました", "translation": "I used to see Daewoo cars in town.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大烏", "reading": "おおがらす", "sentence": "大烏という詩を読みました", "translation": "I read the poem called The Raven.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大丸", "reading": "だいまる", "sentence": "大丸で服を買うのが好きです", "translation": "I like buying clothes at Daimaru.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "拓大", "reading": "たくだい", "sentence": "拓大の図書館は大きいです", "translation": "The Takushoku University library is big.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "蝶矢", "reading": "ちょうや", "sentence": "蝶矢の梅酒はとても有名です", "translation": "Choya plum wine is very famous.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "帝人", "reading": "ていじん", "sentence": "帝人の技術は世界で評価される", "translation": "Teijin's technology is valued around the world.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東リ", "reading": "とうリ", "sentence": "部屋の床を東リのタイルに変えた。", "translation": "I changed the floor of the room to TOLI tiles.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東映", "reading": "とうえい", "sentence": "週末に東映の映画を見に行きます。", "translation": "I am going to watch a Toei movie this weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東雅", "reading": "とうが", "sentence": "図書館で東雅について調べました。", "translation": "I researched Toga at the library.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東芝", "reading": "とうしば", "sentence": "父は東芝の製品を愛用しています。", "translation": "My father is a loyal user of Toshiba products.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東食", "reading": "とうしょく", "sentence": "昔は東食という会社がありました。", "translation": "There used to be a company called Toshoku.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東大", "reading": "とうだい", "sentence": "兄は東大の大学院に通っています。", "translation": "My older brother is attending graduate school at the University of Tokyo.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東電", "reading": "とうでん", "sentence": "毎月の電気代を東電に払います。", "translation": "I pay my monthly electricity bill to TEPCO.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東宝", "reading": "とうほう", "sentence": "東宝の映画はとても面白いです。", "translation": "Toho movies are very interesting.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "動燃", "reading": "どうねん", "sentence": "父は昔動燃で働いていました。", "translation": "My father used to work at the Power Reactor and Nuclear Fuel Development Corporation.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "虹技", "reading": "こうぎ", "sentence": "私の友人が虹技に就職しました。", "translation": "My friend got a job at Kogi Corporation.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日医", "reading": "にちい", "sentence": "この件は日医に相談しましょう。", "translation": "Let's consult the Japan Medical Association about this matter.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日航", "reading": "にっこう", "sentence": "海外旅行で日航を利用しました。", "translation": "I used Japan Airlines for my trip abroad.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日国", "reading": "にっこく", "sentence": "言葉の意味を日国で調べます。", "translation": "I will check the meaning of the word in the Nihon Kokugo Daijiten.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日赤", "reading": "にっせき", "sentence": "駅前で日赤の募金活動をしています。", "translation": "They are doing fundraising for the Japanese Red Cross in front of the station.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日大", "reading": "にちだい", "sentence": "私の姉は日大の卒業生です。", "translation": "My older sister is a graduate of Nihon University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日伝", "reading": "にちでん", "sentence": "部品を日伝から仕入れています。", "translation": "We are sourcing parts from Nichiden Corporation.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日立", "reading": "ひたち", "sentence": "冷蔵庫は日立の製品が人気です。", "translation": "Hitachi refrigerators are popular.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日榮", "reading": "にちえい", "sentence": "近所に日榮というお店があります。", "translation": "There is a shop called Nichiei in the neighborhood.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "白鶴", "reading": "はくつる", "sentence": "父は白鶴というお酒が好きです。", "translation": "My father likes the sake called Hakutsuru.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "班女", "reading": "はんじょ", "sentence": "今度能の班女を観に行きます。", "translation": "I am going to see the Noh play Hanjo next time.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "豊生", "reading": "ほうせい", "sentence": "車のために豊生の部品を買った。", "translation": "I bought Hosei parts for the car.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "北大", "reading": "ほくだい", "sentence": "北大のキャンパスはとても広いです。", "translation": "The Hokkaido University campus is very large.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "本女", "reading": "ぽんじょ", "sentence": "彼女は本女の学生です。", "translation": "She is a student at Japan Women's University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "満龍", "reading": "まんりゅう", "sentence": "昼食に満龍でラーメンを食べた。", "translation": "I ate ramen at Man'ryu for lunch.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "名大", "reading": "めいだい", "sentence": "名大の研究室を見学しました。", "translation": "I visited a laboratory at Nagoya University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "明大", "reading": "めいだい", "sentence": "友人は明大に通っています。", "translation": "My friend goes to Meiji University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "葉隠", "reading": "はがくれ", "sentence": "葉隠を読んで武士道を学ぶ。", "translation": "I read Hagakure to learn about Bushido.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "論衡", "reading": "ろんこう", "sentence": "大学で論衡を研究している。", "translation": "I am researching the Lunheng at university.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "和邇", "reading": "わに", "sentence": "古事記に和邇の話がある。", "translation": "There is a story about Wani in the Kojiki.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "偕成", "reading": "かいせい", "sentence": "子供の本を偕成で買った。", "translation": "I bought a children's book from Kaisei.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "女媧", "reading": "じょか", "sentence": "中国神話に女媧が登場する。", "translation": "Nüwa appears in Chinese mythology.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "全農", "reading": "ぜんのう", "sentence": "全農の直売所へ行きました。", "translation": "I went to the Zen-Noh direct sales store.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "酔鯨", "reading": "すいげい", "sentence": "今夜は酔鯨を飲みましょう。", "translation": "Let's drink Suigei tonight.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "学振", "reading": "がくしん", "sentence": "学振に採用されるのは難しい。", "translation": "It is difficult to be accepted into JSPS.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "全銀", "reading": "ぜんぎん", "sentence": "全銀のシステムが止まった。", "translation": "The Japanese Bankers Association system stopped.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大映", "reading": "だいえい", "sentence": "昔の大映映画を見ている。", "translation": "I am watching old Daiei movies.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "体協", "reading": "たいきょう", "sentence": "体協の会議に参加しました。", "translation": "I attended the JASA meeting.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "動労", "reading": "どうろう", "sentence": "動労の歴史について調べる。", "translation": "I am researching the history of the National Railway Motive Power Union.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "労音", "reading": "ろうおん", "sentence": "労音のコンサートへ行く。", "translation": "I am going to a Workers' Music Council concert.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "炭労", "reading": "たんろう", "sentence": "炭労の記録を読んでいる。", "translation": "I am reading the records of the Japan Coal Miners Union.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "相鉄", "reading": "そうてつ", "sentence": "相鉄に乗って横浜へ行く。", "translation": "I will go to Yokohama using the Sagami Railway.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "満鉄", "reading": "まんてつ", "sentence": "祖父は昔満鉄にいた。", "translation": "My grandfather used to work for the South Manchurian Railway.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "日活", "reading": "にっかつ", "sentence": "日活の古い映画が好きだ。", "translation": "I like old Nikkatsu films.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "翠屋", "reading": "みどりや", "sentence": "駅前に翠屋という店がある。", "translation": "There is a shop called Midoriya in front of the station.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大鴉", "reading": "おおがらす", "sentence": "大鴉という詩を読んだ。", "translation": "I read the poem The Raven.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "笑点", "reading": "しょうてん", "sentence": "日曜の夜は笑点を見る。", "translation": "I watch Shoten on Sunday nights.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "関学", "reading": "かんがく", "sentence": "関学のキャンパスは広い。", "translation": "The Kwansei Gakuin University campus is large.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "電通", "reading": "でんつう", "sentence": "彼は電通で働いています。", "translation": "He works at Dentsu.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "拓銀", "reading": "たくぎん", "sentence": "拓銀が破綻した日を覚えている。", "translation": "I remember the day the Takushoku Bank failed.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "興新", "reading": "こうしん", "sentence": "興新の機械は性能が良い。", "translation": "Koshin's machines have good performance.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "民青", "reading": "みんせい", "sentence": "大学で民青の活動に参加した。", "translation": "I participated in DYLJ activities at university.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "隋書", "reading": "ずいしょ", "sentence": "授業で隋書について調べた。", "translation": "I researched the Book of Sui in class.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "埼銀", "reading": "さいぎん", "sentence": "昔は埼銀の支店がたくさんあった。", "translation": "There used to be many Saitama Bank branches.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "華為", "reading": "ファーウェイ", "sentence": "私は華為のスマホを使っている。", "translation": "I use a Huawei smartphone.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "貢茶", "reading": "ゴンチャ", "sentence": "駅の近くの貢茶に行こう。", "translation": "Let's go to the Gong Cha near the station.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "神龍", "reading": "しんりゅう", "sentence": "伝説の神龍が空に現れた。", "translation": "The legendary Shen Long appeared in the sky.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ＵＲ", "reading": "ユーアール", "sentence": "友達がＵＲの団地に住んでいる。", "translation": "My friend lives in an Urban Renaissance housing complex.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "青学", "reading": "あおがく", "sentence": "兄は青学のキャンパスに通う。", "translation": "My older brother goes to the Aoyama Gakuin campus.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "Ｃ＃", "reading": "シーシャープ", "sentence": "仕事でＣ＃を勉強している。", "translation": "I am studying C# for work.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "微信", "reading": "ウェイシン", "sentence": "中国の友人と微信で話す。", "translation": "I talk with my Chinese friends on WeChat.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "銀聯", "reading": "ぎんれん", "sentence": "この店は銀聯が使えますか。", "translation": "Can I use UnionPay at this store?", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "大創", "reading": "ダイソー", "sentence": "昨日大創で文房具を買った。", "translation": "I bought stationery at Daiso yesterday.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "小米", "reading": "シャオミ", "sentence": "小米の家電はとても便利だ。", "translation": "Xiaomi home appliances are very convenient.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "銃夢", "reading": "がんむ", "sentence": "銃夢という漫画が大好きだ。", "translation": "I love the manga called Battle Angel Alita.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "東女", "reading": "トンじょ", "sentence": "彼女は東女の学生です。", "translation": "She is a student at Tokyo Woman's Christian University.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "新浪", "reading": "シナ", "sentence": "新浪でニュースをチェックする。", "translation": "I check the news on Sina.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "宋史", "reading": "そうし", "sentence": "歴史の資料として宋史を読む。", "translation": "I am reading the Songshi as historical material.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ザラ", "reading": "ザラ", "sentence": "週末にザラで服を買う予定だ。", "translation": "I plan to buy clothes at Zara this weekend.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ＧＵ", "reading": "ジーユー", "sentence": "ＧＵで安いセーターを見つけた。", "translation": "I found an inexpensive sweater at GU.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "学研", "reading": "がっけん", "sentence": "子供の頃に学研の図鑑を読んだ。", "translation": "I read Gakken illustrated reference books when I was a child.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "池坊", "reading": "いけのぼう", "sentence": "母は池坊で生け花を習っている。", "translation": "My mother is learning flower arrangement at Ikenobo.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "援協", "reading": "えんきょう", "sentence": "ブラジルで援協の活動を知った。", "translation": "I learned about the association's activities in Brazil.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "覇下", "reading": "はか", "sentence": "石碑を運ぶ覇下の像を見た。", "translation": "I saw a statue of Baxia carrying a stone monument.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "ダヴ", "reading": "ダヴ", "sentence": "肌に優しいダヴの石鹸を使う。", "translation": "I use Dove soap, which is gentle on the skin.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
+{"word": "香露", "reading": "こうろ", "sentence": "夕食と一緒に香露を飲んだ。", "translation": "I drank Koro sake with my dinner.", "model": "gemini-3.1-flash-lite", "added": "2026-12-04"}
