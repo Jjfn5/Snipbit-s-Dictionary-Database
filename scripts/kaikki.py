@@ -19,9 +19,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import dictlib  # noqa: E402
+import sense_examples  # noqa: E402
 from translit import build_latin_key  # noqa: E402
 
-BUILDER_VERSION = 1
+BUILDER_VERSION = 2
 LANGS = {
     "spa": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl",
     "fra": "https://kaikki.org/dictionary/French/kaikki.org-dictionary-French.jsonl",
@@ -49,7 +50,16 @@ def line_row(source: str, line: str):
             continue
         gloss = (path[-1] or "").strip()
         if gloss:
-            groups.append({"g": [gloss]})
+            group = {"g": [gloss]}
+            examples = []
+            for ex in sense.get("examples") or []:
+                text = (ex.get("text") or "").strip()
+                tr = (ex.get("translation") or ex.get("english") or "").strip()
+                # quotations are long literary citations, poor for learners
+                if text and tr and len(text) <= 160 and ex.get("type") != "quotation":
+                    examples.append({"t": text, "tr": tr})
+            sense_examples.merge(group, examples)
+            groups.append(group)
     if not groups:
         return None
     return (source, headword, None, None, pos, dictlib.meaning_json(groups), 0,
