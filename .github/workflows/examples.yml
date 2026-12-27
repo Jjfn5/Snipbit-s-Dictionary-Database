@@ -1,8 +1,7 @@
-name: build-examples
+name: fill-examples
 
-# Example sentences for every language: Tatoeba, with Gemini-written sentences
-# as the fallback for words Tatoeba doesn't cover. One job per language, one
-# at a time (they share one Gemini quota and push to the same branch).
+# Writes per-sense example sentences with Gemini. The weekly dictionary build
+# puts them into the dictionaries.
 on:
   schedule:
     - cron: "30 3 * * *"   # daily, 03:30 UTC (after the weekly dictionary build on Mondays)
@@ -11,10 +10,6 @@ on:
       max_requests:
         description: "Max Gemini requests per language this run (25 words each)"
         default: "40"
-      skip_gemini:
-        description: "Skip the Gemini step (Tatoeba only)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -28,8 +23,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    # Same group as the dictionary build of that language: both publish into
-    # that language's one release.
+    # Don't read a release while the dictionary build is replacing it.
     concurrency:
       group: release-${{ matrix.source }}
       cancel-in-progress: false
@@ -59,21 +53,6 @@ jobs:
           python tests/test_translit.py
           python tests/test_examples.py
 
-      - name: Month key (Tatoeba is rebuilt at most monthly)
-        id: month
-        run: echo "key=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
-
-      - name: Restore Tatoeba build
-        id: cache
-        uses: actions/cache@v5
-        with:
-          path: out/tatoeba_${{ matrix.lang }}.db
-          key: tatoeba-${{ matrix.lang }}-${{ steps.month.outputs.key }}-v2
-
-      - name: Build Tatoeba db
-        if: steps.cache.outputs.cache-hit != 'true'
-        run: python scripts/build_examples.py tatoeba --lang ${{ matrix.lang }} --out out/tatoeba_${{ matrix.lang }}.db
-
       # The dictionary supplies the word list for the Gemini step. If the
       # language's dictionary isn't published yet, the Gemini step is skipped.
       - name: Get ${{ matrix.source }}.db (word list for the Gemini step)
@@ -89,15 +68,9 @@ jobs:
             echo "ok=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Previous examples manifest
-        run: |
-          curl -fsSL -o out/prev-manifest.json \
-            "https://github.com/${{ github.repository }}/releases/download/${{ matrix.source }}/examples-manifest.json" || true
-
-      # A Gemini outage must never block publishing the Tatoeba examples.
       - name: Gemini fill
         continue-on-error: true
-        if: ${{ !inputs.skip_gemini && steps.dict.outputs.ok == 'true' }}
+        if: ${{ steps.dict.outputs.ok == 'true' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Optional repo variables: comma-separated model priority list; models
@@ -108,7 +81,6 @@ jobs:
           python scripts/gemini_fill.py \
             --lang ${{ matrix.lang }} \
             --dictionary out/${{ matrix.source }}.db \
-            --tatoeba out/tatoeba_${{ matrix.lang }}.db \
             --max-requests "${{ inputs.max_requests || '40' }}"
 
       - name: Commit new Gemini sentences
@@ -123,27 +95,3 @@ jobs:
             git pull --rebase
             git push
           fi
-
-      - name: Assemble ${{ matrix.source }}_examples.db
-        id: assemble
-        run: |
-          python scripts/build_examples.py assemble \
-            --lang ${{ matrix.lang }} \
-            --tatoeba out/tatoeba_${{ matrix.lang }}.db \
-            --gemini examples/${{ matrix.lang }}/gemini.jsonl \
-            --out-dir out \
-            --prev-manifest out/prev-manifest.json \
-            --base-url "https://github.com/${{ github.repository }}/releases/download/${{ matrix.source }}"
-
-      # Asset names are per kind, so this replaces only the examples files and
-      # leaves the dictionary files from dictionary.yml untouched.
-      - name: Publish release assets
-        if: steps.assemble.outputs.changed == 'true'
-        uses: softprops/action-gh-release@v3
-        with:
-          tag_name: ${{ matrix.source }}
-          name: ${{ matrix.name }} (rolling)
-          make_latest: false
-          files: |
-            out/${{ matrix.source }}_examples.db.gz
-            out/examples-manifest.json
