@@ -18,7 +18,7 @@ from translit import build_latin_key  # noqa: E402
 BASE = "https://raw.githubusercontent.com/spellcheck-ko/korean-dict-nikl-krdict/master"
 URLS = [f"{BASE}/{n}.xml" for n in
         (5000, 10000, 15000, 20000, 25000, 30000, 35000, 40000, 45000, 50000, 51947)]
-BUILDER_VERSION = 1
+BUILDER_VERSION = 2
 
 ENGLISH = "영어"
 PRONUNCIATION = "발음"
