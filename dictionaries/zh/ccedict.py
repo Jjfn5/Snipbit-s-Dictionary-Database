@@ -16,7 +16,7 @@ import dictlib  # noqa: E402
 from translit import build_latin_key  # noqa: E402
 
 URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
-BUILDER_VERSION = 1
+BUILDER_VERSION = 2
 
 LINE = re.compile(r"^(\S+)\s+(\S+)\s+(?:\[\[([^\]]*)\]\]|\[([^\]]*)\])\s+/(.*)/$")
 TONE_BOUNDARY = re.compile(r"([1-5])(?=[A-Za-z])")
