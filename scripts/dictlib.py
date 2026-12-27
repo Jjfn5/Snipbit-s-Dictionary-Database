@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Callable, Iterable, Optional
 
 import freqlib
+import sense_examples
 
 SCHEMA_VERSION = 1   # must equal PrebuiltImporter.ENTRIES_SCHEMA_VERSION in the app (prototype: single schema version)
 UA = "snipbit-dictionary-builder"
@@ -165,7 +166,9 @@ def run(
                          "(catches a frequency list that silently matched nothing)")
     if extra_args:
         extra_args(ap)
+    ap.add_argument("--examples", type=Path, default=sense_examples.default_path(source))
     args = ap.parse_args(argv)
+    examples_sha = sha256_file(args.examples) if args.examples.exists() else "none"
 
     out = args.out_dir
     out.mkdir(parents=True, exist_ok=True)
@@ -179,13 +182,18 @@ def run(
     freq_label = "none" if args.no_freq else freqlib.source_label(args.freq_file)
     same_builder = (prev.get("builderVersion") == builder_version
                     and prev.get("schemaVersion") == SCHEMA_VERSION
-                    and prev.get("frequencySource") == freq_label)
+                    and prev.get("frequencySource") == freq_label
+                    and prev.get("examplesSha256") == examples_sha)
 
     if args.input:
         files = list(args.input)
         upstream_sha = hashlib.sha256(
             "|".join(sha256_file(p) for p in files).encode()).hexdigest()
         upstream_stamp = ""
+        if same_builder and prev.get("upstreamSha256") == upstream_sha:
+            print("Upstream content unchanged -- nothing to do")
+            set_output("changed", "false")
+            return 0
     else:
         upstream_stamp = stamp(urls)
         if same_builder and upstream_stamp and prev.get("upstreamStamp") == upstream_stamp:
@@ -206,7 +214,9 @@ def run(
     ranker = None if args.no_freq else freqlib.make_ranker(source, args.freq_file)
     print("Parsing...")
     db_path = out / f"{out_name}.db"
-    n = write_entries_db(build_rows(files), db_path, ranker)
+    n = write_entries_db(
+        sense_examples.attach(build_rows(files), sense_examples.load(args.examples)),
+        db_path, ranker)
     ranked = ranker.ranked if ranker else 0
     print(f"{source}: {n} rows, {ranked} with a frequency rank ({freq_label})")
     if n < args.min_rows:
@@ -231,6 +241,7 @@ def run(
         "builtAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rowCount": n,
         "frequencySource": freq_label,
+        "examplesSha256": examples_sha,
         "rankedRows": ranked,
         "dbUrl": f"{args.base_url}/{out_name}.db.gz",
         "dbSha256": sha256_file(gz_path),
