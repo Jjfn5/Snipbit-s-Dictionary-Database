@@ -27,11 +27,13 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from translit import build_latin_key  # noqa: E402
 import freqlib  # noqa: E402
+import sense_examples  # noqa: E402
 
 RELEASE_API = "https://api.github.com/repos/scriptin/jmdict-simplified/releases/latest"
-ASSET_RE = re.compile(r"^jmdict-eng-\d.*\.json\.zip$")
+# The "examples" edition carries Tatoeba sentences tagged to a specific sense.
+ASSET_RE = re.compile(r"^jmdict-examples-eng-\d.*\.json\.zip$")
 SCHEMA_VERSION = 1   # must equal PrebuiltImporter.ENTRIES_SCHEMA_VERSION in the app (prototype: single schema version)
-BUILDER_VERSION = 1  # bump when parsing logic changes, to force a rebuild
+BUILDER_VERSION = 2  # bump when parsing logic changes, to force a rebuild
 DEFAULT_BASE_URL = (
     "https://github.com/Jjfn5/Snipbit-s-Dictionary-Database/releases/download/jmdict"
 )
@@ -66,7 +68,7 @@ def resolve_latest() -> tuple[str, str]:
     for asset in data.get("assets", []):
         if ASSET_RE.match(asset.get("name", "")):
             return data["tag_name"], asset["browser_download_url"]
-    raise RuntimeError("No asset matching jmdict-eng-*.json.zip in the latest release")
+    raise RuntimeError("No asset matching jmdict-examples-eng-*.json.zip in the latest release")
 
 
 def download(url: str, dest: Path) -> None:
@@ -134,6 +136,13 @@ def word_to_row(word: dict):
             group["m"] = ", ".join(misc)
         if info:
             group["i"] = "; ".join(info)
+        examples = []
+        for ex in sense.get("examples") or []:
+            texts = {s.get("lang") or s.get("land"): s.get("text")
+                     for s in ex.get("sentences") or []}
+            if texts.get("jpn"):
+                examples.append({"t": texts["jpn"], "tr": texts.get("eng")})
+        sense_examples.merge(group, examples)
         groups.append(group)
 
     if not groups:
@@ -152,17 +161,15 @@ def word_to_row(word: dict):
     )
 
 
-def build_db(words: list[dict], db_path: Path, ranker=None) -> int:
+def build_db(words: list[dict], db_path: Path, ranker=None, examples=None) -> int:
     if db_path.exists():
         db_path.unlink()
     con = sqlite3.connect(db_path)
     con.execute(SCHEMA)
     rows, n = [], 0
     insert = "INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?)"
-    for w in words:
-        row = word_to_row(w)
-        if row is None:
-            continue
+    built = (r for r in map(word_to_row, words) if r is not None)
+    for row in sense_examples.attach(built, examples or {}):
         rows.append(ranker(row) if ranker else tuple(row) + (None,))
         n += 1
         if len(rows) >= 5000:
@@ -199,7 +206,10 @@ def main(argv=None) -> int:
                     help="leave freq_rank empty (no frequency data at all)")
     ap.add_argument("--min-ranked", type=int, default=5_000,
                     help="sanity floor: refuse to publish if fewer entries got a freq_rank")
+    ap.add_argument("--examples", type=Path, default=sense_examples.default_path("jmdict"))
     args = ap.parse_args(argv)
+    examples_sha = (hashlib.sha256(args.examples.read_bytes()).hexdigest()
+                    if args.examples.exists() else "none")
 
     out = args.out_dir
     out.mkdir(parents=True, exist_ok=True)
@@ -215,7 +225,8 @@ def main(argv=None) -> int:
                 if (prev.get("upstreamTag") == tag
                         and prev.get("builderVersion") == BUILDER_VERSION
                         and prev.get("schemaVersion") == SCHEMA_VERSION
-                        and prev.get("frequencySource") == freq_label):
+                        and prev.get("frequencySource") == freq_label
+                        and prev.get("examplesSha256") == examples_sha):
                     print(f"Upstream {tag} unchanged -- nothing to do")
                     set_output("changed", "false")
                     return 0
@@ -229,7 +240,7 @@ def main(argv=None) -> int:
     print("Parsing...")
     words = load_words(src)
     db_path = out / "jmdict.db"
-    n = build_db(words, db_path, ranker)
+    n = build_db(words, db_path, ranker, sense_examples.load(args.examples))
     ranked = ranker.ranked if ranker else 0
     print(f"{len(words)} upstream words -> {n} rows, {ranked} with a frequency rank ({freq_label})")
     if n < args.min_rows:
@@ -256,6 +267,7 @@ def main(argv=None) -> int:
         "builtAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rowCount": n,
         "frequencySource": freq_label,
+        "examplesSha256": examples_sha,
         "rankedRows": ranked,
         "dbUrl": f"{args.base_url}/jmdict.db.gz",
         "dbSha256": sha,
