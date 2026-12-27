@@ -1,18 +1,12 @@
 #!/usr/bin/env python3
-"""Fills gaps in a language's example corpus with Gemini-written sentences.
+"""Writes example sentences for each dictionary sense that lacks them.
 
-Fallback for words Tatoeba has no example for, for EVERY language (see
-langs.py). Candidates = dictionary headwords with no Tatoeba example and no
-Gemini example yet, common words first, then short ones. Words are sent in
-batches (many per request, to stay inside free-tier request quotas). Every
-sentence is validated (right script, target word really used, no brackets)
-before it is stored; results are appended to examples/<lang>/gemini.jsonl
-(append-only: the line number becomes the sentence id, so never reorder or
-delete lines).
+Common words first. Every sentence is validated before it is stored; results
+are appended to examples/<lang>/gemini.jsonl, and the next dictionary build
+puts them inside their senses (see sense_examples.py).
 
-Needs env GEMINI_API_KEY. GEMINI_MODELS / GEMINI_MODEL pick the models (see
-README). Without a key this exits 0 and does nothing, so the Tatoeba-only
-pipeline keeps working.
+Needs env GEMINI_API_KEY. GEMINI_MODELS / GEMINI_MODEL pick the models.
+Without a key this exits 0 and does nothing.
 """
 from __future__ import annotations
 
@@ -33,8 +27,12 @@ import heapq
 sys.path.insert(0, str(Path(__file__).parent))
 from langs import (LANGS, Lang, has_japanese, index_key, script_ok,  # noqa: E402,F401
                    target_ok, word_stem, worth_generating)
+import sense_examples  # noqa: E402
+from sense_examples import sense_key  # noqa: E402
 
 MAX_ATTEMPTS = 3
+PER_SENSE = 2    # sentences wanted for each sense
+MAX_SENSES = 5   # the popup shows at most 5
 # Tried in this order; anything unavailable/overloaded/out of quota is
 # skipped automatically. Override with the repo variable GEMINI_MODELS
 # (comma-separated) -- see parse_models().
@@ -54,14 +52,14 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 BAD_CHARS = set("[]{}()（）「」『』<>")
 
 PROMPT_HEAD = """You write example sentences for a {name} dictionary app used by learners.
-For each numbered word below, write ONE natural {name} sentence that uses the word in the meaning given.
+For each numbered word below, write the requested number of different natural {name} sentences that use the word in exactly the meaning given.
 
 Rules:
 - {length_rule}, everyday register, simple grammar and vocabulary apart from the target word.
 - Use the target word itself (conjugated or inflected if that is natural). Put the exact form you used in "surface".
 - {markup_rule}
 - "translation" is a natural English translation of the sentence.
-- Return JSON only: an array with one object per word: {{"index": n, "sentence": "...", "surface": "...", "translation": "..."}}.
+- Return JSON only: an array with one object per sentence (repeat the index for the same word): {{"index": n, "sentence": "...", "surface": "...", "translation": "..."}}.
 
 Words:
 """
@@ -144,7 +142,7 @@ def build_prompt(lang: Lang, batch: list[dict]) -> str:
     for i, e in enumerate(batch, 1):
         reading = f" ({e['reading']})" if e["reading"] and e["reading"] != e["headword"] else ""
         pos = f" [{e['pos']}]" if e["pos"] else ""
-        lines.append(f"{i}. {e['headword']}{reading}{pos} — {e['gloss']}")
+        lines.append(f"{i}. {e['headword']}{reading}{pos} — {e['gloss']} (sentences: {e['want']})")
     return head + "\n".join(lines) + "\n"
 
 
@@ -341,30 +339,41 @@ def load_state(path: Path) -> dict:
         return {"attempts": {}}
 
 
-def pick_candidates(lang: Lang, dictionary_db: Path, covered: set[str], done: set[str],
+def attempt_key(e: dict) -> str:
+    return f"{e['headword']}|{e['reading']}|{e['gloss']}"
+
+
+def pick_candidates(lang: Lang, dictionary_db: Path, stored: dict,
                     attempts: dict, limit: int) -> list[dict]:
-    """Common words first, then shorter headwords (a cheap proxy for "basic words first"
-    until a real frequency list is wired in). Streams the table and keeps only the best
-    `limit`, so a million-row Kaikki db stays cheap."""
+    """One candidate per sense with fewer than PER_SENSE examples, most frequent
+    words first. Streams the table and keeps only the best `limit`."""
     con = sqlite3.connect(dictionary_db)
-    seen: set[str] = set()
+    seen: set = set()
 
     def candidates():
-        for rowid, headword, reading, pos, meaning, common in con.execute(
-            "SELECT rowid, headword, reading, part_of_speech, meaning, is_common "
-            "FROM entries ORDER BY rowid"
+        for rowid, headword, reading, pos, meaning, common, rank in con.execute(
+            "SELECT rowid, headword, reading, part_of_speech, meaning, is_common, "
+            "freq_rank FROM entries ORDER BY rowid"
         ):
-            if headword in seen:
+            key = (headword, reading or "")
+            if key in seen:
                 continue
-            seen.add(headword)
-            if (headword in done or index_key(lang, headword) in covered
-                    or attempts.get(headword, 0) >= MAX_ATTEMPTS):
-                continue
-            gloss = first_glosses(meaning)
-            if not gloss or not worth_generating(lang, headword, pos or "", gloss):
-                continue
-            yield (0 if common else 1, len(headword), rowid), {
-                "headword": headword, "reading": reading or "", "pos": pos or "", "gloss": gloss}
+            seen.add(key)
+            mine = stored.get(key, {})
+            for i, group in enumerate(json.loads(meaning)[:MAX_SENSES]):
+                gloss = sense_key(group)
+                texts = {x["t"] for x in group.get("x", [])}
+                texts |= {x["t"] for x in mine.get(gloss, [])}
+                if i == 0:
+                    texts |= {x["t"] for x in mine.get(None, [])}
+                e = {"headword": headword, "reading": reading or "", "pos": pos or "",
+                     "gloss": gloss, "want": PER_SENSE - len(texts)}
+                if (e["want"] <= 0 or not gloss
+                        or attempts.get(attempt_key(e), 0) >= MAX_ATTEMPTS
+                        or not worth_generating(lang, headword, pos or "", gloss)):
+                    continue
+                order = (rank is None, rank or 0, 0 if common else 1, len(headword), rowid, i)
+                yield order, e
 
     best = heapq.nsmallest(limit, candidates(), key=lambda kv: kv[0])
     con.close()
@@ -373,24 +382,22 @@ def pick_candidates(lang: Lang, dictionary_db: Path, covered: set[str], done: se
 
 # ------------------------------------------------------------------------ run
 def run(args, generate: Callable[[str], tuple[list[dict], str]]) -> dict:
-    store = load_store(args.store)
     state = load_state(args.state)
     attempts: dict = state.setdefault("attempts", {})
-    done = {r["word"] for r in store}
-
     lang = LANGS[args.lang]
-    tcon = sqlite3.connect(args.tatoeba)
-    covered = {r[0] for r in tcon.execute("SELECT DISTINCT word FROM sentence_words")}
-    tcon.close()
 
-    cands = pick_candidates(lang, args.dictionary, covered, done, attempts,
-                            args.max_requests * args.batch_size)
-    print(f"{len(cands)} candidate words this run (covered by Tatoeba: {len(covered)}, "
-          f"already generated: {len(done)})")
+    cands = pick_candidates(lang, args.dictionary, sense_examples.load(args.store),
+                            attempts, args.max_requests * args.batch_size)
+    print(f"{len(cands)} candidate senses this run")
 
     accepted = rejected = 0
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     stopped = None
+
+    def save_state():
+        args.state.write_text(json.dumps(state, ensure_ascii=False, indent=1,
+                                         sort_keys=True) + "\n", encoding="utf-8")
+
     with open(args.store, "a", encoding="utf-8") as out:
         for start in range(0, len(cands), args.batch_size):
             batch = cands[start:start + args.batch_size]
@@ -399,30 +406,33 @@ def run(args, generate: Callable[[str], tuple[list[dict], str]]) -> dict:
             except QuotaExhausted as e:
                 stopped = f"quota exhausted: {e}"
                 break
-            by_index = {it.get("index"): it for it in items if isinstance(it, dict)}
             for i, entry in enumerate(batch, 1):
-                item = by_index.get(i)
-                reason = validate(lang, entry, item) if item else "no item returned"
-                if reason is None:
+                got: set = set()
+                for item in items:
+                    if not isinstance(item, dict) or item.get("index") != i:
+                        continue
+                    if len(got) >= entry["want"] or validate(lang, entry, item):
+                        rejected += 1
+                        continue
+                    sentence = item["sentence"].strip()
+                    if sentence in got:
+                        continue
+                    got.add(sentence)
                     out.write(json.dumps({
                         "word": entry["headword"], "reading": entry["reading"],
-                        "sentence": item["sentence"].strip(),
+                        "gloss": entry["gloss"], "sentence": sentence,
                         "translation": item["translation"].strip(),
                         "model": used_model, "added": today,
                     }, ensure_ascii=False) + "\n")
-                    attempts.pop(entry["headword"], None)
                     accepted += 1
-                else:
-                    attempts[entry["headword"]] = attempts.get(entry["headword"], 0) + 1
-                    rejected += 1
+                if not got:
+                    attempts[attempt_key(entry)] = attempts.get(attempt_key(entry), 0) + 1
             out.flush()
-            state_text = json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True)
-            args.state.write_text(state_text + "\n", encoding="utf-8")
+            save_state()
             if args.sleep:
                 time.sleep(args.sleep)
 
-    args.state.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
-                          encoding="utf-8")
+    save_state()
     print(f"accepted {accepted}, rejected {rejected}" + (f"; stopped early: {stopped}" if stopped else ""))
     return {"accepted": accepted, "rejected": rejected, "stopped": stopped}
 
@@ -432,7 +442,6 @@ def main() -> int:
     ap.add_argument("--lang", choices=sorted(LANGS), required=True)
     ap.add_argument("--dictionary", type=Path, required=True,
                     help="that language's published <source>.db (entries table)")
-    ap.add_argument("--tatoeba", type=Path, required=True)
     ap.add_argument("--store", type=Path)
     ap.add_argument("--state", type=Path)
     ap.add_argument("--max-requests", type=int, default=40)
